@@ -1,0 +1,17 @@
+{
+  "id": "artist-sadao-watanabe",
+  "domain": "www.sadaowatanabe.com",
+  "url": "https://www.sadaowatanabe.com/live/",
+  "type": "static_selectors",
+  "selectors": {
+    "eventBlock": ".live_list_block .live_list_item",
+    "artistNameFallback": "Sadao Watanabe",
+    "date": ".live_date",
+    "ticketUrl": ".live_detail a",
+    "venue": ".live_venue",
+    "city": ".live_venue",
+    "venueNameFallback": "",
+    "cityNameFallback": "",
+    "countryNameFallback": "JP"
+  }
+}
