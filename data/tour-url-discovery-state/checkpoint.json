@@ -1,108 +1,58 @@
 {
-  "digest": "31ffc513276ee603ad9d5ca2fc22e058be5c1012fa2cc63c9c390a18535fc814",
+  "digest": "e6f26389e43201e78d4ea5ea7156ff9f52999ce288461d1c9a7ae197a21c0945",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "06dd11da09b57dc97a77b3e0b999037698afa2392feba8f9d5e7cd5b38914e25",
+      "digest": "a490d67646fc6f496858cffa2735f12dbc349dd2d11b2078d5f8f64ce6f95bed",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "c829a97b-6a0e-4f89-85a2-9a0c1dcd1ef7",
-        "inputHash": "026483cf942306af29dfad8bfd0f21adc0610d54ed66cbbd6a3568d4c761dcee",
+        "id": "f7d71430-3bcd-4806-8694-53aba1c86b0e",
+        "inputHash": "424a860de62ed4f8f54419fcbc8a15ee1f8e36507b61fc418c378ec2cd2e687b",
         "candidates": [
           {
-            "name": "Hedy West",
-            "website": "http://www.hedywest.com"
+            "name": "Pierre Cochereau",
+            "website": "http://www.pierrecochereau.fr/"
           },
           {
-            "name": "Papercuts",
-            "website": "http://www.papercutsmusic.com"
+            "name": "Bros",
+            "website": "https://brosofficial.com"
           },
           {
-            "name": "Aftershock",
-            "website": "https://www.aftershockdj.com/"
+            "name": "Joey Belladonna",
+            "website": "http://www.joeybelladonna.com"
           },
           {
-            "name": "Brandon Wood",
-            "website": "https://www.brandonwoodmusic.com/"
+            "name": "Roy Khan",
+            "website": "https://roykhanofficial.com/"
           },
           {
-            "name": "Broken Bones",
-            "website": "http://www.brokenbonesukhc.co.uk/"
+            "name": "Subzero",
+            "website": "https://www.subzeronyhc.com/"
           },
           {
-            "name": "Jedd Hughes",
-            "website": "https://jeddhughes.com/"
+            "name": "Eden",
+            "website": "http://iameden.eu/"
           },
           {
-            "name": "Jeff Walker",
-            "website": "https://carcass.uk.com/"
+            "name": "Edna Stern",
+            "website": "http://www.ednastern.com/index.htm"
           },
           {
-            "name": "Jim Robinson",
-            "website": "https://www.jimrobinsonmusic.com/"
+            "name": "Mattin",
+            "website": "http://www.mattin.org/"
           },
           {
-            "name": "Rotten Sound",
-            "website": "http://www.rottensound.com/"
+            "name": "Gisbert zu Knyphausen",
+            "website": "http://gisbertzuknyphausen.de/"
           },
           {
-            "name": "Case",
-            "website": "https://caseontherocks.com/"
-          },
-          {
-            "name": "Cham",
-            "website": "https://www.babycham.com"
-          },
-          {
-            "name": "Songs",
-            "website": "http://songs.band/"
-          },
-          {
-            "name": "Dan Wilson",
-            "website": "http://www.danwilsonmusic.com/"
-          },
-          {
-            "name": "Low Water",
-            "website": "http://lowwatermusic.com/"
-          },
-          {
-            "name": "Truckfighters",
-            "website": "http://www.truckfighters.com"
-          },
-          {
-            "name": "Michael Ivins",
-            "website": "https://www.flaminglips.com/"
-          },
-          {
-            "name": "Freakpower",
-            "website": "https://www.freakpower.com"
-          },
-          {
-            "name": "George T. Sakato",
-            "website": "https://georgetsakato.com/"
-          },
-          {
-            "name": "Georgia",
-            "website": "http://www.georgiauk.com/"
-          },
-          {
-            "name": "Overload",
-            "website": "https://overload.pk/"
+            "name": "Within Temptation",
+            "website": "http://www.within-temptation.com/"
           }
         ],
         "nameCounts": [
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
           1,
           1,
           1,
@@ -116,148 +66,78 @@
         ],
         "results": [
           {
-            "name": "Hedy West",
-            "website": "http://www.hedywest.com",
+            "name": "Pierre Cochereau",
+            "website": "http://www.pierrecochereau.fr/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Papercuts",
-            "website": "http://www.papercutsmusic.com",
+            "name": "Bros",
+            "website": "https://brosofficial.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Joey Belladonna",
+            "website": "http://www.joeybelladonna.com",
+            "tourUrl": "https://joeybelladonna.com/calendar",
+            "pathPattern": "/calendar",
+            "reason": "score=124.5 (years=28, numericDates=0, months=51, days=25, keywords=39, widget=0)"
+          },
+          {
+            "name": "Roy Khan",
+            "website": "https://roykhanofficial.com/",
+            "tourUrl": "https://roykhanofficial.com/dates/",
+            "pathPattern": "/dates",
+            "reason": "score=91 (years=29, numericDates=0, months=28, days=0, keywords=38, widget=0)"
+          },
+          {
+            "name": "Subzero",
+            "website": "https://www.subzeronyhc.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Eden",
+            "website": "http://iameden.eu/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Aftershock",
-            "website": "https://www.aftershockdj.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Brandon Wood",
-            "website": "https://www.brandonwoodmusic.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Broken Bones",
-            "website": "http://www.brokenbonesukhc.co.uk/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Jedd Hughes",
-            "website": "https://jeddhughes.com/",
+            "name": "Edna Stern",
+            "website": "http://www.ednastern.com/index.htm",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Jeff Walker",
-            "website": "https://carcass.uk.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Jim Robinson",
-            "website": "https://www.jimrobinsonmusic.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Rotten Sound",
-            "website": "http://www.rottensound.com/",
+            "name": "Mattin",
+            "website": "http://www.mattin.org/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Case",
-            "website": "https://caseontherocks.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Cham",
-            "website": "https://www.babycham.com",
+            "name": "Gisbert zu Knyphausen",
+            "website": "http://gisbertzuknyphausen.de/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Songs",
-            "website": "http://songs.band/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Dan Wilson",
-            "website": "http://www.danwilsonmusic.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Low Water",
-            "website": "http://lowwatermusic.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Truckfighters",
-            "website": "http://www.truckfighters.com",
-            "tourUrl": "https://www.truckfighters.com/tour-dates-updated/",
+            "name": "Within Temptation",
+            "website": "http://www.within-temptation.com/",
+            "tourUrl": "https://www.within-temptation.com/pages/tours-tickets-bandsintown",
             "pathPattern": "/tour",
-            "reason": "score=109 (years=5, numericDates=0, months=86, days=0, keywords=7, widget=1)"
-          },
-          {
-            "name": "Michael Ivins",
-            "website": "https://www.flaminglips.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Freakpower",
-            "website": "https://www.freakpower.com",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "George T. Sakato",
-            "website": "https://georgetsakato.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Georgia",
-            "website": "http://www.georgiauk.com/",
-            "tourUrl": "https://georgiauk.com/tour-dates",
-            "pathPattern": "/tour-dates",
-            "reason": "score=16 (years=0, numericDates=0, months=11, days=0, keywords=7, widget=0)"
-          },
-          {
-            "name": "Overload",
-            "website": "https://overload.pk/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
+            "reason": "score=10.5 (years=2, numericDates=0, months=1, days=1, keywords=10, widget=0)"
           }
         ],
         "skipped": [],
-        "applied": 20,
+        "applied": 10,
         "pending": null,
         "complete": true
       }
@@ -266,122 +146,81 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-11-27T13:29:22.381Z"
+        "triedAt": "2026-11-28T12:43:07.674Z"
       },
       {
         "index": 1,
         "tourUrl": null,
-        "triedAt": "2026-11-27T13:29:22.396Z"
+        "triedAt": "2026-11-28T12:43:07.688Z"
       },
       {
         "index": 2,
-        "tourUrl": null,
-        "triedAt": "2026-11-27T13:29:22.408Z"
+        "tourUrl": "https://joeybelladonna.com/calendar",
+        "triedAt": "2026-11-28T12:43:07.700Z"
       },
       {
         "index": 3,
-        "tourUrl": null,
-        "triedAt": "2026-11-27T13:29:22.423Z"
+        "tourUrl": "https://roykhanofficial.com/dates/",
+        "triedAt": "2026-11-28T12:43:07.709Z"
       },
       {
         "index": 4,
         "tourUrl": null,
-        "triedAt": "2026-11-27T13:29:22.435Z"
+        "triedAt": "2026-11-28T12:43:07.722Z"
       },
       {
         "index": 5,
         "tourUrl": null,
-        "triedAt": "2026-11-27T13:29:22.446Z"
+        "triedAt": "2026-11-28T12:43:07.731Z"
       },
       {
         "index": 6,
         "tourUrl": null,
-        "triedAt": "2026-11-27T13:29:22.457Z"
+        "triedAt": "2026-11-28T12:43:07.739Z"
       },
       {
         "index": 7,
         "tourUrl": null,
-        "triedAt": "2026-11-27T13:29:22.469Z"
+        "triedAt": "2026-11-28T12:43:07.747Z"
       },
       {
         "index": 8,
         "tourUrl": null,
-        "triedAt": "2026-11-27T13:29:22.480Z"
+        "triedAt": "2026-11-28T12:43:07.755Z"
       },
       {
         "index": 9,
-        "tourUrl": null,
-        "triedAt": "2026-11-27T13:29:22.488Z"
-      },
-      {
-        "index": 10,
-        "tourUrl": null,
-        "triedAt": "2026-11-27T13:29:52.121Z"
-      },
-      {
-        "index": 11,
-        "tourUrl": null,
-        "triedAt": "2026-11-27T13:29:52.140Z"
-      },
-      {
-        "index": 12,
-        "tourUrl": null,
-        "triedAt": "2026-11-27T13:29:52.153Z"
-      },
-      {
-        "index": 13,
-        "tourUrl": null,
-        "triedAt": "2026-11-27T13:29:52.164Z"
-      },
-      {
-        "index": 14,
-        "tourUrl": "https://www.truckfighters.com/tour-dates-updated/",
-        "triedAt": "2026-11-27T13:29:52.177Z"
-      },
-      {
-        "index": 15,
-        "tourUrl": null,
-        "triedAt": "2026-11-27T13:29:52.190Z"
-      },
-      {
-        "index": 16,
-        "tourUrl": null,
-        "triedAt": "2026-11-27T13:29:52.201Z"
-      },
-      {
-        "index": 17,
-        "tourUrl": null,
-        "triedAt": "2026-11-27T13:29:52.212Z"
-      },
-      {
-        "index": 18,
-        "tourUrl": "https://georgiauk.com/tour-dates",
-        "triedAt": "2026-11-27T13:29:52.224Z"
-      },
-      {
-        "index": 19,
-        "tourUrl": null,
-        "triedAt": "2026-11-27T13:29:52.233Z"
+        "tourUrl": "https://www.within-temptation.com/pages/tours-tickets-bandsintown",
+        "triedAt": "2026-11-28T12:43:07.763Z"
       }
     ],
     "audit": [
       {
-        "artist": "Truckfighters",
-        "website": "http://www.truckfighters.com",
-        "tourUrl": "https://www.truckfighters.com/tour-dates-updated/",
-        "pathPattern": "/tour",
-        "reason": "score=109 (years=5, numericDates=0, months=86, days=0, keywords=7, widget=1)",
-        "appliedAt": "2026-11-27T13:29:52.177Z",
-        "discoveryOperationId": "c829a97b-6a0e-4f89-85a2-9a0c1dcd1ef7:14"
+        "artist": "Joey Belladonna",
+        "website": "http://www.joeybelladonna.com",
+        "tourUrl": "https://joeybelladonna.com/calendar",
+        "pathPattern": "/calendar",
+        "reason": "score=124.5 (years=28, numericDates=0, months=51, days=25, keywords=39, widget=0)",
+        "appliedAt": "2026-11-28T12:43:07.700Z",
+        "discoveryOperationId": "f7d71430-3bcd-4806-8694-53aba1c86b0e:2"
       },
       {
-        "artist": "Georgia",
-        "website": "http://www.georgiauk.com/",
-        "tourUrl": "https://georgiauk.com/tour-dates",
-        "pathPattern": "/tour-dates",
-        "reason": "score=16 (years=0, numericDates=0, months=11, days=0, keywords=7, widget=0)",
-        "appliedAt": "2026-11-27T13:29:52.224Z",
-        "discoveryOperationId": "c829a97b-6a0e-4f89-85a2-9a0c1dcd1ef7:18"
+        "artist": "Roy Khan",
+        "website": "https://roykhanofficial.com/",
+        "tourUrl": "https://roykhanofficial.com/dates/",
+        "pathPattern": "/dates",
+        "reason": "score=91 (years=29, numericDates=0, months=28, days=0, keywords=38, widget=0)",
+        "appliedAt": "2026-11-28T12:43:07.709Z",
+        "discoveryOperationId": "f7d71430-3bcd-4806-8694-53aba1c86b0e:3"
+      },
+      {
+        "artist": "Within Temptation",
+        "website": "http://www.within-temptation.com/",
+        "tourUrl": "https://www.within-temptation.com/pages/tours-tickets-bandsintown",
+        "pathPattern": "/tour",
+        "reason": "score=10.5 (years=2, numericDates=0, months=1, days=1, keywords=10, widget=0)",
+        "appliedAt": "2026-11-28T12:43:07.763Z",
+        "discoveryOperationId": "f7d71430-3bcd-4806-8694-53aba1c86b0e:9"
       }
     ]
   }
