@@ -1,58 +1,63 @@
 {
-  "digest": "e6f26389e43201e78d4ea5ea7156ff9f52999ce288461d1c9a7ae197a21c0945",
+  "digest": "c49f0928f29954972384857ff218edad4145ea969fa7ad313c8d776fe6b7ae5e",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "a490d67646fc6f496858cffa2735f12dbc349dd2d11b2078d5f8f64ce6f95bed",
+      "digest": "733334a51130d1b6cebe7157ae4013e8d37b9f091d897a8f4de42a6c0483d7cb",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "f7d71430-3bcd-4806-8694-53aba1c86b0e",
-        "inputHash": "424a860de62ed4f8f54419fcbc8a15ee1f8e36507b61fc418c378ec2cd2e687b",
+        "id": "53cc77df-5324-45a6-a93c-1426e8f5d102",
+        "inputHash": "e621a552e98a011d15c87cc57e36d0649ea400a041649b6d2533e7460d54b061",
         "candidates": [
           {
-            "name": "Pierre Cochereau",
-            "website": "http://www.pierrecochereau.fr/"
+            "name": "Pentatonix",
+            "website": "https://www.ptxofficial.com"
           },
           {
-            "name": "Bros",
-            "website": "https://brosofficial.com"
+            "name": "Arcane",
+            "website": "https://arcane.band"
           },
           {
-            "name": "Joey Belladonna",
-            "website": "http://www.joeybelladonna.com"
+            "name": "Big & Rich",
+            "website": "http://www.bigandrich.com"
           },
           {
-            "name": "Roy Khan",
-            "website": "https://roykhanofficial.com/"
+            "name": "Chixdiggit",
+            "website": "http://www.chixdiggit.com"
           },
           {
-            "name": "Subzero",
-            "website": "https://www.subzeronyhc.com/"
+            "name": "Sam Brown",
+            "website": "http://www.sam-brown.com/"
           },
           {
-            "name": "Eden",
-            "website": "http://iameden.eu/"
+            "name": "Distance",
+            "website": "http://www.distancedubstep.com"
           },
           {
-            "name": "Edna Stern",
-            "website": "http://www.ednastern.com/index.htm"
+            "name": "Odia",
+            "website": "https://www.odiamusic.com/"
           },
           {
-            "name": "Mattin",
-            "website": "http://www.mattin.org/"
+            "name": "Rina Sawayama",
+            "website": "https://www.rina-sawayama.com/"
           },
           {
-            "name": "Gisbert zu Knyphausen",
-            "website": "http://gisbertzuknyphausen.de/"
+            "name": "Carolina Durante",
+            "website": "https://carolinadurante.com/"
           },
           {
-            "name": "Within Temptation",
-            "website": "http://www.within-temptation.com/"
+            "name": "Jerry Heil",
+            "website": "https://www.jerryheil.me/"
+          },
+          {
+            "name": "sadegh",
+            "website": "http://sadeghvahedi.com/"
           }
         ],
         "nameCounts": [
+          1,
           1,
           1,
           1,
@@ -66,78 +71,85 @@
         ],
         "results": [
           {
-            "name": "Pierre Cochereau",
-            "website": "http://www.pierrecochereau.fr/",
+            "name": "Pentatonix",
+            "website": "https://www.ptxofficial.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Arcane",
+            "website": "https://arcane.band",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Bros",
-            "website": "https://brosofficial.com",
+            "name": "Big & Rich",
+            "website": "http://www.bigandrich.com",
+            "tourUrl": "https://bigandrich.com/shows/",
+            "pathPattern": "/shows",
+            "reason": "score=9 (years=2, numericDates=0, months=0, days=0, keywords=6, widget=0)"
+          },
+          {
+            "name": "Chixdiggit",
+            "website": "http://www.chixdiggit.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Sam Brown",
+            "website": "http://www.sam-brown.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Distance",
+            "website": "http://www.distancedubstep.com",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Joey Belladonna",
-            "website": "http://www.joeybelladonna.com",
-            "tourUrl": "https://joeybelladonna.com/calendar",
-            "pathPattern": "/calendar",
-            "reason": "score=124.5 (years=28, numericDates=0, months=51, days=25, keywords=39, widget=0)"
+            "name": "Odia",
+            "website": "https://www.odiamusic.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Roy Khan",
-            "website": "https://roykhanofficial.com/",
-            "tourUrl": "https://roykhanofficial.com/dates/",
-            "pathPattern": "/dates",
-            "reason": "score=91 (years=29, numericDates=0, months=28, days=0, keywords=38, widget=0)"
-          },
-          {
-            "name": "Subzero",
-            "website": "https://www.subzeronyhc.com/",
+            "name": "Rina Sawayama",
+            "website": "https://www.rina-sawayama.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Eden",
-            "website": "http://iameden.eu/",
+            "name": "Carolina Durante",
+            "website": "https://carolinadurante.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Jerry Heil",
+            "website": "https://www.jerryheil.me/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Edna Stern",
-            "website": "http://www.ednastern.com/index.htm",
+            "name": "sadegh",
+            "website": "http://sadeghvahedi.com/",
             "tourUrl": null,
             "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Mattin",
-            "website": "http://www.mattin.org/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Gisbert zu Knyphausen",
-            "website": "http://gisbertzuknyphausen.de/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Within Temptation",
-            "website": "http://www.within-temptation.com/",
-            "tourUrl": "https://www.within-temptation.com/pages/tours-tickets-bandsintown",
-            "pathPattern": "/tour",
-            "reason": "score=10.5 (years=2, numericDates=0, months=1, days=1, keywords=10, widget=0)"
+            "reason": "Base website offline or DNS resolution failed"
           }
         ],
         "skipped": [],
-        "applied": 10,
+        "applied": 11,
         "pending": null,
         "complete": true
       }
@@ -146,81 +158,68 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-11-28T12:43:07.674Z"
+        "triedAt": "2026-11-29T12:56:49.959Z"
       },
       {
         "index": 1,
         "tourUrl": null,
-        "triedAt": "2026-11-28T12:43:07.688Z"
+        "triedAt": "2026-11-29T12:56:49.973Z"
       },
       {
         "index": 2,
-        "tourUrl": "https://joeybelladonna.com/calendar",
-        "triedAt": "2026-11-28T12:43:07.700Z"
+        "tourUrl": "https://bigandrich.com/shows/",
+        "triedAt": "2026-11-29T12:56:49.985Z"
       },
       {
         "index": 3,
-        "tourUrl": "https://roykhanofficial.com/dates/",
-        "triedAt": "2026-11-28T12:43:07.709Z"
+        "tourUrl": null,
+        "triedAt": "2026-11-29T12:56:49.995Z"
       },
       {
         "index": 4,
         "tourUrl": null,
-        "triedAt": "2026-11-28T12:43:07.722Z"
+        "triedAt": "2026-11-29T12:56:50.006Z"
       },
       {
         "index": 5,
         "tourUrl": null,
-        "triedAt": "2026-11-28T12:43:07.731Z"
+        "triedAt": "2026-11-29T12:56:50.013Z"
       },
       {
         "index": 6,
         "tourUrl": null,
-        "triedAt": "2026-11-28T12:43:07.739Z"
+        "triedAt": "2026-11-29T12:56:50.019Z"
       },
       {
         "index": 7,
         "tourUrl": null,
-        "triedAt": "2026-11-28T12:43:07.747Z"
+        "triedAt": "2026-11-29T12:56:50.024Z"
       },
       {
         "index": 8,
         "tourUrl": null,
-        "triedAt": "2026-11-28T12:43:07.755Z"
+        "triedAt": "2026-11-29T12:56:50.030Z"
       },
       {
         "index": 9,
-        "tourUrl": "https://www.within-temptation.com/pages/tours-tickets-bandsintown",
-        "triedAt": "2026-11-28T12:43:07.763Z"
+        "tourUrl": null,
+        "triedAt": "2026-11-29T12:56:50.035Z"
+      },
+      {
+        "index": 10,
+        "tourUrl": null,
+        "triedAt": "2026-11-29T12:56:52.606Z"
       }
     ],
     "audit": [
       {
-        "artist": "Joey Belladonna",
-        "website": "http://www.joeybelladonna.com",
-        "tourUrl": "https://joeybelladonna.com/calendar",
-        "pathPattern": "/calendar",
-        "reason": "score=124.5 (years=28, numericDates=0, months=51, days=25, keywords=39, widget=0)",
-        "appliedAt": "2026-11-28T12:43:07.700Z",
-        "discoveryOperationId": "f7d71430-3bcd-4806-8694-53aba1c86b0e:2"
-      },
-      {
-        "artist": "Roy Khan",
-        "website": "https://roykhanofficial.com/",
-        "tourUrl": "https://roykhanofficial.com/dates/",
-        "pathPattern": "/dates",
-        "reason": "score=91 (years=29, numericDates=0, months=28, days=0, keywords=38, widget=0)",
-        "appliedAt": "2026-11-28T12:43:07.709Z",
-        "discoveryOperationId": "f7d71430-3bcd-4806-8694-53aba1c86b0e:3"
-      },
-      {
-        "artist": "Within Temptation",
-        "website": "http://www.within-temptation.com/",
-        "tourUrl": "https://www.within-temptation.com/pages/tours-tickets-bandsintown",
-        "pathPattern": "/tour",
-        "reason": "score=10.5 (years=2, numericDates=0, months=1, days=1, keywords=10, widget=0)",
-        "appliedAt": "2026-11-28T12:43:07.763Z",
-        "discoveryOperationId": "f7d71430-3bcd-4806-8694-53aba1c86b0e:9"
+        "artist": "Big & Rich",
+        "website": "http://www.bigandrich.com",
+        "tourUrl": "https://bigandrich.com/shows/",
+        "pathPattern": "/shows",
+        "reason": "score=9 (years=2, numericDates=0, months=0, days=0, keywords=6, widget=0)",
+        "appliedAt": "2026-11-29T12:56:49.985Z",
+        "discoveryOperationId": "53cc77df-5324-45a6-a93c-1426e8f5d102:2"
       }
     ]
   }
