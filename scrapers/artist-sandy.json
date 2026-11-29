@@ -1,0 +1,17 @@
+{
+  "id": "artist-sandy",
+  "domain": "www.sandyoficial.com.br",
+  "url": "https://www.sandyoficial.com.br/agenda/",
+  "type": "static_selectors",
+  "selectors": {
+    "eventBlock": "div.agenda-items div.item",
+    "artistNameFallback": "Sandy",
+    "date": "div.data-item",
+    "ticketUrl": "a.btn-comprar",
+    "venue": "div.local-item",
+    "city": "div.cidade-item",
+    "venueNameFallback": "",
+    "cityNameFallback": "",
+    "countryNameFallback": "BR"
+  }
+}

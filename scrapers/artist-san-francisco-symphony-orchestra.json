@@ -1,0 +1,16 @@
+{
+  "id": "artist-san-francisco-symphony-orchestra",
+  "domain": "www.sfsymphony.org",
+  "url": "https://www.sfsymphony.org/buy-tickets/calendar",
+  "type": "static_selectors",
+  "selectors": {
+    "eventBlock": ".c-list-event--with-date",
+    "artistNameFallback": "San Francisco Symphony Orchestra",
+    "date": ".c-list-event__date",
+    "ticketUrl": ".c-list-event__link--text",
+    "venue": ".c-list-event__location",
+    "venueNameFallback": "",
+    "cityNameFallback": "San Francisco",
+    "countryNameFallback": "US"
+  }
+}

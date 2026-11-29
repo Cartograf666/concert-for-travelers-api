@@ -1,0 +1,17 @@
+{
+  "id": "artist-sandra-hall",
+  "domain": "www.sandrahall.com",
+  "url": "https://www.sandrahall.com/shows.html",
+  "type": "static_selectors",
+  "selectors": {
+    "eventBlock": ".show-item",
+    "artistNameFallback": "Sandra Hall",
+    "date": ".show-date",
+    "ticketUrl": ".ticket-link a",
+    "venue": ".show-venue",
+    "city": ".show-city",
+    "venueNameFallback": "",
+    "cityNameFallback": "",
+    "countryNameFallback": "US"
+  }
+}
