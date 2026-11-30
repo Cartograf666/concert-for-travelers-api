@@ -1,155 +1,59 @@
 {
-  "digest": "c49f0928f29954972384857ff218edad4145ea969fa7ad313c8d776fe6b7ae5e",
+  "digest": "e36d58a4740e97f2668a72c6ecff9a7638293f3fdd6f3d0c570a27a4b05856b2",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "733334a51130d1b6cebe7157ae4013e8d37b9f091d897a8f4de42a6c0483d7cb",
+      "digest": "e3c640ed72a08741011fbeb31265ee9f0eb439d1f5ff007e20cb07ae53a64fb8",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "53cc77df-5324-45a6-a93c-1426e8f5d102",
-        "inputHash": "e621a552e98a011d15c87cc57e36d0649ea400a041649b6d2533e7460d54b061",
+        "id": "2699b127-b6b8-4b00-b25b-bf86e161eb43",
+        "inputHash": "7b100e8e48321d2cb6306fcc8240f424f649d70bc02df9db5d65b2a0fbd8dd42",
         "candidates": [
           {
-            "name": "Pentatonix",
-            "website": "https://www.ptxofficial.com"
+            "name": "Silent Sanctuary",
+            "website": "https://silentsanctuary.com/"
           },
           {
-            "name": "Arcane",
-            "website": "https://arcane.band"
+            "name": "Danny Grissett",
+            "website": "http://dannygrissett.com/"
           },
           {
-            "name": "Big & Rich",
-            "website": "http://www.bigandrich.com"
-          },
-          {
-            "name": "Chixdiggit",
-            "website": "http://www.chixdiggit.com"
-          },
-          {
-            "name": "Sam Brown",
-            "website": "http://www.sam-brown.com/"
-          },
-          {
-            "name": "Distance",
-            "website": "http://www.distancedubstep.com"
-          },
-          {
-            "name": "Odia",
-            "website": "https://www.odiamusic.com/"
-          },
-          {
-            "name": "Rina Sawayama",
-            "website": "https://www.rina-sawayama.com/"
-          },
-          {
-            "name": "Carolina Durante",
-            "website": "https://carolinadurante.com/"
-          },
-          {
-            "name": "Jerry Heil",
-            "website": "https://www.jerryheil.me/"
-          },
-          {
-            "name": "sadegh",
-            "website": "http://sadeghvahedi.com/"
+            "name": "The Wall",
+            "website": "https://www.pinkfloyd.com/"
           }
         ],
         "nameCounts": [
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
           1,
           1,
           1
         ],
         "results": [
           {
-            "name": "Pentatonix",
-            "website": "https://www.ptxofficial.com",
+            "name": "Silent Sanctuary",
+            "website": "https://silentsanctuary.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Arcane",
-            "website": "https://arcane.band",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
+            "name": "Danny Grissett",
+            "website": "http://dannygrissett.com/",
+            "tourUrl": "https://dannygrissett.com/events",
+            "pathPattern": "/events",
+            "reason": "score=31 (years=5, numericDates=8, months=0, days=0, keywords=16, widget=0)"
           },
           {
-            "name": "Big & Rich",
-            "website": "http://www.bigandrich.com",
-            "tourUrl": "https://bigandrich.com/shows/",
-            "pathPattern": "/shows",
-            "reason": "score=9 (years=2, numericDates=0, months=0, days=0, keywords=6, widget=0)"
-          },
-          {
-            "name": "Chixdiggit",
-            "website": "http://www.chixdiggit.com",
+            "name": "The Wall",
+            "website": "https://www.pinkfloyd.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Sam Brown",
-            "website": "http://www.sam-brown.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Distance",
-            "website": "http://www.distancedubstep.com",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Odia",
-            "website": "https://www.odiamusic.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Rina Sawayama",
-            "website": "https://www.rina-sawayama.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Carolina Durante",
-            "website": "https://carolinadurante.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Jerry Heil",
-            "website": "https://www.jerryheil.me/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "sadegh",
-            "website": "http://sadeghvahedi.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
           }
         ],
         "skipped": [],
-        "applied": 11,
+        "applied": 3,
         "pending": null,
         "complete": true
       }
@@ -158,68 +62,28 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-11-29T12:56:49.959Z"
+        "triedAt": "2026-11-30T14:54:34.111Z"
       },
       {
         "index": 1,
-        "tourUrl": null,
-        "triedAt": "2026-11-29T12:56:49.973Z"
+        "tourUrl": "https://dannygrissett.com/events",
+        "triedAt": "2026-11-30T14:54:34.125Z"
       },
       {
         "index": 2,
-        "tourUrl": "https://bigandrich.com/shows/",
-        "triedAt": "2026-11-29T12:56:49.985Z"
-      },
-      {
-        "index": 3,
         "tourUrl": null,
-        "triedAt": "2026-11-29T12:56:49.995Z"
-      },
-      {
-        "index": 4,
-        "tourUrl": null,
-        "triedAt": "2026-11-29T12:56:50.006Z"
-      },
-      {
-        "index": 5,
-        "tourUrl": null,
-        "triedAt": "2026-11-29T12:56:50.013Z"
-      },
-      {
-        "index": 6,
-        "tourUrl": null,
-        "triedAt": "2026-11-29T12:56:50.019Z"
-      },
-      {
-        "index": 7,
-        "tourUrl": null,
-        "triedAt": "2026-11-29T12:56:50.024Z"
-      },
-      {
-        "index": 8,
-        "tourUrl": null,
-        "triedAt": "2026-11-29T12:56:50.030Z"
-      },
-      {
-        "index": 9,
-        "tourUrl": null,
-        "triedAt": "2026-11-29T12:56:50.035Z"
-      },
-      {
-        "index": 10,
-        "tourUrl": null,
-        "triedAt": "2026-11-29T12:56:52.606Z"
+        "triedAt": "2026-11-30T14:54:34.137Z"
       }
     ],
     "audit": [
       {
-        "artist": "Big & Rich",
-        "website": "http://www.bigandrich.com",
-        "tourUrl": "https://bigandrich.com/shows/",
-        "pathPattern": "/shows",
-        "reason": "score=9 (years=2, numericDates=0, months=0, days=0, keywords=6, widget=0)",
-        "appliedAt": "2026-11-29T12:56:49.985Z",
-        "discoveryOperationId": "53cc77df-5324-45a6-a93c-1426e8f5d102:2"
+        "artist": "Danny Grissett",
+        "website": "http://dannygrissett.com/",
+        "tourUrl": "https://dannygrissett.com/events",
+        "pathPattern": "/events",
+        "reason": "score=31 (years=5, numericDates=8, months=0, days=0, keywords=16, widget=0)",
+        "appliedAt": "2026-11-30T14:54:34.125Z",
+        "discoveryOperationId": "2699b127-b6b8-4b00-b25b-bf86e161eb43:1"
       }
     ]
   }
