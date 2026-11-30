@@ -1,0 +1,17 @@
+{
+  "id": "artist-sarah-jane-morris-singer",
+  "domain": "www.sarahjanemorris.co.uk",
+  "url": "https://www.sarahjanemorris.co.uk/concerts",
+  "type": "static_selectors",
+  "selectors": {
+    "eventBlock": "div.sjm-event",
+    "artistNameFallback": "Sarah Jane Morris",
+    "date": "div.sjm-event-date",
+    "ticketUrl": "a.sjm-event-button",
+    "venue": "div.sjm-event-venue span:nth-child(2)",
+    "city": "div.sjm-event-venue span:nth-child(1)",
+    "venueNameFallback": "",
+    "cityNameFallback": "",
+    "countryNameFallback": "IT"
+  }
+}

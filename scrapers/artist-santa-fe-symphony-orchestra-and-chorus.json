@@ -1,0 +1,16 @@
+{
+  "id": "artist-santa-fe-symphony-orchestra-and-chorus",
+  "domain": "santafesymphony.org",
+  "url": "https://santafesymphony.org/upcoming-events",
+  "type": "static_selectors",
+  "selectors": {
+    "eventBlock": "div.events-grid-item",
+    "artistNameFallback": "Santa Fe Symphony Orchestra and Chorus",
+    "date": "div.event-date",
+    "ticketUrl": "div.events-grid-item a.button",
+    "venue": "div.event-venue",
+    "venueNameFallback": "",
+    "cityNameFallback": "Santa Fe",
+    "countryNameFallback": "US"
+  }
+}
