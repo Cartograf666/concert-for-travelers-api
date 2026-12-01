@@ -1,59 +1,239 @@
 {
-  "digest": "e36d58a4740e97f2668a72c6ecff9a7638293f3fdd6f3d0c570a27a4b05856b2",
+  "digest": "d2ef21e448d40371a21f9d460b01268192692eab39910b2d8e2199ef67449061",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "e3c640ed72a08741011fbeb31265ee9f0eb439d1f5ff007e20cb07ae53a64fb8",
+      "digest": "a0192eac6715e10d84021f7ccae9613925cc14759190895777838ee014a822e5",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "2699b127-b6b8-4b00-b25b-bf86e161eb43",
-        "inputHash": "7b100e8e48321d2cb6306fcc8240f424f649d70bc02df9db5d65b2a0fbd8dd42",
+        "id": "9614c9e7-4d10-4f54-bc02-e9be5f2076a1",
+        "inputHash": "f170dfe05446339df602e5dde53d8eaf0257172d819f5ca6404cfb8feae4f64f",
         "candidates": [
           {
-            "name": "Silent Sanctuary",
-            "website": "https://silentsanctuary.com/"
+            "name": "Penzance",
+            "website": "https://penzance.bandcamp.com/"
           },
           {
-            "name": "Danny Grissett",
-            "website": "http://dannygrissett.com/"
+            "name": "Blue Effect",
+            "website": "http://www.blueeffect.cz/"
           },
           {
-            "name": "The Wall",
-            "website": "https://www.pinkfloyd.com/"
+            "name": "Jake Miller",
+            "website": "https://www.jakemiller.com/"
+          },
+          {
+            "name": "Kyu Sakamoto",
+            "website": "http://www.kyu-sakamoto.com/"
+          },
+          {
+            "name": "SebastiAn",
+            "website": "http://www.myspace.com/0sebastian0"
+          },
+          {
+            "name": "SOJA",
+            "website": "https://www.sojamusic.com/"
+          },
+          {
+            "name": "Loïc Nottet",
+            "website": "http://www.loicnottet.com/"
+          },
+          {
+            "name": "Tears For Fears",
+            "website": "http://tearsforfears.com/"
+          },
+          {
+            "name": "Macha",
+            "website": "http://www.macha.org/"
+          },
+          {
+            "name": "Masters At Work",
+            "website": "http://mastersatworkinc.com/"
+          },
+          {
+            "name": "Medicine 8",
+            "website": "https://medicine8.bandcamp.com/"
+          },
+          {
+            "name": "Undergrunn",
+            "website": "https://www.undergrunn.no/"
+          },
+          {
+            "name": "Fish",
+            "website": "https://fishmusic.scot/"
+          },
+          {
+            "name": "Nathan Bell",
+            "website": "http://www.nathanbellmusic.com/"
+          },
+          {
+            "name": "Nükhet Duru",
+            "website": "https://nukhetduru.com"
+          },
+          {
+            "name": "Wapstan",
+            "website": "https://www.wapstan.com/"
+          },
+          {
+            "name": "Will Atkinson",
+            "website": "https://www.willatkinson.co.uk/"
+          },
+          {
+            "name": "Sarah Whatmore",
+            "website": "https://sarahwhatmore.co.uk/"
           }
         ],
         "nameCounts": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
           1,
           1,
           1
         ],
         "results": [
           {
-            "name": "Silent Sanctuary",
-            "website": "https://silentsanctuary.com/",
+            "name": "Penzance",
+            "website": "https://penzance.bandcamp.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Danny Grissett",
-            "website": "http://dannygrissett.com/",
-            "tourUrl": "https://dannygrissett.com/events",
-            "pathPattern": "/events",
-            "reason": "score=31 (years=5, numericDates=8, months=0, days=0, keywords=16, widget=0)"
+            "name": "Blue Effect",
+            "website": "http://www.blueeffect.cz/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
           },
           {
-            "name": "The Wall",
-            "website": "https://www.pinkfloyd.com/",
+            "name": "Jake Miller",
+            "website": "https://www.jakemiller.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Kyu Sakamoto",
+            "website": "http://www.kyu-sakamoto.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "SebastiAn",
+            "website": "http://www.myspace.com/0sebastian0",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "SOJA",
+            "website": "https://www.sojamusic.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Loïc Nottet",
+            "website": "http://www.loicnottet.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Tears For Fears",
+            "website": "http://tearsforfears.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Macha",
+            "website": "http://www.macha.org/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Masters At Work",
+            "website": "http://mastersatworkinc.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Medicine 8",
+            "website": "https://medicine8.bandcamp.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Undergrunn",
+            "website": "https://www.undergrunn.no/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Fish",
+            "website": "https://fishmusic.scot/",
+            "tourUrl": "https://fishmusic.scot/touring/",
+            "pathPattern": "/tour",
+            "reason": "score=14 (years=1, numericDates=0, months=5, days=4, keywords=75, widget=0)"
+          },
+          {
+            "name": "Nathan Bell",
+            "website": "http://www.nathanbellmusic.com/",
+            "tourUrl": "https://www.nathanbellmusic.com/schedule",
+            "pathPattern": "/schedule",
+            "reason": "score=245 (years=0, numericDates=0, months=180, days=120, keywords=149, widget=0)"
+          },
+          {
+            "name": "Nükhet Duru",
+            "website": "https://nukhetduru.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Wapstan",
+            "website": "https://www.wapstan.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Will Atkinson",
+            "website": "https://www.willatkinson.co.uk/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Sarah Whatmore",
+            "website": "https://sarahwhatmore.co.uk/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           }
         ],
         "skipped": [],
-        "applied": 3,
+        "applied": 18,
         "pending": null,
         "complete": true
       }
@@ -62,28 +242,112 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-11-30T14:54:34.111Z"
+        "triedAt": "2026-12-01T22:14:33.859Z"
       },
       {
         "index": 1,
-        "tourUrl": "https://dannygrissett.com/events",
-        "triedAt": "2026-11-30T14:54:34.125Z"
+        "tourUrl": null,
+        "triedAt": "2026-12-01T22:14:33.873Z"
       },
       {
         "index": 2,
         "tourUrl": null,
-        "triedAt": "2026-11-30T14:54:34.137Z"
+        "triedAt": "2026-12-01T22:14:33.884Z"
+      },
+      {
+        "index": 3,
+        "tourUrl": null,
+        "triedAt": "2026-12-01T22:14:33.894Z"
+      },
+      {
+        "index": 4,
+        "tourUrl": null,
+        "triedAt": "2026-12-01T22:14:33.908Z"
+      },
+      {
+        "index": 5,
+        "tourUrl": null,
+        "triedAt": "2026-12-01T22:14:33.917Z"
+      },
+      {
+        "index": 6,
+        "tourUrl": null,
+        "triedAt": "2026-12-01T22:14:33.926Z"
+      },
+      {
+        "index": 7,
+        "tourUrl": null,
+        "triedAt": "2026-12-01T22:14:33.934Z"
+      },
+      {
+        "index": 8,
+        "tourUrl": null,
+        "triedAt": "2026-12-01T22:14:33.943Z"
+      },
+      {
+        "index": 9,
+        "tourUrl": null,
+        "triedAt": "2026-12-01T22:14:33.951Z"
+      },
+      {
+        "index": 10,
+        "tourUrl": null,
+        "triedAt": "2026-12-01T22:14:57.268Z"
+      },
+      {
+        "index": 11,
+        "tourUrl": null,
+        "triedAt": "2026-12-01T22:14:57.280Z"
+      },
+      {
+        "index": 12,
+        "tourUrl": "https://fishmusic.scot/touring/",
+        "triedAt": "2026-12-01T22:14:57.291Z"
+      },
+      {
+        "index": 13,
+        "tourUrl": "https://www.nathanbellmusic.com/schedule",
+        "triedAt": "2026-12-01T22:14:57.301Z"
+      },
+      {
+        "index": 14,
+        "tourUrl": null,
+        "triedAt": "2026-12-01T22:14:57.313Z"
+      },
+      {
+        "index": 15,
+        "tourUrl": null,
+        "triedAt": "2026-12-01T22:14:57.323Z"
+      },
+      {
+        "index": 16,
+        "tourUrl": null,
+        "triedAt": "2026-12-01T22:14:57.334Z"
+      },
+      {
+        "index": 17,
+        "tourUrl": null,
+        "triedAt": "2026-12-01T22:14:57.345Z"
       }
     ],
     "audit": [
       {
-        "artist": "Danny Grissett",
-        "website": "http://dannygrissett.com/",
-        "tourUrl": "https://dannygrissett.com/events",
-        "pathPattern": "/events",
-        "reason": "score=31 (years=5, numericDates=8, months=0, days=0, keywords=16, widget=0)",
-        "appliedAt": "2026-11-30T14:54:34.125Z",
-        "discoveryOperationId": "2699b127-b6b8-4b00-b25b-bf86e161eb43:1"
+        "artist": "Fish",
+        "website": "https://fishmusic.scot/",
+        "tourUrl": "https://fishmusic.scot/touring/",
+        "pathPattern": "/tour",
+        "reason": "score=14 (years=1, numericDates=0, months=5, days=4, keywords=75, widget=0)",
+        "appliedAt": "2026-12-01T22:14:57.291Z",
+        "discoveryOperationId": "9614c9e7-4d10-4f54-bc02-e9be5f2076a1:12"
+      },
+      {
+        "artist": "Nathan Bell",
+        "website": "http://www.nathanbellmusic.com/",
+        "tourUrl": "https://www.nathanbellmusic.com/schedule",
+        "pathPattern": "/schedule",
+        "reason": "score=245 (years=0, numericDates=0, months=180, days=120, keywords=149, widget=0)",
+        "appliedAt": "2026-12-01T22:14:57.301Z",
+        "discoveryOperationId": "9614c9e7-4d10-4f54-bc02-e9be5f2076a1:13"
       }
     ]
   }
