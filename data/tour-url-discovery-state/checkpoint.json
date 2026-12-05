@@ -1,91 +1,86 @@
 {
-  "digest": "8056865577985cc46a481edbb73e0a8e35fdc5d8b26535fba50e1d4c41bd2003",
+  "digest": "214e70febdf31d9c6b2a19a1cb2900b5802572fc66b79d2965a580eeb7a0b1d2",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "b3cf307f9db135d72e0d439a1c39ccdcf2099ff200911d16a988866952054fe3",
+      "digest": "83de0ab73579018f5af94fc2472faa868ec74be4d5e2e107cca8f9c6852122fd",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "57f61240-75d6-4106-9220-0ab885a2e062",
-        "inputHash": "fb005b72751a023375279992f96698e6568b0f3853c7b6a655cbc43205289776",
+        "id": "4786b251-dfb3-4baa-88de-39990ced939f",
+        "inputHash": "c6f1a1bb0d9d5ed8e82845115daed1a4716ebf14afc7fc7a590a19faa3f97c87",
         "candidates": [
           {
-            "name": "Big Ass",
-            "website": "https://www.bigassrockband.com"
+            "name": "Brandy",
+            "website": "http://www.4everbrandy.com/"
           },
           {
-            "name": "James \"Munky\" Shaffer",
-            "website": "http://www.munky.com/"
+            "name": "Bucovina",
+            "website": "https://bucovina.band/"
           },
           {
-            "name": "John Butler Trio",
-            "website": "https://johnbutlertrio.com/"
+            "name": "Catch 22",
+            "website": "http://www.njcatch22.com/"
           },
           {
-            "name": "Juan Luis Guerra",
-            "website": "http://www.juanluisguerra.com/"
+            "name": "Charly B",
+            "website": "http://charlyb.com/"
           },
           {
-            "name": "Kansas City Symphony",
-            "website": "https://www.kcsymphony.org"
+            "name": "Consorzio Suonatori Indipendenti",
+            "website": "http://www.csi-annigloriose.it/"
           },
           {
-            "name": "Slick Rick",
-            "website": "https://www.slickrickisart.com/"
+            "name": "Couch",
+            "website": "http://www.couchmusik.de/"
           },
           {
-            "name": "Slim",
-            "website": "https://www.therealslim.com/"
+            "name": "Crippled Black Phoenix",
+            "website": "http://crippledblackphoenix.net/"
           },
           {
-            "name": "Spencer James",
-            "website": "http://www.spencerjames.biz/"
+            "name": "Samy Deluxe",
+            "website": "http://www.samy-deluxe.de/"
           },
           {
-            "name": "Lin-Manuel Miranda",
-            "website": "http://linmanuel.com/"
+            "name": "The Hedrons",
+            "website": "http://www.thehedrons.com/"
           },
           {
-            "name": "Love/Hate",
-            "website": "http://www.lovehate.com/"
+            "name": "The Miracles",
+            "website": "https://www.themiracleslive.com/"
           },
           {
-            "name": "Luci",
-            "website": "https://www.whoisluci.com/"
+            "name": "The Naked Brothers Band",
+            "website": "https://www.nickwolff.com"
           },
           {
-            "name": "Lucy Spraggan",
-            "website": "http://www.lucyspraggan.com/"
+            "name": "Tommy Tee",
+            "website": "https://www.tommytee.com"
           },
           {
-            "name": "The Goodies",
-            "website": "https://www.goodiesruleok.com"
+            "name": "Erik Satie",
+            "website": "http://www.erik-satie.com"
           },
           {
-            "name": "The Machines",
-            "website": "https://www.themachinesband.com"
+            "name": "Glen Matlock",
+            "website": "https://glenmatlock.co.uk/"
           },
           {
-            "name": "Ecco2K",
-            "website": "https://ecco2k.store/"
+            "name": "Waltari",
+            "website": "http://www.waltariband.com/"
           },
           {
-            "name": "Marcus Thompson",
-            "website": "http://www.oldskooldjs.com/"
+            "name": "Section 5",
+            "website": "http://www.section5.eu/"
           },
           {
-            "name": "Melissa de la Cruz",
-            "website": "http://www.melissa-delacruz.com/"
-          },
-          {
-            "name": "Vintersorg",
-            "website": "http://www.vintersorg.se/"
+            "name": "Scott Ross",
+            "website": "https://www.scottross.art/"
           }
         ],
         "nameCounts": [
-          1,
           1,
           1,
           1,
@@ -106,134 +101,127 @@
         ],
         "results": [
           {
-            "name": "Big Ass",
-            "website": "https://www.bigassrockband.com",
+            "name": "Brandy",
+            "website": "http://www.4everbrandy.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Bucovina",
+            "website": "https://bucovina.band/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Catch 22",
+            "website": "http://www.njcatch22.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Charly B",
+            "website": "http://charlyb.com/",
+            "tourUrl": "http://charlyb.com/events-2/",
+            "pathPattern": "/events",
+            "reason": "score=68 (years=0, numericDates=31, months=0, days=2, keywords=11, widget=0)"
+          },
+          {
+            "name": "Consorzio Suonatori Indipendenti",
+            "website": "http://www.csi-annigloriose.it/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "James \"Munky\" Shaffer",
-            "website": "http://www.munky.com/",
+            "name": "Couch",
+            "website": "http://www.couchmusik.de/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "John Butler Trio",
-            "website": "https://johnbutlertrio.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Juan Luis Guerra",
-            "website": "http://www.juanluisguerra.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Kansas City Symphony",
-            "website": "https://www.kcsymphony.org",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Slick Rick",
-            "website": "https://www.slickrickisart.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Slim",
-            "website": "https://www.therealslim.com/",
+            "name": "Crippled Black Phoenix",
+            "website": "http://crippledblackphoenix.net/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Spencer James",
-            "website": "http://www.spencerjames.biz/",
+            "name": "Samy Deluxe",
+            "website": "http://www.samy-deluxe.de/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Lin-Manuel Miranda",
-            "website": "http://linmanuel.com/",
+            "name": "The Hedrons",
+            "website": "http://www.thehedrons.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Love/Hate",
-            "website": "http://www.lovehate.com/",
+            "name": "The Miracles",
+            "website": "https://www.themiracleslive.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "The Naked Brothers Band",
+            "website": "https://www.nickwolff.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Tommy Tee",
+            "website": "https://www.tommytee.com",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Luci",
-            "website": "https://www.whoisluci.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Lucy Spraggan",
-            "website": "http://www.lucyspraggan.com/",
+            "name": "Erik Satie",
+            "website": "http://www.erik-satie.com",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "The Goodies",
-            "website": "https://www.goodiesruleok.com",
+            "name": "Glen Matlock",
+            "website": "https://glenmatlock.co.uk/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "The Machines",
-            "website": "https://www.themachinesband.com",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Ecco2K",
-            "website": "https://ecco2k.store/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Marcus Thompson",
-            "website": "http://www.oldskooldjs.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Melissa de la Cruz",
-            "website": "http://www.melissa-delacruz.com/",
-            "tourUrl": "https://melissa-delacruz.com/2014/live-google-hangout-with-richelle-mead-melissa-de/",
+            "name": "Waltari",
+            "website": "http://www.waltariband.com/",
+            "tourUrl": "https://www.waltariband.com/live/",
             "pathPattern": "/live",
-            "reason": "score=131.5 (years=1, numericDates=0, months=125, days=1, keywords=4, widget=0)"
+            "reason": "score=21 (years=2, numericDates=0, months=4, days=0, keywords=10, widget=1)"
           },
           {
-            "name": "Vintersorg",
-            "website": "http://www.vintersorg.se/",
+            "name": "Section 5",
+            "website": "http://www.section5.eu/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Scott Ross",
+            "website": "https://www.scottross.art/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           }
         ],
         "skipped": [],
-        "applied": 18,
+        "applied": 17,
         "pending": null,
         "complete": true
       }
@@ -242,103 +230,107 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-12-04T04:58:45.014Z"
+        "triedAt": "2026-12-05T12:57:15.746Z"
       },
       {
         "index": 1,
         "tourUrl": null,
-        "triedAt": "2026-12-04T04:58:45.033Z"
+        "triedAt": "2026-12-05T12:57:15.769Z"
       },
       {
         "index": 2,
         "tourUrl": null,
-        "triedAt": "2026-12-04T04:58:45.045Z"
+        "triedAt": "2026-12-05T12:57:15.785Z"
       },
       {
         "index": 3,
-        "tourUrl": null,
-        "triedAt": "2026-12-04T04:58:45.058Z"
+        "tourUrl": "http://charlyb.com/events-2/",
+        "triedAt": "2026-12-05T12:57:15.801Z"
       },
       {
         "index": 4,
         "tourUrl": null,
-        "triedAt": "2026-12-04T04:58:45.069Z"
+        "triedAt": "2026-12-05T12:57:15.821Z"
       },
       {
         "index": 5,
         "tourUrl": null,
-        "triedAt": "2026-12-04T04:58:45.079Z"
+        "triedAt": "2026-12-05T12:57:15.837Z"
       },
       {
         "index": 6,
         "tourUrl": null,
-        "triedAt": "2026-12-04T04:58:45.087Z"
+        "triedAt": "2026-12-05T12:57:15.854Z"
       },
       {
         "index": 7,
         "tourUrl": null,
-        "triedAt": "2026-12-04T04:58:45.095Z"
+        "triedAt": "2026-12-05T12:57:15.871Z"
       },
       {
         "index": 8,
         "tourUrl": null,
-        "triedAt": "2026-12-04T04:58:45.101Z"
+        "triedAt": "2026-12-05T12:57:15.888Z"
       },
       {
         "index": 9,
         "tourUrl": null,
-        "triedAt": "2026-12-04T04:58:45.107Z"
+        "triedAt": "2026-12-05T12:57:15.904Z"
       },
       {
         "index": 10,
         "tourUrl": null,
-        "triedAt": "2026-12-04T04:59:05.480Z"
+        "triedAt": "2026-12-05T12:57:57.642Z"
       },
       {
         "index": 11,
         "tourUrl": null,
-        "triedAt": "2026-12-04T04:59:05.491Z"
+        "triedAt": "2026-12-05T12:57:57.658Z"
       },
       {
         "index": 12,
         "tourUrl": null,
-        "triedAt": "2026-12-04T04:59:05.505Z"
+        "triedAt": "2026-12-05T12:57:57.674Z"
       },
       {
         "index": 13,
         "tourUrl": null,
-        "triedAt": "2026-12-04T04:59:05.513Z"
+        "triedAt": "2026-12-05T12:57:57.693Z"
       },
       {
         "index": 14,
-        "tourUrl": null,
-        "triedAt": "2026-12-04T04:59:05.519Z"
+        "tourUrl": "https://www.waltariband.com/live/",
+        "triedAt": "2026-12-05T12:57:57.710Z"
       },
       {
         "index": 15,
         "tourUrl": null,
-        "triedAt": "2026-12-04T04:59:05.524Z"
+        "triedAt": "2026-12-05T12:57:57.726Z"
       },
       {
         "index": 16,
-        "tourUrl": "https://melissa-delacruz.com/2014/live-google-hangout-with-richelle-mead-melissa-de/",
-        "triedAt": "2026-12-04T04:59:05.529Z"
-      },
-      {
-        "index": 17,
         "tourUrl": null,
-        "triedAt": "2026-12-04T04:59:05.533Z"
+        "triedAt": "2026-12-05T12:57:57.742Z"
       }
     ],
     "audit": [
       {
-        "artist": "Melissa de la Cruz",
-        "website": "http://www.melissa-delacruz.com/",
-        "tourUrl": "https://melissa-delacruz.com/2014/live-google-hangout-with-richelle-mead-melissa-de/",
+        "artist": "Charly B",
+        "website": "http://charlyb.com/",
+        "tourUrl": "http://charlyb.com/events-2/",
+        "pathPattern": "/events",
+        "reason": "score=68 (years=0, numericDates=31, months=0, days=2, keywords=11, widget=0)",
+        "appliedAt": "2026-12-05T12:57:15.801Z",
+        "discoveryOperationId": "4786b251-dfb3-4baa-88de-39990ced939f:3"
+      },
+      {
+        "artist": "Waltari",
+        "website": "http://www.waltariband.com/",
+        "tourUrl": "https://www.waltariband.com/live/",
         "pathPattern": "/live",
-        "reason": "score=131.5 (years=1, numericDates=0, months=125, days=1, keywords=4, widget=0)",
-        "appliedAt": "2026-12-04T04:59:05.529Z",
-        "discoveryOperationId": "57f61240-75d6-4106-9220-0ab885a2e062:16"
+        "reason": "score=21 (years=2, numericDates=0, months=4, days=0, keywords=10, widget=1)",
+        "appliedAt": "2026-12-05T12:57:57.710Z",
+        "discoveryOperationId": "4786b251-dfb3-4baa-88de-39990ced939f:14"
       }
     ]
   }
