@@ -1,79 +1,34 @@
 {
-  "digest": "20e14df008bf42f255e2ca867b0858c1ffe5262e336064537e0845acd4c4f4ca",
+  "digest": "184045e56cbdd8219a8d660856cfd788f5b697b661f9c30f461971e8615e0c99",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "efcaaa941eaf29fa93cdf404eefc36c1afa8ab60f56842f1892ed69a4b41a204",
+      "digest": "b76e39552b3f1557a46c585721a02c45437bd4f371615b04331456f7301ed7a7",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "57565b0b-c745-487a-840d-29cf8a8cc5db",
-        "inputHash": "e9eab38d196ad41a63c7f1d5f50c3d9992c0fab0ee335976a28cb1b3d94fb730",
+        "id": "541f2562-ed61-4d26-ab9b-00500fbe8776",
+        "inputHash": "8ad74c63db108c651bc9c13ca5234cbe6b1c21342237145b4b7619048b4f0042",
         "candidates": [
           {
-            "name": "Bev Bevan",
-            "website": "http://www.face-the-music.de/bev_e.html"
+            "name": "Bill Doggett",
+            "website": "http://www.billdoggett.com"
           },
           {
-            "name": "Brian Auger",
-            "website": "http://www.brianauger.com/"
+            "name": "Kryštof",
+            "website": "http://krystof.net"
           },
           {
-            "name": "Chuck Negron",
-            "website": "https://www.chucknegron.com/"
+            "name": "L'Arc-en-Ciel",
+            "website": "https://larc-en-ciel.com/"
           },
           {
-            "name": "Clor",
-            "website": "http://www.clor.co.uk"
-          },
-          {
-            "name": "Smokey Bubblin' B",
-            "website": "https://www.smokeybubblinb.com/"
-          },
-          {
-            "name": "Donkeyboy",
-            "website": "https://www.donkeyboy.no"
-          },
-          {
-            "name": "T'Pau",
-            "website": "http://www.tpau.co.uk/"
-          },
-          {
-            "name": "The Supernaturals",
-            "website": "http://www.thesupernaturalsofficial.com/"
-          },
-          {
-            "name": "Tony Blair",
-            "website": "http://www.tonyblairoffice.org/"
-          },
-          {
-            "name": "Maurice \"Mobetta\" Brown",
-            "website": "https://mauricebrown.net/"
-          },
-          {
-            "name": "MC Ren",
-            "website": "https://www.mcrencpt.com/"
-          },
-          {
-            "name": "Michel Polnareff",
-            "website": "https://www.polnareff.com/"
-          },
-          {
-            "name": "Onetwo",
-            "website": "https://www.onetwomusic.com/"
+            "name": "Ultramagnetic MCs",
+            "website": "https://ultramagneticmcs.com/"
           }
         ],
         "nameCounts": [
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
           1,
           1,
           1,
@@ -81,99 +36,36 @@
         ],
         "results": [
           {
-            "name": "Bev Bevan",
-            "website": "http://www.face-the-music.de/bev_e.html",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Brian Auger",
-            "website": "http://www.brianauger.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Chuck Negron",
-            "website": "https://www.chucknegron.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Clor",
-            "website": "http://www.clor.co.uk",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Smokey Bubblin' B",
-            "website": "https://www.smokeybubblinb.com/",
+            "name": "Bill Doggett",
+            "website": "http://www.billdoggett.com",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Donkeyboy",
-            "website": "https://www.donkeyboy.no",
+            "name": "Kryštof",
+            "website": "http://krystof.net",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "T'Pau",
-            "website": "http://www.tpau.co.uk/",
-            "tourUrl": "https://tpau.co.uk/tours/",
-            "pathPattern": "/tour",
-            "reason": "score=37.5 (years=11, numericDates=0, months=8, days=5, keywords=10, widget=0)"
-          },
-          {
-            "name": "The Supernaturals",
-            "website": "http://www.thesupernaturalsofficial.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Tony Blair",
-            "website": "http://www.tonyblairoffice.org/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Maurice \"Mobetta\" Brown",
-            "website": "https://mauricebrown.net/",
+            "name": "L'Arc-en-Ciel",
+            "website": "https://larc-en-ciel.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "MC Ren",
-            "website": "https://www.mcrencpt.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Michel Polnareff",
-            "website": "https://www.polnareff.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Onetwo",
-            "website": "https://www.onetwomusic.com/",
+            "name": "Ultramagnetic MCs",
+            "website": "https://ultramagneticmcs.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           }
         ],
         "skipped": [],
-        "applied": 13,
+        "applied": 4,
         "pending": null,
         "complete": true
       }
@@ -182,79 +74,24 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-12-06T12:53:34.318Z"
+        "triedAt": "2026-12-07T14:41:45.759Z"
       },
       {
         "index": 1,
         "tourUrl": null,
-        "triedAt": "2026-12-06T12:53:34.334Z"
+        "triedAt": "2026-12-07T14:41:45.776Z"
       },
       {
         "index": 2,
         "tourUrl": null,
-        "triedAt": "2026-12-06T12:53:34.350Z"
+        "triedAt": "2026-12-07T14:41:45.788Z"
       },
       {
         "index": 3,
         "tourUrl": null,
-        "triedAt": "2026-12-06T12:53:34.365Z"
-      },
-      {
-        "index": 4,
-        "tourUrl": null,
-        "triedAt": "2026-12-06T12:53:34.382Z"
-      },
-      {
-        "index": 5,
-        "tourUrl": null,
-        "triedAt": "2026-12-06T12:53:34.396Z"
-      },
-      {
-        "index": 6,
-        "tourUrl": "https://tpau.co.uk/tours/",
-        "triedAt": "2026-12-06T12:53:34.410Z"
-      },
-      {
-        "index": 7,
-        "tourUrl": null,
-        "triedAt": "2026-12-06T12:53:34.424Z"
-      },
-      {
-        "index": 8,
-        "tourUrl": null,
-        "triedAt": "2026-12-06T12:53:34.438Z"
-      },
-      {
-        "index": 9,
-        "tourUrl": null,
-        "triedAt": "2026-12-06T12:53:34.451Z"
-      },
-      {
-        "index": 10,
-        "tourUrl": null,
-        "triedAt": "2026-12-06T12:53:52.317Z"
-      },
-      {
-        "index": 11,
-        "tourUrl": null,
-        "triedAt": "2026-12-06T12:53:52.337Z"
-      },
-      {
-        "index": 12,
-        "tourUrl": null,
-        "triedAt": "2026-12-06T12:53:52.351Z"
+        "triedAt": "2026-12-07T14:41:45.801Z"
       }
     ],
-    "audit": [
-      {
-        "artist": "T'Pau",
-        "website": "http://www.tpau.co.uk/",
-        "tourUrl": "https://tpau.co.uk/tours/",
-        "pathPattern": "/tour",
-        "reason": "score=37.5 (years=11, numericDates=0, months=8, days=5, keywords=10, widget=0)",
-        "appliedAt": "2026-12-06T12:53:34.410Z",
-        "discoveryOperationId": "57565b0b-c745-487a-840d-29cf8a8cc5db:6"
-      }
-    ]
+    "audit": []
   }
 }
