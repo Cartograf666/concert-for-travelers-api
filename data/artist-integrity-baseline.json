@@ -1,15 +1,15 @@
 {
-  "recordedAt": "2026-12-08T02:52:27.156Z",
-  "errors": 184,
+  "recordedAt": "2026-12-08T23:58:41.752Z",
+  "errors": 183,
   "byRule": {
     "name/contains-date": 77,
     "similar/self-reference": 34,
-    "spotify/not-an-artist-url": 137,
+    "spotify/not-an-artist-url": 136,
     "name/too-long": 128,
     "url/wrong-platform": 18,
     "website/aggregator": 24,
     "url/unparseable": 29,
-    "url/shared-across-artists": 240,
+    "url/shared-across-artists": 239,
     "name/duplicate-entry": 543
   }
 }
