@@ -1,0 +1,16 @@
+{
+  "id": "artist-sheila-escovedo-sheila-e",
+  "domain": "www.sheilae.com",
+  "url": "https://www.sheilae.com/tour",
+  "type": "static_selectors",
+  "selectors": {
+    "eventBlock": "div.tour-item",
+    "artistNameFallback": "Sheila Escovedo",
+    "date": "div.date",
+    "ticketUrl": "a.ticket-link",
+    "city": "div.city",
+    "venueNameFallback": "",
+    "cityNameFallback": "",
+    "countryNameFallback": "US"
+  }
+}
