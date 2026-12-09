@@ -1,84 +1,74 @@
 {
-  "digest": "a0f84ab84fffd05ff47ee587be85567fff62786a9b0cb0bdd8d4f0f6d330a595",
+  "digest": "01f8cd20d433ac93f27eabe761ecbbca2635660df7d4d34e32f681971c8d0a4d",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "fe4c590344ebfda2152a113162bd1635a705369585a731d2dd2b22130a380f0e",
+      "digest": "552ed209815fe3df0a64ff68407f4931b6e21cd58b0adb7e64541b19c1e1661f",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "a6092d32-c7c0-4522-90c7-2e75dcd40624",
-        "inputHash": "847e71e9a24562d4e1e92b00bf8fae404fa9f0d6c5dd1dc020ffc5af435337f6",
+        "id": "76580760-6175-4fbc-8de7-50282b87e5b8",
+        "inputHash": "082a1fc6ef307618edb3d9587f4b1b467b10df2239cc6677e8276453d7a71aaf",
         "candidates": [
           {
-            "name": "Brat Pack",
-            "website": "http://www.brtpck.com/"
+            "name": "Queen Latifah",
+            "website": "https://www.queenlatifah.com/"
           },
           {
-            "name": "Christine Andreas",
-            "website": "https://www.christineandreas.com/"
+            "name": "John Patitucci",
+            "website": "http://www.johnpatitucci.com/"
           },
           {
-            "name": "Coco Jones",
-            "website": "https://therealcocojones.com/"
+            "name": "Chad VanGaalen",
+            "website": "http://www.chadvangaalen.com"
           },
           {
-            "name": "Crowded House",
-            "website": "http://www.crowdedhouse.com/"
+            "name": "Septic Flesh",
+            "website": "http://www.septicflesh.com"
           },
           {
-            "name": "Snot",
-            "website": "https://www.snot.com/"
+            "name": "Silos",
+            "website": "http://www.thesilos.net"
           },
           {
-            "name": "SoulDecision",
-            "website": "http://www.souldecision.com/"
+            "name": "Dogwood",
+            "website": "http://dogwood.ws/"
           },
           {
-            "name": "Die Toten Hosen",
-            "website": "https://www.dietotenhosen.de/"
+            "name": "Doro Pesch",
+            "website": "https://www.doromusic.de/"
           },
           {
-            "name": "Lee Fields",
-            "website": "http://www.leefieldsmusic.com/"
+            "name": "Leela James",
+            "website": "http://www.leelajames.com"
           },
           {
-            "name": "Technotronic",
-            "website": "http://www.myspace.com/theoriginaltechnotronic"
+            "name": "The Stands",
+            "website": "http://www.the-stands.com/"
           },
           {
-            "name": "Tim Wheeler",
-            "website": "http://www.ash-official.com/"
+            "name": "Mick Karn",
+            "website": "http://www.mickkarn.net/"
           },
           {
-            "name": "Tujiko Noriko",
-            "website": "http://www.tujikonoriko.com"
+            "name": "Murderdolls",
+            "website": "https://www.murdertools.com/"
           },
           {
-            "name": "Endura",
-            "website": "https://www.endura.band/"
+            "name": "Girlband",
+            "website": "https://gillaband.com"
           },
           {
-            "name": "Maps",
-            "website": "https://thisismaps.com/"
+            "name": "Guru",
+            "website": "http://www.gurutributes.com/"
           },
           {
-            "name": "Gaelle",
-            "website": "http://www.gaelleonline.com/"
-          },
-          {
-            "name": "Grade",
-            "website": "http://www.geocities.com/Athens/Acropolis/7717/"
-          },
-          {
-            "name": "Greyson Chance",
-            "website": "https://greysonchancemusic.com/"
+            "name": "Sheva",
+            "website": "https://sheva.com/"
           }
         ],
         "nameCounts": [
-          1,
-          1,
           1,
           1,
           1,
@@ -96,120 +86,106 @@
         ],
         "results": [
           {
-            "name": "Brat Pack",
-            "website": "http://www.brtpck.com/",
+            "name": "Queen Latifah",
+            "website": "https://www.queenlatifah.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Christine Andreas",
-            "website": "https://www.christineandreas.com/",
+            "name": "John Patitucci",
+            "website": "http://www.johnpatitucci.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Coco Jones",
-            "website": "https://therealcocojones.com/",
-            "tourUrl": "https://www.therealcocojones.com/tour/",
+            "name": "Chad VanGaalen",
+            "website": "http://www.chadvangaalen.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Septic Flesh",
+            "website": "http://www.septicflesh.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Silos",
+            "website": "http://www.thesilos.net",
+            "tourUrl": "https://www.thesilos.net/tour",
             "pathPattern": "/tour",
-            "reason": "score=8 (years=0, numericDates=0, months=3, days=0, keywords=5, widget=0)"
+            "reason": "score=138.5 (years=32, numericDates=0, months=54, days=31, keywords=25, widget=0)"
           },
           {
-            "name": "Crowded House",
-            "website": "http://www.crowdedhouse.com/",
-            "tourUrl": "https://www.crowdedhouse.com/shows",
-            "pathPattern": "/shows",
-            "reason": "score=17 (years=2, numericDates=0, months=0, days=0, keywords=6, widget=1)"
+            "name": "Dogwood",
+            "website": "http://dogwood.ws/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Snot",
-            "website": "https://www.snot.com/",
+            "name": "Doro Pesch",
+            "website": "https://www.doromusic.de/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Leela James",
+            "website": "http://www.leelajames.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "The Stands",
+            "website": "http://www.the-stands.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "SoulDecision",
-            "website": "http://www.souldecision.com/",
+            "name": "Mick Karn",
+            "website": "http://www.mickkarn.net/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Die Toten Hosen",
-            "website": "https://www.dietotenhosen.de/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Lee Fields",
-            "website": "http://www.leefieldsmusic.com/",
+            "name": "Murderdolls",
+            "website": "https://www.murdertools.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Technotronic",
-            "website": "http://www.myspace.com/theoriginaltechnotronic",
+            "name": "Girlband",
+            "website": "https://gillaband.com",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Tim Wheeler",
-            "website": "http://www.ash-official.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Tujiko Noriko",
-            "website": "http://www.tujikonoriko.com",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Endura",
-            "website": "https://www.endura.band/",
+            "name": "Guru",
+            "website": "http://www.gurutributes.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Maps",
-            "website": "https://thisismaps.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Gaelle",
-            "website": "http://www.gaelleonline.com/",
+            "name": "Sheva",
+            "website": "https://sheva.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Grade",
-            "website": "http://www.geocities.com/Athens/Acropolis/7717/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Greyson Chance",
-            "website": "https://greysonchancemusic.com/",
-            "tourUrl": "https://www.greysonchancemusic.com/tour",
-            "pathPattern": "/tour",
-            "reason": "score=11 (years=0, numericDates=0, months=7, days=0, keywords=4, widget=0)"
           }
         ],
         "skipped": [],
-        "applied": 16,
+        "applied": 14,
         "pending": null,
         "complete": true
       }
@@ -218,111 +194,83 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-12-08T15:11:01.357Z"
+        "triedAt": "2026-12-09T17:39:08.132Z"
       },
       {
         "index": 1,
         "tourUrl": null,
-        "triedAt": "2026-12-08T15:11:01.375Z"
+        "triedAt": "2026-12-09T17:39:08.147Z"
       },
       {
         "index": 2,
-        "tourUrl": "https://www.therealcocojones.com/tour/",
-        "triedAt": "2026-12-08T15:11:01.389Z"
+        "tourUrl": null,
+        "triedAt": "2026-12-09T17:39:08.160Z"
       },
       {
         "index": 3,
-        "tourUrl": "https://www.crowdedhouse.com/shows",
-        "triedAt": "2026-12-08T15:11:01.408Z"
+        "tourUrl": null,
+        "triedAt": "2026-12-09T17:39:08.176Z"
       },
       {
         "index": 4,
-        "tourUrl": null,
-        "triedAt": "2026-12-08T15:11:01.423Z"
+        "tourUrl": "https://www.thesilos.net/tour",
+        "triedAt": "2026-12-09T17:39:08.191Z"
       },
       {
         "index": 5,
         "tourUrl": null,
-        "triedAt": "2026-12-08T15:11:01.439Z"
+        "triedAt": "2026-12-09T17:39:08.205Z"
       },
       {
         "index": 6,
         "tourUrl": null,
-        "triedAt": "2026-12-08T15:11:01.455Z"
+        "triedAt": "2026-12-09T17:39:08.216Z"
       },
       {
         "index": 7,
         "tourUrl": null,
-        "triedAt": "2026-12-08T15:11:01.471Z"
+        "triedAt": "2026-12-09T17:39:08.227Z"
       },
       {
         "index": 8,
         "tourUrl": null,
-        "triedAt": "2026-12-08T15:11:01.486Z"
+        "triedAt": "2026-12-09T17:39:08.240Z"
       },
       {
         "index": 9,
         "tourUrl": null,
-        "triedAt": "2026-12-08T15:11:01.501Z"
+        "triedAt": "2026-12-09T17:39:08.254Z"
       },
       {
         "index": 10,
         "tourUrl": null,
-        "triedAt": "2026-12-08T15:11:19.060Z"
+        "triedAt": "2026-12-09T17:39:13.168Z"
       },
       {
         "index": 11,
         "tourUrl": null,
-        "triedAt": "2026-12-08T15:11:19.073Z"
+        "triedAt": "2026-12-09T17:39:13.182Z"
       },
       {
         "index": 12,
         "tourUrl": null,
-        "triedAt": "2026-12-08T15:11:19.085Z"
+        "triedAt": "2026-12-09T17:39:13.195Z"
       },
       {
         "index": 13,
         "tourUrl": null,
-        "triedAt": "2026-12-08T15:11:19.094Z"
-      },
-      {
-        "index": 14,
-        "tourUrl": null,
-        "triedAt": "2026-12-08T15:11:19.107Z"
-      },
-      {
-        "index": 15,
-        "tourUrl": "https://www.greysonchancemusic.com/tour",
-        "triedAt": "2026-12-08T15:11:19.120Z"
+        "triedAt": "2026-12-09T17:39:13.206Z"
       }
     ],
     "audit": [
       {
-        "artist": "Coco Jones",
-        "website": "https://therealcocojones.com/",
-        "tourUrl": "https://www.therealcocojones.com/tour/",
+        "artist": "Silos",
+        "website": "http://www.thesilos.net",
+        "tourUrl": "https://www.thesilos.net/tour",
         "pathPattern": "/tour",
-        "reason": "score=8 (years=0, numericDates=0, months=3, days=0, keywords=5, widget=0)",
-        "appliedAt": "2026-12-08T15:11:01.389Z",
-        "discoveryOperationId": "a6092d32-c7c0-4522-90c7-2e75dcd40624:2"
-      },
-      {
-        "artist": "Crowded House",
-        "website": "http://www.crowdedhouse.com/",
-        "tourUrl": "https://www.crowdedhouse.com/shows",
-        "pathPattern": "/shows",
-        "reason": "score=17 (years=2, numericDates=0, months=0, days=0, keywords=6, widget=1)",
-        "appliedAt": "2026-12-08T15:11:01.408Z",
-        "discoveryOperationId": "a6092d32-c7c0-4522-90c7-2e75dcd40624:3"
-      },
-      {
-        "artist": "Greyson Chance",
-        "website": "https://greysonchancemusic.com/",
-        "tourUrl": "https://www.greysonchancemusic.com/tour",
-        "pathPattern": "/tour",
-        "reason": "score=11 (years=0, numericDates=0, months=7, days=0, keywords=4, widget=0)",
-        "appliedAt": "2026-12-08T15:11:19.120Z",
-        "discoveryOperationId": "a6092d32-c7c0-4522-90c7-2e75dcd40624:15"
+        "reason": "score=138.5 (years=32, numericDates=0, months=54, days=31, keywords=25, widget=0)",
+        "appliedAt": "2026-12-09T17:39:08.191Z",
+        "discoveryOperationId": "76580760-6175-4fbc-8de7-50282b87e5b8:4"
       }
     ]
   }
