@@ -1,0 +1,16 @@
+{
+  "id": "artist-slaves",
+  "domain": "www.slaves.is",
+  "url": "https://www.slaves.is/tour/",
+  "type": "static_selectors",
+  "selectors": {
+    "eventBlock": ".tour-date",
+    "artistNameFallback": "Slaves",
+    "date": ".date",
+    "ticketUrl": ".ticket-link",
+    "city": ".location",
+    "venueNameFallback": "",
+    "cityNameFallback": "",
+    "countryNameFallback": "GB"
+  }
+}
