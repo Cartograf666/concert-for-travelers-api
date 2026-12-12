@@ -1,87 +1,87 @@
 {
-  "digest": "552bebab441a71b333beca94753805b0ea04f1c78ff6430a4541324102613a46",
+  "digest": "705c351df472751e119130840b3a4ba31e3ba1d1a0c091cdeaafe000f31dab67",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "c06d8a35e8cfdd2f44a652d8fb222fb0ca52223c9f9e35baa708f66fbf87d02a",
+      "digest": "5a5dcac46f60a000ddb8f134089acb47810c2aed511d90a997d1edf86898c9d3",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "1e091219-35f9-4ea7-8f78-95fdf7374bf6",
-        "inputHash": "f45b5f08326b05c05039256f7d992307f05d7e07f49fad738f7149fa4963dfaa",
+        "id": "70a36519-aac7-4bec-a3ba-88599c534dc2",
+        "inputHash": "b87b1d987adb62743e252f3ae37a3a92f7d895e50d3758076fbf9bcd228f0972",
         "candidates": [
           {
-            "name": "Beowülf",
-            "website": "http://www.beowulfbwf.com/"
+            "name": "Anthony Caro",
+            "website": "http://www.anthonycaro.org"
           },
           {
-            "name": "Jan Delay",
-            "website": "https://www.jan-delay.de/"
+            "name": "Ben Allison",
+            "website": "https://www.benallison.com"
           },
           {
-            "name": "Rich Ward",
-            "website": "http://www.thedukeofmetal.com"
+            "name": "Big Time Rush",
+            "website": "https://www.bigtimerushofficial.com/"
           },
           {
-            "name": "Curiosity Killed the Cat",
-            "website": "http://www.curiositykilledthecat.com/"
+            "name": "Jehst",
+            "website": "http://www.ynr-productions.co.uk/artists.php?artist_id=2&page=artists"
           },
           {
-            "name": "Soichi Terada",
-            "website": "https://soichiterada.com"
+            "name": "John Thomas",
+            "website": "http://www.johnthomas.fr/"
           },
           {
-            "name": "Spiller",
-            "website": "https://mn2s.com/booking-agency/dj-roster/spiller/"
+            "name": "Rene Marie",
+            "website": "https://www.renemarie.com/"
           },
           {
-            "name": "Dave Bargeron",
-            "website": "http://davebargeron.com/"
+            "name": "Robert Randolph and the Family Band",
+            "website": "http://www.robertrandolph.net/"
           },
           {
-            "name": "Dirty Vegas",
-            "website": "http://www.dirtyvegas.com/"
+            "name": "Cannibal Corpse",
+            "website": "http://www.cannibalcorpse.net"
           },
           {
-            "name": "Linda Nolan",
-            "website": "https://www.lindanolan.co.uk/"
+            "name": "Charles Mingus",
+            "website": "https://www.charlesmingus.com"
           },
           {
-            "name": "Lioness",
-            "website": "https://lionessofficial.com/"
+            "name": "Sam Collins",
+            "website": "https://www.samcollins.art/"
           },
           {
-            "name": "Living Colour",
-            "website": "http://www.livingcolour.com"
+            "name": "Davy Graham",
+            "website": "http://www.davygraham.com"
           },
           {
-            "name": "Lombard",
-            "website": "http://lombard.pl/"
+            "name": "Lovelite",
+            "website": "https://lovelitemusic.com/"
           },
           {
-            "name": "The Cooters",
-            "website": "https://thecooters.bandcamp.com/"
+            "name": "Esperanza Spalding",
+            "website": "http://www.esperanzaspalding.com/"
           },
           {
-            "name": "Mary Black",
-            "website": "http://www.mary-black.net/"
+            "name": "Magane",
+            "website": "http://www.bekkoame.ne.jp/ro/yomituti/"
           },
           {
-            "name": "Mike Watt",
-            "website": "http://mikewatt.com/"
+            "name": "Max Romeo",
+            "website": "https://www.maxromeo.com/"
           },
           {
-            "name": "Urban Dogs",
-            "website": "https://www.urbandogs.co.uk"
+            "name": "Mike Inez",
+            "website": "https://aliceinchains.com/"
           },
           {
-            "name": "National Arts Centre Orchestra",
-            "website": "https://nac-cna.ca/en/orchestra"
+            "name": "Gian Marco",
+            "website": "https://www.gianmarcomusica.com"
           },
           {
-            "name": "Vreid",
-            "website": "http://www.vreid.no/"
+            "name": "Sioux",
+            "website": "https://www.lakotadakotanakotion.org/"
           }
         ],
         "nameCounts": [
@@ -106,130 +106,130 @@
         ],
         "results": [
           {
-            "name": "Beowülf",
-            "website": "http://www.beowulfbwf.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Jan Delay",
-            "website": "https://www.jan-delay.de/",
+            "name": "Anthony Caro",
+            "website": "http://www.anthonycaro.org",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Rich Ward",
-            "website": "http://www.thedukeofmetal.com",
+            "name": "Ben Allison",
+            "website": "https://www.benallison.com",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Curiosity Killed the Cat",
-            "website": "http://www.curiositykilledthecat.com/",
+            "name": "Big Time Rush",
+            "website": "https://www.bigtimerushofficial.com/",
+            "tourUrl": "https://bigtimerushofficial.com/tour/",
+            "pathPattern": "/tour",
+            "reason": "score=13 (years=1, numericDates=0, months=0, days=0, keywords=3, widget=1)"
+          },
+          {
+            "name": "Jehst",
+            "website": "http://www.ynr-productions.co.uk/artists.php?artist_id=2&page=artists",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Soichi Terada",
-            "website": "https://soichiterada.com",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Spiller",
-            "website": "https://mn2s.com/booking-agency/dj-roster/spiller/",
+            "name": "John Thomas",
+            "website": "http://www.johnthomas.fr/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Dave Bargeron",
-            "website": "http://davebargeron.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Dirty Vegas",
-            "website": "http://www.dirtyvegas.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Linda Nolan",
-            "website": "https://www.lindanolan.co.uk/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Lioness",
-            "website": "https://lionessofficial.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Living Colour",
-            "website": "http://www.livingcolour.com",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Lombard",
-            "website": "http://lombard.pl/",
-            "tourUrl": "https://www.lombard.pl/dyskografia/live/",
+            "name": "Rene Marie",
+            "website": "https://www.renemarie.com/",
+            "tourUrl": "https://renemarie.com/2017/07/live-at-jazz-in-marciac/",
             "pathPattern": "/live",
-            "reason": "score=29 (years=12, numericDates=0, months=0, days=0, keywords=5, widget=0)"
+            "reason": "score=8 (years=1, numericDates=0, months=1, days=0, keywords=6, widget=0)"
           },
           {
-            "name": "The Cooters",
-            "website": "https://thecooters.bandcamp.com/",
+            "name": "Robert Randolph and the Family Band",
+            "website": "http://www.robertrandolph.net/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Mary Black",
-            "website": "http://www.mary-black.net/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
+            "name": "Cannibal Corpse",
+            "website": "http://www.cannibalcorpse.net",
+            "tourUrl": "http://www.cannibalcorpse.net/tour/",
+            "pathPattern": "/tour",
+            "reason": "score=15 (years=0, numericDates=0, months=2, days=0, keywords=8, widget=1)"
           },
           {
-            "name": "Mike Watt",
-            "website": "http://mikewatt.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
+            "name": "Charles Mingus",
+            "website": "https://www.charlesmingus.com",
+            "tourUrl": "https://www.charlesmingus.com/events",
+            "pathPattern": "/events",
+            "reason": "score=179 (years=52, numericDates=0, months=70, days=0, keywords=6, widget=0)"
           },
           {
-            "name": "Urban Dogs",
-            "website": "https://www.urbandogs.co.uk",
+            "name": "Sam Collins",
+            "website": "https://www.samcollins.art/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "National Arts Centre Orchestra",
-            "website": "https://nac-cna.ca/en/orchestra",
-            "tourUrl": "https://nac-cna.ca/en/series/naco-new-brunswick-nova-scotia-tour",
-            "pathPattern": "/tour",
-            "reason": "score=157 (years=47, numericDates=0, months=52, days=12, keywords=56, widget=0)"
+            "name": "Davy Graham",
+            "website": "http://www.davygraham.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Vreid",
-            "website": "http://www.vreid.no/",
-            "tourUrl": "https://www.vreid.no/2005/03/tour/",
+            "name": "Lovelite",
+            "website": "https://lovelitemusic.com/",
+            "tourUrl": "https://www.lovelitemusic.com/tour",
             "pathPattern": "/tour",
-            "reason": "score=11 (years=1, numericDates=2, months=0, days=0, keywords=10, widget=0)"
+            "reason": "score=15 (years=0, numericDates=0, months=8, days=4, keywords=10, widget=0)"
+          },
+          {
+            "name": "Esperanza Spalding",
+            "website": "http://www.esperanzaspalding.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Magane",
+            "website": "http://www.bekkoame.ne.jp/ro/yomituti/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Max Romeo",
+            "website": "https://www.maxromeo.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Mike Inez",
+            "website": "https://aliceinchains.com/",
+            "tourUrl": "https://aliceinchains.com/tour/",
+            "pathPattern": "/tour",
+            "reason": "score=14 (years=1, numericDates=0, months=0, days=0, keywords=4, widget=1)"
+          },
+          {
+            "name": "Gian Marco",
+            "website": "https://www.gianmarcomusica.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Sioux",
+            "website": "https://www.lakotadakotanakotion.org/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
           }
         ],
         "skipped": [],
@@ -242,121 +242,148 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-12-11T20:27:40.288Z"
+        "triedAt": "2026-12-12T19:17:28.185Z"
       },
       {
         "index": 1,
         "tourUrl": null,
-        "triedAt": "2026-12-11T20:27:40.308Z"
+        "triedAt": "2026-12-12T19:17:28.198Z"
       },
       {
         "index": 2,
-        "tourUrl": null,
-        "triedAt": "2026-12-11T20:27:40.323Z"
+        "tourUrl": "https://bigtimerushofficial.com/tour/",
+        "triedAt": "2026-12-12T19:17:28.210Z"
       },
       {
         "index": 3,
         "tourUrl": null,
-        "triedAt": "2026-12-11T20:27:40.339Z"
+        "triedAt": "2026-12-12T19:17:28.220Z"
       },
       {
         "index": 4,
         "tourUrl": null,
-        "triedAt": "2026-12-11T20:27:40.354Z"
+        "triedAt": "2026-12-12T19:17:28.232Z"
       },
       {
         "index": 5,
-        "tourUrl": null,
-        "triedAt": "2026-12-11T20:27:40.369Z"
+        "tourUrl": "https://renemarie.com/2017/07/live-at-jazz-in-marciac/",
+        "triedAt": "2026-12-12T19:17:28.242Z"
       },
       {
         "index": 6,
         "tourUrl": null,
-        "triedAt": "2026-12-11T20:27:40.384Z"
+        "triedAt": "2026-12-12T19:17:28.251Z"
       },
       {
         "index": 7,
-        "tourUrl": null,
-        "triedAt": "2026-12-11T20:27:40.398Z"
+        "tourUrl": "http://www.cannibalcorpse.net/tour/",
+        "triedAt": "2026-12-12T19:17:28.258Z"
       },
       {
         "index": 8,
-        "tourUrl": null,
-        "triedAt": "2026-12-11T20:27:40.413Z"
+        "tourUrl": "https://www.charlesmingus.com/events",
+        "triedAt": "2026-12-12T19:17:28.263Z"
       },
       {
         "index": 9,
         "tourUrl": null,
-        "triedAt": "2026-12-11T20:27:40.429Z"
+        "triedAt": "2026-12-12T19:17:28.268Z"
       },
       {
         "index": 10,
         "tourUrl": null,
-        "triedAt": "2026-12-11T20:28:26.300Z"
+        "triedAt": "2026-12-12T19:17:37.428Z"
       },
       {
         "index": 11,
-        "tourUrl": "https://www.lombard.pl/dyskografia/live/",
-        "triedAt": "2026-12-11T20:28:26.315Z"
+        "tourUrl": "https://www.lovelitemusic.com/tour",
+        "triedAt": "2026-12-12T19:17:37.441Z"
       },
       {
         "index": 12,
         "tourUrl": null,
-        "triedAt": "2026-12-11T20:28:26.331Z"
+        "triedAt": "2026-12-12T19:17:37.452Z"
       },
       {
         "index": 13,
         "tourUrl": null,
-        "triedAt": "2026-12-11T20:28:26.346Z"
+        "triedAt": "2026-12-12T19:17:37.463Z"
       },
       {
         "index": 14,
         "tourUrl": null,
-        "triedAt": "2026-12-11T20:28:26.363Z"
+        "triedAt": "2026-12-12T19:17:37.475Z"
       },
       {
         "index": 15,
-        "tourUrl": null,
-        "triedAt": "2026-12-11T20:28:26.379Z"
+        "tourUrl": "https://aliceinchains.com/tour/",
+        "triedAt": "2026-12-12T19:17:37.484Z"
       },
       {
         "index": 16,
-        "tourUrl": "https://nac-cna.ca/en/series/naco-new-brunswick-nova-scotia-tour",
-        "triedAt": "2026-12-11T20:28:26.394Z"
+        "tourUrl": null,
+        "triedAt": "2026-12-12T19:17:37.489Z"
       },
       {
         "index": 17,
-        "tourUrl": "https://www.vreid.no/2005/03/tour/",
-        "triedAt": "2026-12-11T20:28:26.410Z"
+        "tourUrl": null,
+        "triedAt": "2026-12-12T19:17:37.494Z"
       }
     ],
     "audit": [
       {
-        "artist": "Lombard",
-        "website": "http://lombard.pl/",
-        "tourUrl": "https://www.lombard.pl/dyskografia/live/",
+        "artist": "Big Time Rush",
+        "website": "https://www.bigtimerushofficial.com/",
+        "tourUrl": "https://bigtimerushofficial.com/tour/",
+        "pathPattern": "/tour",
+        "reason": "score=13 (years=1, numericDates=0, months=0, days=0, keywords=3, widget=1)",
+        "appliedAt": "2026-12-12T19:17:28.210Z",
+        "discoveryOperationId": "70a36519-aac7-4bec-a3ba-88599c534dc2:2"
+      },
+      {
+        "artist": "Rene Marie",
+        "website": "https://www.renemarie.com/",
+        "tourUrl": "https://renemarie.com/2017/07/live-at-jazz-in-marciac/",
         "pathPattern": "/live",
-        "reason": "score=29 (years=12, numericDates=0, months=0, days=0, keywords=5, widget=0)",
-        "appliedAt": "2026-12-11T20:28:26.315Z",
-        "discoveryOperationId": "1e091219-35f9-4ea7-8f78-95fdf7374bf6:11"
+        "reason": "score=8 (years=1, numericDates=0, months=1, days=0, keywords=6, widget=0)",
+        "appliedAt": "2026-12-12T19:17:28.242Z",
+        "discoveryOperationId": "70a36519-aac7-4bec-a3ba-88599c534dc2:5"
       },
       {
-        "artist": "National Arts Centre Orchestra",
-        "website": "https://nac-cna.ca/en/orchestra",
-        "tourUrl": "https://nac-cna.ca/en/series/naco-new-brunswick-nova-scotia-tour",
+        "artist": "Cannibal Corpse",
+        "website": "http://www.cannibalcorpse.net",
+        "tourUrl": "http://www.cannibalcorpse.net/tour/",
         "pathPattern": "/tour",
-        "reason": "score=157 (years=47, numericDates=0, months=52, days=12, keywords=56, widget=0)",
-        "appliedAt": "2026-12-11T20:28:26.394Z",
-        "discoveryOperationId": "1e091219-35f9-4ea7-8f78-95fdf7374bf6:16"
+        "reason": "score=15 (years=0, numericDates=0, months=2, days=0, keywords=8, widget=1)",
+        "appliedAt": "2026-12-12T19:17:28.258Z",
+        "discoveryOperationId": "70a36519-aac7-4bec-a3ba-88599c534dc2:7"
       },
       {
-        "artist": "Vreid",
-        "website": "http://www.vreid.no/",
-        "tourUrl": "https://www.vreid.no/2005/03/tour/",
+        "artist": "Charles Mingus",
+        "website": "https://www.charlesmingus.com",
+        "tourUrl": "https://www.charlesmingus.com/events",
+        "pathPattern": "/events",
+        "reason": "score=179 (years=52, numericDates=0, months=70, days=0, keywords=6, widget=0)",
+        "appliedAt": "2026-12-12T19:17:28.263Z",
+        "discoveryOperationId": "70a36519-aac7-4bec-a3ba-88599c534dc2:8"
+      },
+      {
+        "artist": "Lovelite",
+        "website": "https://lovelitemusic.com/",
+        "tourUrl": "https://www.lovelitemusic.com/tour",
         "pathPattern": "/tour",
-        "reason": "score=11 (years=1, numericDates=2, months=0, days=0, keywords=10, widget=0)",
-        "appliedAt": "2026-12-11T20:28:26.410Z",
-        "discoveryOperationId": "1e091219-35f9-4ea7-8f78-95fdf7374bf6:17"
+        "reason": "score=15 (years=0, numericDates=0, months=8, days=4, keywords=10, widget=0)",
+        "appliedAt": "2026-12-12T19:17:37.441Z",
+        "discoveryOperationId": "70a36519-aac7-4bec-a3ba-88599c534dc2:11"
+      },
+      {
+        "artist": "Mike Inez",
+        "website": "https://aliceinchains.com/",
+        "tourUrl": "https://aliceinchains.com/tour/",
+        "pathPattern": "/tour",
+        "reason": "score=14 (years=1, numericDates=0, months=0, days=0, keywords=4, widget=1)",
+        "appliedAt": "2026-12-12T19:17:37.484Z",
+        "discoveryOperationId": "70a36519-aac7-4bec-a3ba-88599c534dc2:15"
       }
     ]
   }
