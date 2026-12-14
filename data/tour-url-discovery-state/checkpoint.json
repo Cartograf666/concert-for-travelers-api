@@ -1,35 +1,35 @@
 {
-  "digest": "56b3d6224f40bdaab4aa4622c58acac8ca29afb372ada5de4007b3080e2ccf32",
+  "digest": "7862e082cbdcb69f45b761e831bc7dea831a1f69e041477d41e3e5f37e0eb32e",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "510d339f25a2a6543214b8f0ba8e203f8344b754e645e32f14bbeae141adffb2",
+      "digest": "a96ac9d398bb381204d19b33318e30a7cf7aed68c29769e363085d5cfb672a36",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "b61ffb4a-daf5-4a4e-a6fc-e02a8bf9c41c",
-        "inputHash": "d04ea37e8d18115da005acb933adbf33526400ed2f7d3b51c0b8a666aa64c14a",
+        "id": "caf5b4c5-19bd-4c68-9a2b-4a0ff10dd67e",
+        "inputHash": "e269e57b3dfb294acbdca6ce3142e4338c3862ec43945fd20ad7b06e7099e633",
         "candidates": [
           {
-            "name": "Strange Boutique",
-            "website": "http://strangeboutique.com/"
+            "name": "Billy Preston",
+            "website": "http://www.billypreston.net/"
           },
           {
-            "name": "David Scott",
-            "website": "https://www.davidscottmusic.com/"
+            "name": "Just D",
+            "website": "http://www.justd.se"
           },
           {
-            "name": "Tequila Sunrise",
-            "website": "https://tequilasunrisemusic.com/"
+            "name": "Sherine",
+            "website": "https://sherineabdelwahab.com/"
           },
           {
-            "name": "Tractor",
-            "website": "http://www.tractor-ozit.com/"
+            "name": "The Polyphonic Spree",
+            "website": "http://www.thepolyphonicspree.com"
           },
           {
-            "name": "Nir Felder",
-            "website": "http://www.nirfelder.com/"
+            "name": "Marcel",
+            "website": "https://marcelmusic.net/"
           }
         ],
         "nameCounts": [
@@ -41,39 +41,39 @@
         ],
         "results": [
           {
-            "name": "Strange Boutique",
-            "website": "http://strangeboutique.com/",
+            "name": "Billy Preston",
+            "website": "http://www.billypreston.net/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Just D",
+            "website": "http://www.justd.se",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "David Scott",
-            "website": "https://www.davidscottmusic.com/",
+            "name": "Sherine",
+            "website": "https://sherineabdelwahab.com/",
             "tourUrl": null,
             "pathPattern": null,
-            "reason": "No suffix matched content requirements"
+            "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Tequila Sunrise",
-            "website": "https://tequilasunrisemusic.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
+            "name": "The Polyphonic Spree",
+            "website": "http://www.thepolyphonicspree.com",
+            "tourUrl": "https://www.thepolyphonicspree.com/shows",
+            "pathPattern": "/shows",
+            "reason": "score=14.5 (years=0, numericDates=0, months=1, days=1, keywords=6, widget=1)"
           },
           {
-            "name": "Tractor",
-            "website": "http://www.tractor-ozit.com/",
+            "name": "Marcel",
+            "website": "https://marcelmusic.net/",
             "tourUrl": null,
             "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Nir Felder",
-            "website": "http://www.nirfelder.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
+            "reason": "Base website offline or DNS resolution failed"
           }
         ],
         "skipped": [],
@@ -86,29 +86,39 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-12-13T18:51:07.728Z"
+        "triedAt": "2026-12-14T20:25:17.105Z"
       },
       {
         "index": 1,
         "tourUrl": null,
-        "triedAt": "2026-12-13T18:51:07.742Z"
+        "triedAt": "2026-12-14T20:25:17.118Z"
       },
       {
         "index": 2,
         "tourUrl": null,
-        "triedAt": "2026-12-13T18:51:07.756Z"
+        "triedAt": "2026-12-14T20:25:17.130Z"
       },
       {
         "index": 3,
-        "tourUrl": null,
-        "triedAt": "2026-12-13T18:51:07.770Z"
+        "tourUrl": "https://www.thepolyphonicspree.com/shows",
+        "triedAt": "2026-12-14T20:25:17.141Z"
       },
       {
         "index": 4,
         "tourUrl": null,
-        "triedAt": "2026-12-13T18:51:07.787Z"
+        "triedAt": "2026-12-14T20:25:17.153Z"
       }
     ],
-    "audit": []
+    "audit": [
+      {
+        "artist": "The Polyphonic Spree",
+        "website": "http://www.thepolyphonicspree.com",
+        "tourUrl": "https://www.thepolyphonicspree.com/shows",
+        "pathPattern": "/shows",
+        "reason": "score=14.5 (years=0, numericDates=0, months=1, days=1, keywords=6, widget=1)",
+        "appliedAt": "2026-12-14T20:25:17.141Z",
+        "discoveryOperationId": "caf5b4c5-19bd-4c68-9a2b-4a0ff10dd67e:3"
+      }
+    ]
   }
 }
