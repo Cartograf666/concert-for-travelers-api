@@ -1,38 +1,53 @@
 {
-  "digest": "7862e082cbdcb69f45b761e831bc7dea831a1f69e041477d41e3e5f37e0eb32e",
+  "digest": "575960e63ac239ee3d5ef31b6f803ea258394e4dbd599fb9ce42c0cbe3612358",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "a96ac9d398bb381204d19b33318e30a7cf7aed68c29769e363085d5cfb672a36",
+      "digest": "24e1462ceb84355f58ff424d796376f341c1b4f686e2a82cdd8ee3282c7a1622",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "caf5b4c5-19bd-4c68-9a2b-4a0ff10dd67e",
-        "inputHash": "e269e57b3dfb294acbdca6ce3142e4338c3862ec43945fd20ad7b06e7099e633",
+        "id": "2dd2a219-83ce-4e9f-93eb-ee874f554a40",
+        "inputHash": "a4c3b2941c68a9a52f8cc41370c47ac8231b14bcf1e383acac3fe32ec3141316",
         "candidates": [
           {
-            "name": "Billy Preston",
-            "website": "http://www.billypreston.net/"
+            "name": "Ariel Bloomer",
+            "website": "https://iconforhire.net/"
           },
           {
-            "name": "Just D",
-            "website": "http://www.justd.se"
+            "name": "Beatles",
+            "website": "https://www.thebeatles.com"
           },
           {
-            "name": "Sherine",
-            "website": "https://sherineabdelwahab.com/"
+            "name": "Rick Danko",
+            "website": "https://theband.hiof.no/band_members/rick_danko.html"
           },
           {
-            "name": "The Polyphonic Spree",
-            "website": "http://www.thepolyphonicspree.com"
+            "name": "Dan Hamilton",
+            "website": "https://danhamiltonmusic.com"
           },
           {
-            "name": "Marcel",
-            "website": "https://marcelmusic.net/"
+            "name": "M!LK",
+            "website": "https://sd-milk.com/"
+          },
+          {
+            "name": "Fehlfarben",
+            "website": "http://www.fehlfarben.com/"
+          },
+          {
+            "name": "Govi",
+            "website": "http://www.govimusic.com/"
+          },
+          {
+            "name": "Guitar Wolf",
+            "website": "http://www.guitarwolf.net/"
           }
         ],
         "nameCounts": [
+          1,
+          1,
+          1,
           1,
           1,
           1,
@@ -41,43 +56,64 @@
         ],
         "results": [
           {
-            "name": "Billy Preston",
-            "website": "http://www.billypreston.net/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Just D",
-            "website": "http://www.justd.se",
+            "name": "Ariel Bloomer",
+            "website": "https://iconforhire.net/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Sherine",
-            "website": "https://sherineabdelwahab.com/",
+            "name": "Beatles",
+            "website": "https://www.thebeatles.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Rick Danko",
+            "website": "https://theband.hiof.no/band_members/rick_danko.html",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Dan Hamilton",
+            "website": "https://danhamiltonmusic.com",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "The Polyphonic Spree",
-            "website": "http://www.thepolyphonicspree.com",
-            "tourUrl": "https://www.thepolyphonicspree.com/shows",
-            "pathPattern": "/shows",
-            "reason": "score=14.5 (years=0, numericDates=0, months=1, days=1, keywords=6, widget=1)"
+            "name": "M!LK",
+            "website": "https://sd-milk.com/",
+            "tourUrl": "https://sd-milk.com/calendar",
+            "pathPattern": "/calendar",
+            "reason": "score=75 (years=28, numericDates=0, months=0, days=28, keywords=29, widget=0)"
           },
           {
-            "name": "Marcel",
-            "website": "https://marcelmusic.net/",
+            "name": "Fehlfarben",
+            "website": "http://www.fehlfarben.com/",
             "tourUrl": null,
             "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Govi",
+            "website": "http://www.govimusic.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Guitar Wolf",
+            "website": "http://www.guitarwolf.net/",
+            "tourUrl": "http://www.guitarwolf.net/schedule",
+            "pathPattern": "/schedule",
+            "reason": "score=63 (years=26, numericDates=0, months=0, days=12, keywords=5, widget=0)"
           }
         ],
         "skipped": [],
-        "applied": 5,
+        "applied": 8,
         "pending": null,
         "complete": true
       }
@@ -86,38 +122,62 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-12-14T20:25:17.105Z"
+        "triedAt": "2026-12-16T00:01:45.942Z"
       },
       {
         "index": 1,
         "tourUrl": null,
-        "triedAt": "2026-12-14T20:25:17.118Z"
+        "triedAt": "2026-12-16T00:01:45.954Z"
       },
       {
         "index": 2,
         "tourUrl": null,
-        "triedAt": "2026-12-14T20:25:17.130Z"
+        "triedAt": "2026-12-16T00:01:45.966Z"
       },
       {
         "index": 3,
-        "tourUrl": "https://www.thepolyphonicspree.com/shows",
-        "triedAt": "2026-12-14T20:25:17.141Z"
+        "tourUrl": null,
+        "triedAt": "2026-12-16T00:01:45.975Z"
       },
       {
         "index": 4,
+        "tourUrl": "https://sd-milk.com/calendar",
+        "triedAt": "2026-12-16T00:01:45.987Z"
+      },
+      {
+        "index": 5,
         "tourUrl": null,
-        "triedAt": "2026-12-14T20:25:17.153Z"
+        "triedAt": "2026-12-16T00:01:45.995Z"
+      },
+      {
+        "index": 6,
+        "tourUrl": null,
+        "triedAt": "2026-12-16T00:01:46.002Z"
+      },
+      {
+        "index": 7,
+        "tourUrl": "http://www.guitarwolf.net/schedule",
+        "triedAt": "2026-12-16T00:01:46.010Z"
       }
     ],
     "audit": [
       {
-        "artist": "The Polyphonic Spree",
-        "website": "http://www.thepolyphonicspree.com",
-        "tourUrl": "https://www.thepolyphonicspree.com/shows",
-        "pathPattern": "/shows",
-        "reason": "score=14.5 (years=0, numericDates=0, months=1, days=1, keywords=6, widget=1)",
-        "appliedAt": "2026-12-14T20:25:17.141Z",
-        "discoveryOperationId": "caf5b4c5-19bd-4c68-9a2b-4a0ff10dd67e:3"
+        "artist": "M!LK",
+        "website": "https://sd-milk.com/",
+        "tourUrl": "https://sd-milk.com/calendar",
+        "pathPattern": "/calendar",
+        "reason": "score=75 (years=28, numericDates=0, months=0, days=28, keywords=29, widget=0)",
+        "appliedAt": "2026-12-16T00:01:45.987Z",
+        "discoveryOperationId": "2dd2a219-83ce-4e9f-93eb-ee874f554a40:4"
+      },
+      {
+        "artist": "Guitar Wolf",
+        "website": "http://www.guitarwolf.net/",
+        "tourUrl": "http://www.guitarwolf.net/schedule",
+        "pathPattern": "/schedule",
+        "reason": "score=63 (years=26, numericDates=0, months=0, days=12, keywords=5, widget=0)",
+        "appliedAt": "2026-12-16T00:01:46.010Z",
+        "discoveryOperationId": "2dd2a219-83ce-4e9f-93eb-ee874f554a40:7"
       }
     ]
   }
