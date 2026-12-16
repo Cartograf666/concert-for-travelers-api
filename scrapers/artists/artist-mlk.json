@@ -1,0 +1,16 @@
+{
+  "id": "artist-mlk",
+  "domain": "sd-milk.com",
+  "url": "https://sd-milk.com/calendar",
+  "type": "static_selectors",
+  "selectors": {
+    "eventBlock": "li.calendar-list-item",
+    "artistNameFallback": "M!LK",
+    "date": ".calendar-list-day",
+    "ticketUrl": "a.calendar-list-anchor",
+    "venue": ".calendar-list-heading",
+    "venueNameFallback": "",
+    "cityNameFallback": "",
+    "countryNameFallback": "JP"
+  }
+}
