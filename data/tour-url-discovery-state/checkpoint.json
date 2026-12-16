@@ -1,50 +1,145 @@
 {
-  "digest": "575960e63ac239ee3d5ef31b6f803ea258394e4dbd599fb9ce42c0cbe3612358",
+  "digest": "a34a009cad3933363b77659e20361f0d50657ed1aa19f658155dde402f6226ea",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "24e1462ceb84355f58ff424d796376f341c1b4f686e2a82cdd8ee3282c7a1622",
+      "digest": "1344502f3f4841cd86a35e4b9550bb919b939172b2010eeb8881fb87961a4cd0",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "2dd2a219-83ce-4e9f-93eb-ee874f554a40",
-        "inputHash": "a4c3b2941c68a9a52f8cc41370c47ac8231b14bcf1e383acac3fe32ec3141316",
+        "id": "4a3de8b8-3e96-43c6-9a55-7e8d20b56b57",
+        "inputHash": "1f049e22383f442757ddf1e294fba745861dd47335a8f514785010b2fc5443ec",
         "candidates": [
           {
-            "name": "Ariel Bloomer",
-            "website": "https://iconforhire.net/"
+            "name": "Arnold",
+            "website": "http://www.arnoldmusic.com/"
           },
           {
-            "name": "Beatles",
-            "website": "https://www.thebeatles.com"
+            "name": "Joan Jett & the Blackhearts",
+            "website": "https://joanjett.com/"
           },
           {
-            "name": "Rick Danko",
-            "website": "https://theband.hiof.no/band_members/rick_danko.html"
+            "name": "John Fedchock",
+            "website": "http://www.johnfedchock.com/"
           },
           {
-            "name": "Dan Hamilton",
-            "website": "https://danhamiltonmusic.com"
+            "name": "Ryan Lewis",
+            "website": "https://www.ryanlewis.com/"
           },
           {
-            "name": "M!LK",
-            "website": "https://sd-milk.com/"
+            "name": "Zachary Richard",
+            "website": "https://www.zacharyrichard.com"
           },
           {
-            "name": "Fehlfarben",
-            "website": "http://www.fehlfarben.com/"
+            "name": "Caroline Dale",
+            "website": "https://www.carolinedale.com"
           },
           {
-            "name": "Govi",
-            "website": "http://www.govimusic.com/"
+            "name": "Crass",
+            "website": "http://www.southern.com/southern/band/CRASS/"
           },
           {
-            "name": "Guitar Wolf",
-            "website": "http://www.guitarwolf.net/"
+            "name": "Kamil Bednarek",
+            "website": "http://kamilbednarek.pl/"
+          },
+          {
+            "name": "Kirk Hammett",
+            "website": "https://www.metallica.com"
+          },
+          {
+            "name": "Sara Watkins",
+            "website": "http://sarawatkins.com/"
+          },
+          {
+            "name": "Shubha Mudgal",
+            "website": "https://shubhamudgal.com/"
+          },
+          {
+            "name": "Derozer",
+            "website": "http://www.derozer.it/"
+          },
+          {
+            "name": "Django Walker",
+            "website": "http://www.djangowalker.com"
+          },
+          {
+            "name": "Dry Kill Logic",
+            "website": "http://www.drykilllogic.com"
+          },
+          {
+            "name": "Terri Hendrix",
+            "website": "http://www.terrihendrix.com"
+          },
+          {
+            "name": "The Bolts",
+            "website": "http://www.theboltsmusic.com"
+          },
+          {
+            "name": "Tiakola",
+            "website": "https://www.tiakola.fr/"
+          },
+          {
+            "name": "Tim Sköld",
+            "website": "http://www.skold.com"
+          },
+          {
+            "name": "Turin Brakes",
+            "website": "http://www.turinbrakes.com/"
+          },
+          {
+            "name": "Marduk",
+            "website": "http://marduk.nu/"
+          },
+          {
+            "name": "Mayday Parade",
+            "website": "http://maydayparade.com/"
+          },
+          {
+            "name": "Fanny",
+            "website": "http://www.fannyrocks.com/"
+          },
+          {
+            "name": "Fisz Emade Tworzywo",
+            "website": "https://fiszemadetworzywo.pl/"
+          },
+          {
+            "name": "Freedy Johnston",
+            "website": "http://www.freedyjohnston.com"
+          },
+          {
+            "name": "Girlfriend",
+            "website": "http://www.girlfriend.band/"
+          },
+          {
+            "name": "Wolfgang Dimetrik",
+            "website": "http://www.wolfgang-dimetrik.com/"
+          },
+          {
+            "name": "Stained Glass",
+            "website": "https://www.stainedglass.org/"
           }
         ],
         "nameCounts": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
           1,
           1,
           1,
@@ -56,64 +151,197 @@
         ],
         "results": [
           {
-            "name": "Ariel Bloomer",
-            "website": "https://iconforhire.net/",
+            "name": "Arnold",
+            "website": "http://www.arnoldmusic.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Beatles",
-            "website": "https://www.thebeatles.com",
+            "name": "Joan Jett & the Blackhearts",
+            "website": "https://joanjett.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Rick Danko",
-            "website": "https://theband.hiof.no/band_members/rick_danko.html",
+            "name": "John Fedchock",
+            "website": "http://www.johnfedchock.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Dan Hamilton",
-            "website": "https://danhamiltonmusic.com",
+            "name": "Ryan Lewis",
+            "website": "https://www.ryanlewis.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "M!LK",
-            "website": "https://sd-milk.com/",
-            "tourUrl": "https://sd-milk.com/calendar",
-            "pathPattern": "/calendar",
-            "reason": "score=75 (years=28, numericDates=0, months=0, days=28, keywords=29, widget=0)"
-          },
-          {
-            "name": "Fehlfarben",
-            "website": "http://www.fehlfarben.com/",
+            "name": "Zachary Richard",
+            "website": "https://www.zacharyrichard.com",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Govi",
-            "website": "http://www.govimusic.com/",
+            "name": "Caroline Dale",
+            "website": "https://www.carolinedale.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Crass",
+            "website": "http://www.southern.com/southern/band/CRASS/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Guitar Wolf",
-            "website": "http://www.guitarwolf.net/",
-            "tourUrl": "http://www.guitarwolf.net/schedule",
-            "pathPattern": "/schedule",
-            "reason": "score=63 (years=26, numericDates=0, months=0, days=12, keywords=5, widget=0)"
+            "name": "Kamil Bednarek",
+            "website": "http://kamilbednarek.pl/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Kirk Hammett",
+            "website": "https://www.metallica.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Sara Watkins",
+            "website": "http://sarawatkins.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Shubha Mudgal",
+            "website": "https://shubhamudgal.com/",
+            "tourUrl": "https://www.shubhamudgal.com/events",
+            "pathPattern": "/events",
+            "reason": "score=46 (years=14, numericDates=0, months=13, days=0, keywords=8, widget=0)"
+          },
+          {
+            "name": "Derozer",
+            "website": "http://www.derozer.it/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Django Walker",
+            "website": "http://www.djangowalker.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Dry Kill Logic",
+            "website": "http://www.drykilllogic.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Terri Hendrix",
+            "website": "http://www.terrihendrix.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "The Bolts",
+            "website": "http://www.theboltsmusic.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Tiakola",
+            "website": "https://www.tiakola.fr/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Tim Sköld",
+            "website": "http://www.skold.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Turin Brakes",
+            "website": "http://www.turinbrakes.com/",
+            "tourUrl": "http://www.turinbrakes.com/tour",
+            "pathPattern": "/tour",
+            "reason": "score=19.5 (years=4, numericDates=0, months=5, days=3, keywords=6, widget=0)"
+          },
+          {
+            "name": "Marduk",
+            "website": "http://marduk.nu/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Mayday Parade",
+            "website": "http://maydayparade.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Fanny",
+            "website": "http://www.fannyrocks.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Fisz Emade Tworzywo",
+            "website": "https://fiszemadetworzywo.pl/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Freedy Johnston",
+            "website": "http://www.freedyjohnston.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Girlfriend",
+            "website": "http://www.girlfriend.band/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Wolfgang Dimetrik",
+            "website": "http://www.wolfgang-dimetrik.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Stained Glass",
+            "website": "https://www.stainedglass.org/",
+            "tourUrl": "https://www.stainedglass.org/recent-events",
+            "pathPattern": "/events",
+            "reason": "score=13.5 (years=3, numericDates=0, months=2, days=1, keywords=12, widget=0)"
           }
         ],
         "skipped": [],
-        "applied": 8,
+        "applied": 27,
         "pending": null,
         "complete": true
       }
@@ -122,62 +350,166 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-12-16T00:01:45.942Z"
+        "triedAt": "2026-12-16T15:04:50.279Z"
       },
       {
         "index": 1,
         "tourUrl": null,
-        "triedAt": "2026-12-16T00:01:45.954Z"
+        "triedAt": "2026-12-16T15:04:50.305Z"
       },
       {
         "index": 2,
         "tourUrl": null,
-        "triedAt": "2026-12-16T00:01:45.966Z"
+        "triedAt": "2026-12-16T15:04:50.323Z"
       },
       {
         "index": 3,
         "tourUrl": null,
-        "triedAt": "2026-12-16T00:01:45.975Z"
+        "triedAt": "2026-12-16T15:04:50.343Z"
       },
       {
         "index": 4,
-        "tourUrl": "https://sd-milk.com/calendar",
-        "triedAt": "2026-12-16T00:01:45.987Z"
+        "tourUrl": null,
+        "triedAt": "2026-12-16T15:04:50.359Z"
       },
       {
         "index": 5,
         "tourUrl": null,
-        "triedAt": "2026-12-16T00:01:45.995Z"
+        "triedAt": "2026-12-16T15:04:50.375Z"
       },
       {
         "index": 6,
         "tourUrl": null,
-        "triedAt": "2026-12-16T00:01:46.002Z"
+        "triedAt": "2026-12-16T15:04:50.390Z"
       },
       {
         "index": 7,
-        "tourUrl": "http://www.guitarwolf.net/schedule",
-        "triedAt": "2026-12-16T00:01:46.010Z"
+        "tourUrl": null,
+        "triedAt": "2026-12-16T15:04:50.406Z"
+      },
+      {
+        "index": 8,
+        "tourUrl": null,
+        "triedAt": "2026-12-16T15:04:50.419Z"
+      },
+      {
+        "index": 9,
+        "tourUrl": null,
+        "triedAt": "2026-12-16T15:04:50.431Z"
+      },
+      {
+        "index": 10,
+        "tourUrl": "https://www.shubhamudgal.com/events",
+        "triedAt": "2026-12-16T15:05:05.865Z"
+      },
+      {
+        "index": 11,
+        "tourUrl": null,
+        "triedAt": "2026-12-16T15:05:05.881Z"
+      },
+      {
+        "index": 12,
+        "tourUrl": null,
+        "triedAt": "2026-12-16T15:05:05.892Z"
+      },
+      {
+        "index": 13,
+        "tourUrl": null,
+        "triedAt": "2026-12-16T15:05:05.900Z"
+      },
+      {
+        "index": 14,
+        "tourUrl": null,
+        "triedAt": "2026-12-16T15:05:05.909Z"
+      },
+      {
+        "index": 15,
+        "tourUrl": null,
+        "triedAt": "2026-12-16T15:05:05.916Z"
+      },
+      {
+        "index": 16,
+        "tourUrl": null,
+        "triedAt": "2026-12-16T15:05:05.923Z"
+      },
+      {
+        "index": 17,
+        "tourUrl": null,
+        "triedAt": "2026-12-16T15:05:05.929Z"
+      },
+      {
+        "index": 18,
+        "tourUrl": "http://www.turinbrakes.com/tour",
+        "triedAt": "2026-12-16T15:05:05.937Z"
+      },
+      {
+        "index": 19,
+        "tourUrl": null,
+        "triedAt": "2026-12-16T15:05:05.943Z"
+      },
+      {
+        "index": 20,
+        "tourUrl": null,
+        "triedAt": "2026-12-16T15:05:25.236Z"
+      },
+      {
+        "index": 21,
+        "tourUrl": null,
+        "triedAt": "2026-12-16T15:05:25.253Z"
+      },
+      {
+        "index": 22,
+        "tourUrl": null,
+        "triedAt": "2026-12-16T15:05:25.269Z"
+      },
+      {
+        "index": 23,
+        "tourUrl": null,
+        "triedAt": "2026-12-16T15:05:25.282Z"
+      },
+      {
+        "index": 24,
+        "tourUrl": null,
+        "triedAt": "2026-12-16T15:05:25.289Z"
+      },
+      {
+        "index": 25,
+        "tourUrl": null,
+        "triedAt": "2026-12-16T15:05:25.297Z"
+      },
+      {
+        "index": 26,
+        "tourUrl": "https://www.stainedglass.org/recent-events",
+        "triedAt": "2026-12-16T15:05:25.304Z"
       }
     ],
     "audit": [
       {
-        "artist": "M!LK",
-        "website": "https://sd-milk.com/",
-        "tourUrl": "https://sd-milk.com/calendar",
-        "pathPattern": "/calendar",
-        "reason": "score=75 (years=28, numericDates=0, months=0, days=28, keywords=29, widget=0)",
-        "appliedAt": "2026-12-16T00:01:45.987Z",
-        "discoveryOperationId": "2dd2a219-83ce-4e9f-93eb-ee874f554a40:4"
+        "artist": "Shubha Mudgal",
+        "website": "https://shubhamudgal.com/",
+        "tourUrl": "https://www.shubhamudgal.com/events",
+        "pathPattern": "/events",
+        "reason": "score=46 (years=14, numericDates=0, months=13, days=0, keywords=8, widget=0)",
+        "appliedAt": "2026-12-16T15:05:05.865Z",
+        "discoveryOperationId": "4a3de8b8-3e96-43c6-9a55-7e8d20b56b57:10"
       },
       {
-        "artist": "Guitar Wolf",
-        "website": "http://www.guitarwolf.net/",
-        "tourUrl": "http://www.guitarwolf.net/schedule",
-        "pathPattern": "/schedule",
-        "reason": "score=63 (years=26, numericDates=0, months=0, days=12, keywords=5, widget=0)",
-        "appliedAt": "2026-12-16T00:01:46.010Z",
-        "discoveryOperationId": "2dd2a219-83ce-4e9f-93eb-ee874f554a40:7"
+        "artist": "Turin Brakes",
+        "website": "http://www.turinbrakes.com/",
+        "tourUrl": "http://www.turinbrakes.com/tour",
+        "pathPattern": "/tour",
+        "reason": "score=19.5 (years=4, numericDates=0, months=5, days=3, keywords=6, widget=0)",
+        "appliedAt": "2026-12-16T15:05:05.937Z",
+        "discoveryOperationId": "4a3de8b8-3e96-43c6-9a55-7e8d20b56b57:18"
+      },
+      {
+        "artist": "Stained Glass",
+        "website": "https://www.stainedglass.org/",
+        "tourUrl": "https://www.stainedglass.org/recent-events",
+        "pathPattern": "/events",
+        "reason": "score=13.5 (years=3, numericDates=0, months=2, days=1, keywords=12, widget=0)",
+        "appliedAt": "2026-12-16T15:05:25.304Z",
+        "discoveryOperationId": "4a3de8b8-3e96-43c6-9a55-7e8d20b56b57:26"
       }
     ]
   }
