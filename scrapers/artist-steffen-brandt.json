@@ -1,0 +1,17 @@
+{
+  "id": "artist-steffen-brandt",
+  "domain": "www.steffenbrandt.de",
+  "url": "https://www.steffenbrandt.de/termine/",
+  "type": "static_selectors",
+  "selectors": {
+    "eventBlock": "div.event-list-item",
+    "artistNameFallback": "Steffen Brandt",
+    "date": "div.event-date",
+    "ticketUrl": "a.event-ticketlink",
+    "venue": "div.event-venue",
+    "city": "div.event-city",
+    "venueNameFallback": "",
+    "cityNameFallback": "",
+    "countryNameFallback": "DE"
+  }
+}
