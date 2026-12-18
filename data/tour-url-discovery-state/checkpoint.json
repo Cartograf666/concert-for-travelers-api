@@ -1,77 +1,42 @@
 {
-  "digest": "fc5afccb2bb6c135a319f6cca75ab02f2eab449025eaca252aa59ae482d36bd2",
+  "digest": "67db66659555f48976e9217f0421e412ebe7bbeccf941aa269f948916e738c3e",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "90fb706c9b4f0c49f0a028c0d0129ea89da110e558077292b639d046b4e9ca8d",
+      "digest": "c4c54bcd8e480c50876209713d0237e3ca1ea99567d91928d649a31e65a3a85b",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "769202ad-f138-4d28-996b-2f87f8d7fc91",
-        "inputHash": "933965d47bbfbbd8859013555c9b37eda2736af352a529aaa3ee9c73af91aab4",
+        "id": "bc7e3e49-3026-4140-8bd0-197be6794ff1",
+        "inputHash": "08c746d209bf4508cec1dd49d783ded4dbe4f1165d15d716ca5e501781be2d00",
         "candidates": [
           {
-            "name": "Jess Lee",
-            "website": "https://www.jesslee.com.tw"
+            "name": "Billy Martin",
+            "website": "http://www.billymartin.net/"
           },
           {
-            "name": "Jet Black",
-            "website": "https://www.jetblackmusic.com/"
+            "name": "CFCF",
+            "website": "http://www.cfcfmusic.com/"
           },
           {
-            "name": "Joywave",
-            "website": "https://joywavemusic.com/"
+            "name": "The Big Wu",
+            "website": "http://thebigwu.com/"
           },
           {
-            "name": "Carach Angren",
-            "website": "http://www.carach-angren.nl/"
+            "name": "Toubab Krewe",
+            "website": "https://toubabkrewe.com"
           },
           {
-            "name": "Chris Holmes",
-            "website": "http://www.chrisholmesofficial.com/"
+            "name": "Emyli",
+            "website": "http://www.emyli.net/"
           },
           {
-            "name": "Si Begg",
-            "website": "http://www.sibegg.com/"
-          },
-          {
-            "name": "Dara",
-            "website": "https://www.thisisdara.com/"
-          },
-          {
-            "name": "Lucy Bedroque",
-            "website": "https://lucybedroque.com/"
-          },
-          {
-            "name": "Mad Professor",
-            "website": "https://mn2s.com/booking-agency/dj-roster/mad-professor/"
-          },
-          {
-            "name": "Frederick Delius",
-            "website": "http://www.delius.org.uk"
-          },
-          {
-            "name": "Friends Again",
-            "website": "https://www.friendsagain.net/"
-          },
-          {
-            "name": "Numb",
-            "website": "http://www.crepuscle.com/numb/"
-          },
-          {
-            "name": "George Lewis",
-            "website": "https://georgelewis.com/"
+            "name": "Etienne Daho",
+            "website": "https://dahofficial.com/"
           }
         ],
         "nameCounts": [
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
           1,
           1,
           1,
@@ -81,99 +46,50 @@
         ],
         "results": [
           {
-            "name": "Jess Lee",
-            "website": "https://www.jesslee.com.tw",
+            "name": "Billy Martin",
+            "website": "http://www.billymartin.net/",
+            "tourUrl": "https://www.billymartin.net/live",
+            "pathPattern": "/live",
+            "reason": "score=34 (years=10, numericDates=0, months=9, days=0, keywords=6, widget=0)"
+          },
+          {
+            "name": "CFCF",
+            "website": "http://www.cfcfmusic.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "The Big Wu",
+            "website": "http://thebigwu.com/",
+            "tourUrl": "https://www.thebigwu.com/tour",
+            "pathPattern": "/tour",
+            "reason": "score=9 (years=0, numericDates=2, months=0, days=0, keywords=7, widget=0)"
+          },
+          {
+            "name": "Toubab Krewe",
+            "website": "https://toubabkrewe.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Emyli",
+            "website": "http://www.emyli.net/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Jet Black",
-            "website": "https://www.jetblackmusic.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Joywave",
-            "website": "https://joywavemusic.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Carach Angren",
-            "website": "http://www.carach-angren.nl/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Chris Holmes",
-            "website": "http://www.chrisholmesofficial.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Si Begg",
-            "website": "http://www.sibegg.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Dara",
-            "website": "https://www.thisisdara.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Lucy Bedroque",
-            "website": "https://lucybedroque.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Mad Professor",
-            "website": "https://mn2s.com/booking-agency/dj-roster/mad-professor/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Frederick Delius",
-            "website": "http://www.delius.org.uk",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Friends Again",
-            "website": "https://www.friendsagain.net/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Numb",
-            "website": "http://www.crepuscle.com/numb/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "George Lewis",
-            "website": "https://georgelewis.com/",
+            "name": "Etienne Daho",
+            "website": "https://dahofficial.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           }
         ],
         "skipped": [],
-        "applied": 13,
+        "applied": 6,
         "pending": null,
         "complete": true
       }
@@ -181,70 +97,54 @@
     "rows": [
       {
         "index": 0,
-        "tourUrl": null,
-        "triedAt": "2026-12-17T10:46:44.062Z"
+        "tourUrl": "https://www.billymartin.net/live",
+        "triedAt": "2026-12-18T10:19:42.295Z"
       },
       {
         "index": 1,
         "tourUrl": null,
-        "triedAt": "2026-12-17T10:46:44.082Z"
+        "triedAt": "2026-12-18T10:19:42.309Z"
       },
       {
         "index": 2,
-        "tourUrl": null,
-        "triedAt": "2026-12-17T10:46:44.093Z"
+        "tourUrl": "https://www.thebigwu.com/tour",
+        "triedAt": "2026-12-18T10:19:42.321Z"
       },
       {
         "index": 3,
         "tourUrl": null,
-        "triedAt": "2026-12-17T10:46:44.105Z"
+        "triedAt": "2026-12-18T10:19:42.334Z"
       },
       {
         "index": 4,
         "tourUrl": null,
-        "triedAt": "2026-12-17T10:46:44.118Z"
+        "triedAt": "2026-12-18T10:19:42.348Z"
       },
       {
         "index": 5,
         "tourUrl": null,
-        "triedAt": "2026-12-17T10:46:44.130Z"
-      },
-      {
-        "index": 6,
-        "tourUrl": null,
-        "triedAt": "2026-12-17T10:46:44.141Z"
-      },
-      {
-        "index": 7,
-        "tourUrl": null,
-        "triedAt": "2026-12-17T10:46:44.152Z"
-      },
-      {
-        "index": 8,
-        "tourUrl": null,
-        "triedAt": "2026-12-17T10:46:44.162Z"
-      },
-      {
-        "index": 9,
-        "tourUrl": null,
-        "triedAt": "2026-12-17T10:46:44.172Z"
-      },
-      {
-        "index": 10,
-        "tourUrl": null,
-        "triedAt": "2026-12-17T10:46:52.111Z"
-      },
-      {
-        "index": 11,
-        "tourUrl": null,
-        "triedAt": "2026-12-17T10:46:52.123Z"
-      },
-      {
-        "index": 12,
-        "tourUrl": null,
-        "triedAt": "2026-12-17T10:46:52.136Z"
+        "triedAt": "2026-12-18T10:19:42.360Z"
       }
     ],
-    "audit": []
+    "audit": [
+      {
+        "artist": "Billy Martin",
+        "website": "http://www.billymartin.net/",
+        "tourUrl": "https://www.billymartin.net/live",
+        "pathPattern": "/live",
+        "reason": "score=34 (years=10, numericDates=0, months=9, days=0, keywords=6, widget=0)",
+        "appliedAt": "2026-12-18T10:19:42.295Z",
+        "discoveryOperationId": "bc7e3e49-3026-4140-8bd0-197be6794ff1:0"
+      },
+      {
+        "artist": "The Big Wu",
+        "website": "http://thebigwu.com/",
+        "tourUrl": "https://www.thebigwu.com/tour",
+        "pathPattern": "/tour",
+        "reason": "score=9 (years=0, numericDates=2, months=0, days=0, keywords=7, widget=0)",
+        "appliedAt": "2026-12-18T10:19:42.321Z",
+        "discoveryOperationId": "bc7e3e49-3026-4140-8bd0-197be6794ff1:2"
+      }
+    ]
   }
 }
