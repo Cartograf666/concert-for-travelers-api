@@ -1,42 +1,52 @@
 {
-  "digest": "67db66659555f48976e9217f0421e412ebe7bbeccf941aa269f948916e738c3e",
+  "digest": "a8ffd1ddeeabcc7607cd8a34b92f53e937c67454f5e53dfe90e81659f61bd129",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "c4c54bcd8e480c50876209713d0237e3ca1ea99567d91928d649a31e65a3a85b",
+      "digest": "7f4bb3b899c5064af2b215f656fe1ecfe6839ac792f68225619c957926e3db3b",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "bc7e3e49-3026-4140-8bd0-197be6794ff1",
-        "inputHash": "08c746d209bf4508cec1dd49d783ded4dbe4f1165d15d716ca5e501781be2d00",
+        "id": "266f5207-ca5c-460a-9653-87942c9261ea",
+        "inputHash": "bf0a6ea2748577ffa5873200cb00fce789ce050ddce530ba449ada67600ab2d3",
         "candidates": [
           {
-            "name": "Billy Martin",
-            "website": "http://www.billymartin.net/"
+            "name": "Jake Andrews",
+            "website": "https://jakeandrews.com/"
           },
           {
-            "name": "CFCF",
-            "website": "http://www.cfcfmusic.com/"
+            "name": "Roberto Vecchioni",
+            "website": "https://www.vecchioni.org/"
           },
           {
-            "name": "The Big Wu",
-            "website": "http://thebigwu.com/"
+            "name": "Dala",
+            "website": "https://www.dalamusic.ca/"
           },
           {
-            "name": "Toubab Krewe",
-            "website": "https://toubabkrewe.com"
+            "name": "Lil Zane",
+            "website": "http://www.lil-zane.com/"
           },
           {
-            "name": "Emyli",
-            "website": "http://www.emyli.net/"
+            "name": "The Mood",
+            "website": "https://themood.uk"
           },
           {
-            "name": "Etienne Daho",
-            "website": "https://dahofficial.com/"
+            "name": "Tiny Tim",
+            "website": "https://tinytim.org"
+          },
+          {
+            "name": "Vinyl Williams",
+            "website": "http://vinylwilliams.com/"
+          },
+          {
+            "name": "Otep",
+            "website": "http://www.oteploves.me/"
           }
         ],
         "nameCounts": [
+          1,
+          1,
           1,
           1,
           1,
@@ -46,50 +56,64 @@
         ],
         "results": [
           {
-            "name": "Billy Martin",
-            "website": "http://www.billymartin.net/",
-            "tourUrl": "https://www.billymartin.net/live",
-            "pathPattern": "/live",
-            "reason": "score=34 (years=10, numericDates=0, months=9, days=0, keywords=6, widget=0)"
-          },
-          {
-            "name": "CFCF",
-            "website": "http://www.cfcfmusic.com/",
+            "name": "Jake Andrews",
+            "website": "https://jakeandrews.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "The Big Wu",
-            "website": "http://thebigwu.com/",
-            "tourUrl": "https://www.thebigwu.com/tour",
+            "name": "Roberto Vecchioni",
+            "website": "https://www.vecchioni.org/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Dala",
+            "website": "https://www.dalamusic.ca/",
+            "tourUrl": "https://www.dalamusic.ca/tour",
             "pathPattern": "/tour",
-            "reason": "score=9 (years=0, numericDates=2, months=0, days=0, keywords=7, widget=0)"
+            "reason": "score=65 (years=18, numericDates=0, months=24, days=0, keywords=9, widget=0)"
           },
           {
-            "name": "Toubab Krewe",
-            "website": "https://toubabkrewe.com",
+            "name": "Lil Zane",
+            "website": "http://www.lil-zane.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Emyli",
-            "website": "http://www.emyli.net/",
+            "name": "The Mood",
+            "website": "https://themood.uk",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Tiny Tim",
+            "website": "https://tinytim.org",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Vinyl Williams",
+            "website": "http://vinylwilliams.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Etienne Daho",
-            "website": "https://dahofficial.com/",
+            "name": "Otep",
+            "website": "http://www.oteploves.me/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           }
         ],
         "skipped": [],
-        "applied": 6,
+        "applied": 8,
         "pending": null,
         "complete": true
       }
@@ -97,53 +121,54 @@
     "rows": [
       {
         "index": 0,
-        "tourUrl": "https://www.billymartin.net/live",
-        "triedAt": "2026-12-18T10:19:42.295Z"
+        "tourUrl": null,
+        "triedAt": "2026-12-19T09:53:03.146Z"
       },
       {
         "index": 1,
         "tourUrl": null,
-        "triedAt": "2026-12-18T10:19:42.309Z"
+        "triedAt": "2026-12-19T09:53:03.162Z"
       },
       {
         "index": 2,
-        "tourUrl": "https://www.thebigwu.com/tour",
-        "triedAt": "2026-12-18T10:19:42.321Z"
+        "tourUrl": "https://www.dalamusic.ca/tour",
+        "triedAt": "2026-12-19T09:53:03.176Z"
       },
       {
         "index": 3,
         "tourUrl": null,
-        "triedAt": "2026-12-18T10:19:42.334Z"
+        "triedAt": "2026-12-19T09:53:03.190Z"
       },
       {
         "index": 4,
         "tourUrl": null,
-        "triedAt": "2026-12-18T10:19:42.348Z"
+        "triedAt": "2026-12-19T09:53:03.206Z"
       },
       {
         "index": 5,
         "tourUrl": null,
-        "triedAt": "2026-12-18T10:19:42.360Z"
+        "triedAt": "2026-12-19T09:53:03.218Z"
+      },
+      {
+        "index": 6,
+        "tourUrl": null,
+        "triedAt": "2026-12-19T09:53:03.232Z"
+      },
+      {
+        "index": 7,
+        "tourUrl": null,
+        "triedAt": "2026-12-19T09:53:03.245Z"
       }
     ],
     "audit": [
       {
-        "artist": "Billy Martin",
-        "website": "http://www.billymartin.net/",
-        "tourUrl": "https://www.billymartin.net/live",
-        "pathPattern": "/live",
-        "reason": "score=34 (years=10, numericDates=0, months=9, days=0, keywords=6, widget=0)",
-        "appliedAt": "2026-12-18T10:19:42.295Z",
-        "discoveryOperationId": "bc7e3e49-3026-4140-8bd0-197be6794ff1:0"
-      },
-      {
-        "artist": "The Big Wu",
-        "website": "http://thebigwu.com/",
-        "tourUrl": "https://www.thebigwu.com/tour",
+        "artist": "Dala",
+        "website": "https://www.dalamusic.ca/",
+        "tourUrl": "https://www.dalamusic.ca/tour",
         "pathPattern": "/tour",
-        "reason": "score=9 (years=0, numericDates=2, months=0, days=0, keywords=7, widget=0)",
-        "appliedAt": "2026-12-18T10:19:42.321Z",
-        "discoveryOperationId": "bc7e3e49-3026-4140-8bd0-197be6794ff1:2"
+        "reason": "score=65 (years=18, numericDates=0, months=24, days=0, keywords=9, widget=0)",
+        "appliedAt": "2026-12-19T09:53:03.176Z",
+        "discoveryOperationId": "266f5207-ca5c-460a-9653-87942c9261ea:2"
       }
     ]
   }
