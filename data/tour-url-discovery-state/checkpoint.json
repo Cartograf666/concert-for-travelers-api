@@ -1,50 +1,80 @@
 {
-  "digest": "a8ffd1ddeeabcc7607cd8a34b92f53e937c67454f5e53dfe90e81659f61bd129",
+  "digest": "d348213c30cc9b7139f009288d525c53917b961bb0e2cad61cfa6c316788847a",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "7f4bb3b899c5064af2b215f656fe1ecfe6839ac792f68225619c957926e3db3b",
+      "digest": "3ee3d7940f1289fc1f8b0de669b74128d989f27fb1dd85c78792d61a525cd182",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "266f5207-ca5c-460a-9653-87942c9261ea",
-        "inputHash": "bf0a6ea2748577ffa5873200cb00fce789ce050ddce530ba449ada67600ab2d3",
+        "id": "d3603772-d43e-4cd6-98a4-7bf76e3957c4",
+        "inputHash": "bff725f17e8e22a1e12e223eeb8f31ed5b61be1d7f3b175e2dffdea2af4f0f1b",
         "candidates": [
           {
-            "name": "Jake Andrews",
-            "website": "https://jakeandrews.com/"
+            "name": "Jeezy",
+            "website": "http://www.youngjeezy.com"
           },
           {
-            "name": "Roberto Vecchioni",
-            "website": "https://www.vecchioni.org/"
+            "name": "Jungle Brothers",
+            "website": "http://www.junglebrothers-maxagency.net"
           },
           {
-            "name": "Dala",
-            "website": "https://www.dalamusic.ca/"
+            "name": "Chinmayi",
+            "website": "http://www.chinmayisripada.com/"
           },
           {
-            "name": "Lil Zane",
-            "website": "http://www.lil-zane.com/"
+            "name": "Syleena Johnson",
+            "website": "https://www.syleenamusic.com/"
           },
           {
-            "name": "The Mood",
-            "website": "https://themood.uk"
+            "name": "Darrell Scott",
+            "website": "http://www.darrellscott.com/"
           },
           {
-            "name": "Tiny Tim",
-            "website": "https://tinytim.org"
+            "name": "La Vida Bohème",
+            "website": "http://lavidaboheme.com"
           },
           {
-            "name": "Vinyl Williams",
-            "website": "http://vinylwilliams.com/"
+            "name": "The Alfee",
+            "website": "http://www.alfee.com/"
           },
           {
-            "name": "Otep",
-            "website": "http://www.oteploves.me/"
+            "name": "The Dreadnoughts",
+            "website": "https://thedreadnoughts.com/"
+          },
+          {
+            "name": "The Priscillas",
+            "website": "http://www.thepriscillas.co.uk/"
+          },
+          {
+            "name": "The Ruts",
+            "website": "http://www.theruts.co.uk"
+          },
+          {
+            "name": "Endorphine",
+            "website": "http://www.daendorphine.com"
+          },
+          {
+            "name": "Mondo Generator",
+            "website": "http://www.mondogenerator.com/"
+          },
+          {
+            "name": "Vector Lovers",
+            "website": "http://www.vector-lovers.com/"
+          },
+          {
+            "name": "Véronique Sanson",
+            "website": "http://www.veronique-sanson.net"
           }
         ],
         "nameCounts": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
           1,
           1,
           1,
@@ -56,64 +86,106 @@
         ],
         "results": [
           {
-            "name": "Jake Andrews",
-            "website": "https://jakeandrews.com/",
+            "name": "Jeezy",
+            "website": "http://www.youngjeezy.com",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Roberto Vecchioni",
-            "website": "https://www.vecchioni.org/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Dala",
-            "website": "https://www.dalamusic.ca/",
-            "tourUrl": "https://www.dalamusic.ca/tour",
-            "pathPattern": "/tour",
-            "reason": "score=65 (years=18, numericDates=0, months=24, days=0, keywords=9, widget=0)"
-          },
-          {
-            "name": "Lil Zane",
-            "website": "http://www.lil-zane.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "The Mood",
-            "website": "https://themood.uk",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Tiny Tim",
-            "website": "https://tinytim.org",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Vinyl Williams",
-            "website": "http://vinylwilliams.com/",
+            "name": "Jungle Brothers",
+            "website": "http://www.junglebrothers-maxagency.net",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Otep",
-            "website": "http://www.oteploves.me/",
+            "name": "Chinmayi",
+            "website": "http://www.chinmayisripada.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Syleena Johnson",
+            "website": "https://www.syleenamusic.com/",
+            "tourUrl": "https://www.syleenamusic.com/tour",
+            "pathPattern": "/tour",
+            "reason": "score=29 (years=8, numericDates=0, months=8, days=0, keywords=12, widget=0)"
+          },
+          {
+            "name": "Darrell Scott",
+            "website": "http://www.darrellscott.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "La Vida Bohème",
+            "website": "http://lavidaboheme.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "The Alfee",
+            "website": "http://www.alfee.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "The Dreadnoughts",
+            "website": "https://thedreadnoughts.com/",
+            "tourUrl": "https://thedreadnoughts.com/tour/",
+            "pathPattern": "/tour",
+            "reason": "score=13 (years=0, numericDates=0, months=0, days=0, keywords=5, widget=1)"
+          },
+          {
+            "name": "The Priscillas",
+            "website": "http://www.thepriscillas.co.uk/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "The Ruts",
+            "website": "http://www.theruts.co.uk",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Endorphine",
+            "website": "http://www.daendorphine.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Mondo Generator",
+            "website": "http://www.mondogenerator.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Vector Lovers",
+            "website": "http://www.vector-lovers.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Véronique Sanson",
+            "website": "http://www.veronique-sanson.net",
+            "tourUrl": "https://www.veronique-sanson.net/portraits/tour-2011/",
+            "pathPattern": "/tour",
+            "reason": "score=66 (years=0, numericDates=0, months=61, days=0, keywords=6, widget=0)"
           }
         ],
         "skipped": [],
-        "applied": 8,
+        "applied": 14,
         "pending": null,
         "complete": true
       }
@@ -122,53 +194,101 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-12-19T09:53:03.146Z"
+        "triedAt": "2026-12-20T09:55:31.194Z"
       },
       {
         "index": 1,
         "tourUrl": null,
-        "triedAt": "2026-12-19T09:53:03.162Z"
+        "triedAt": "2026-12-20T09:55:31.212Z"
       },
       {
         "index": 2,
-        "tourUrl": "https://www.dalamusic.ca/tour",
-        "triedAt": "2026-12-19T09:53:03.176Z"
+        "tourUrl": null,
+        "triedAt": "2026-12-20T09:55:31.225Z"
       },
       {
         "index": 3,
-        "tourUrl": null,
-        "triedAt": "2026-12-19T09:53:03.190Z"
+        "tourUrl": "https://www.syleenamusic.com/tour",
+        "triedAt": "2026-12-20T09:55:31.238Z"
       },
       {
         "index": 4,
         "tourUrl": null,
-        "triedAt": "2026-12-19T09:53:03.206Z"
+        "triedAt": "2026-12-20T09:55:31.254Z"
       },
       {
         "index": 5,
         "tourUrl": null,
-        "triedAt": "2026-12-19T09:53:03.218Z"
+        "triedAt": "2026-12-20T09:55:31.268Z"
       },
       {
         "index": 6,
         "tourUrl": null,
-        "triedAt": "2026-12-19T09:53:03.232Z"
+        "triedAt": "2026-12-20T09:55:31.282Z"
       },
       {
         "index": 7,
+        "tourUrl": "https://thedreadnoughts.com/tour/",
+        "triedAt": "2026-12-20T09:55:31.296Z"
+      },
+      {
+        "index": 8,
         "tourUrl": null,
-        "triedAt": "2026-12-19T09:53:03.245Z"
+        "triedAt": "2026-12-20T09:55:31.310Z"
+      },
+      {
+        "index": 9,
+        "tourUrl": null,
+        "triedAt": "2026-12-20T09:55:31.323Z"
+      },
+      {
+        "index": 10,
+        "tourUrl": null,
+        "triedAt": "2026-12-20T09:55:51.529Z"
+      },
+      {
+        "index": 11,
+        "tourUrl": null,
+        "triedAt": "2026-12-20T09:55:51.545Z"
+      },
+      {
+        "index": 12,
+        "tourUrl": null,
+        "triedAt": "2026-12-20T09:55:51.560Z"
+      },
+      {
+        "index": 13,
+        "tourUrl": "https://www.veronique-sanson.net/portraits/tour-2011/",
+        "triedAt": "2026-12-20T09:55:51.577Z"
       }
     ],
     "audit": [
       {
-        "artist": "Dala",
-        "website": "https://www.dalamusic.ca/",
-        "tourUrl": "https://www.dalamusic.ca/tour",
+        "artist": "Syleena Johnson",
+        "website": "https://www.syleenamusic.com/",
+        "tourUrl": "https://www.syleenamusic.com/tour",
         "pathPattern": "/tour",
-        "reason": "score=65 (years=18, numericDates=0, months=24, days=0, keywords=9, widget=0)",
-        "appliedAt": "2026-12-19T09:53:03.176Z",
-        "discoveryOperationId": "266f5207-ca5c-460a-9653-87942c9261ea:2"
+        "reason": "score=29 (years=8, numericDates=0, months=8, days=0, keywords=12, widget=0)",
+        "appliedAt": "2026-12-20T09:55:31.238Z",
+        "discoveryOperationId": "d3603772-d43e-4cd6-98a4-7bf76e3957c4:3"
+      },
+      {
+        "artist": "The Dreadnoughts",
+        "website": "https://thedreadnoughts.com/",
+        "tourUrl": "https://thedreadnoughts.com/tour/",
+        "pathPattern": "/tour",
+        "reason": "score=13 (years=0, numericDates=0, months=0, days=0, keywords=5, widget=1)",
+        "appliedAt": "2026-12-20T09:55:31.296Z",
+        "discoveryOperationId": "d3603772-d43e-4cd6-98a4-7bf76e3957c4:7"
+      },
+      {
+        "artist": "Véronique Sanson",
+        "website": "http://www.veronique-sanson.net",
+        "tourUrl": "https://www.veronique-sanson.net/portraits/tour-2011/",
+        "pathPattern": "/tour",
+        "reason": "score=66 (years=0, numericDates=0, months=61, days=0, keywords=6, widget=0)",
+        "appliedAt": "2026-12-20T09:55:51.577Z",
+        "discoveryOperationId": "d3603772-d43e-4cd6-98a4-7bf76e3957c4:13"
       }
     ]
   }
