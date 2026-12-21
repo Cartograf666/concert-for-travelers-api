@@ -1,82 +1,42 @@
 {
-  "digest": "d348213c30cc9b7139f009288d525c53917b961bb0e2cad61cfa6c316788847a",
+  "digest": "75cdd64f0826323fe9c09b67947026270f5e6f2308e47eb7031b7306de5c1107",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "3ee3d7940f1289fc1f8b0de669b74128d989f27fb1dd85c78792d61a525cd182",
+      "digest": "cfdbb5020f7c67ddd529ea3598550b41dac9a93a06210c212e22a527c20872b4",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "d3603772-d43e-4cd6-98a4-7bf76e3957c4",
-        "inputHash": "bff725f17e8e22a1e12e223eeb8f31ed5b61be1d7f3b175e2dffdea2af4f0f1b",
+        "id": "76b47d75-1e24-417e-b0c7-8f2f0c33efbf",
+        "inputHash": "c715d2a1cec3df302a3e94ce328132970c0b40aae67ff9ab8543d1c3a21b6ca2",
         "candidates": [
           {
-            "name": "Jeezy",
-            "website": "http://www.youngjeezy.com"
+            "name": "Alexander Tamir",
+            "website": "https://www.alexandertamir.com/"
           },
           {
-            "name": "Jungle Brothers",
-            "website": "http://www.junglebrothers-maxagency.net"
+            "name": "Rebeka",
+            "website": "https://rebekaband.com/"
           },
           {
-            "name": "Chinmayi",
-            "website": "http://www.chinmayisripada.com/"
+            "name": "The Equals",
+            "website": "http://www.theequals.net/"
           },
           {
-            "name": "Syleena Johnson",
-            "website": "https://www.syleenamusic.com/"
+            "name": "Mark Clarke",
+            "website": "http://www.markclarke.com/"
           },
           {
-            "name": "Darrell Scott",
-            "website": "http://www.darrellscott.com/"
+            "name": "Fair",
+            "website": "https://www.fairtheband.com/"
           },
           {
-            "name": "La Vida Bohème",
-            "website": "http://lavidaboheme.com"
-          },
-          {
-            "name": "The Alfee",
-            "website": "http://www.alfee.com/"
-          },
-          {
-            "name": "The Dreadnoughts",
-            "website": "https://thedreadnoughts.com/"
-          },
-          {
-            "name": "The Priscillas",
-            "website": "http://www.thepriscillas.co.uk/"
-          },
-          {
-            "name": "The Ruts",
-            "website": "http://www.theruts.co.uk"
-          },
-          {
-            "name": "Endorphine",
-            "website": "http://www.daendorphine.com"
-          },
-          {
-            "name": "Mondo Generator",
-            "website": "http://www.mondogenerator.com/"
-          },
-          {
-            "name": "Vector Lovers",
-            "website": "http://www.vector-lovers.com/"
-          },
-          {
-            "name": "Véronique Sanson",
-            "website": "http://www.veronique-sanson.net"
+            "name": "Four80East",
+            "website": "http://www.four80east.com/"
           }
         ],
         "nameCounts": [
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
           1,
           1,
           1,
@@ -86,106 +46,50 @@
         ],
         "results": [
           {
-            "name": "Jeezy",
-            "website": "http://www.youngjeezy.com",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Jungle Brothers",
-            "website": "http://www.junglebrothers-maxagency.net",
+            "name": "Alexander Tamir",
+            "website": "https://www.alexandertamir.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Chinmayi",
-            "website": "http://www.chinmayisripada.com/",
+            "name": "Rebeka",
+            "website": "https://rebekaband.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Syleena Johnson",
-            "website": "https://www.syleenamusic.com/",
-            "tourUrl": "https://www.syleenamusic.com/tour",
-            "pathPattern": "/tour",
-            "reason": "score=29 (years=8, numericDates=0, months=8, days=0, keywords=12, widget=0)"
-          },
-          {
-            "name": "Darrell Scott",
-            "website": "http://www.darrellscott.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "La Vida Bohème",
-            "website": "http://lavidaboheme.com",
+            "name": "The Equals",
+            "website": "http://www.theequals.net/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "The Alfee",
-            "website": "http://www.alfee.com/",
+            "name": "Mark Clarke",
+            "website": "http://www.markclarke.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "The Dreadnoughts",
-            "website": "https://thedreadnoughts.com/",
-            "tourUrl": "https://thedreadnoughts.com/tour/",
-            "pathPattern": "/tour",
-            "reason": "score=13 (years=0, numericDates=0, months=0, days=0, keywords=5, widget=1)"
-          },
-          {
-            "name": "The Priscillas",
-            "website": "http://www.thepriscillas.co.uk/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "The Ruts",
-            "website": "http://www.theruts.co.uk",
+            "name": "Fair",
+            "website": "https://www.fairtheband.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Endorphine",
-            "website": "http://www.daendorphine.com",
+            "name": "Four80East",
+            "website": "http://www.four80east.com/",
             "tourUrl": null,
             "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Mondo Generator",
-            "website": "http://www.mondogenerator.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Vector Lovers",
-            "website": "http://www.vector-lovers.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Véronique Sanson",
-            "website": "http://www.veronique-sanson.net",
-            "tourUrl": "https://www.veronique-sanson.net/portraits/tour-2011/",
-            "pathPattern": "/tour",
-            "reason": "score=66 (years=0, numericDates=0, months=61, days=0, keywords=6, widget=0)"
+            "reason": "Base website offline or DNS resolution failed"
           }
         ],
         "skipped": [],
-        "applied": 14,
+        "applied": 6,
         "pending": null,
         "complete": true
       }
@@ -194,102 +98,34 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-12-20T09:55:31.194Z"
+        "triedAt": "2026-12-21T11:31:25.307Z"
       },
       {
         "index": 1,
         "tourUrl": null,
-        "triedAt": "2026-12-20T09:55:31.212Z"
+        "triedAt": "2026-12-21T11:31:25.320Z"
       },
       {
         "index": 2,
         "tourUrl": null,
-        "triedAt": "2026-12-20T09:55:31.225Z"
+        "triedAt": "2026-12-21T11:31:25.332Z"
       },
       {
         "index": 3,
-        "tourUrl": "https://www.syleenamusic.com/tour",
-        "triedAt": "2026-12-20T09:55:31.238Z"
+        "tourUrl": null,
+        "triedAt": "2026-12-21T11:31:25.343Z"
       },
       {
         "index": 4,
         "tourUrl": null,
-        "triedAt": "2026-12-20T09:55:31.254Z"
+        "triedAt": "2026-12-21T11:31:25.358Z"
       },
       {
         "index": 5,
         "tourUrl": null,
-        "triedAt": "2026-12-20T09:55:31.268Z"
-      },
-      {
-        "index": 6,
-        "tourUrl": null,
-        "triedAt": "2026-12-20T09:55:31.282Z"
-      },
-      {
-        "index": 7,
-        "tourUrl": "https://thedreadnoughts.com/tour/",
-        "triedAt": "2026-12-20T09:55:31.296Z"
-      },
-      {
-        "index": 8,
-        "tourUrl": null,
-        "triedAt": "2026-12-20T09:55:31.310Z"
-      },
-      {
-        "index": 9,
-        "tourUrl": null,
-        "triedAt": "2026-12-20T09:55:31.323Z"
-      },
-      {
-        "index": 10,
-        "tourUrl": null,
-        "triedAt": "2026-12-20T09:55:51.529Z"
-      },
-      {
-        "index": 11,
-        "tourUrl": null,
-        "triedAt": "2026-12-20T09:55:51.545Z"
-      },
-      {
-        "index": 12,
-        "tourUrl": null,
-        "triedAt": "2026-12-20T09:55:51.560Z"
-      },
-      {
-        "index": 13,
-        "tourUrl": "https://www.veronique-sanson.net/portraits/tour-2011/",
-        "triedAt": "2026-12-20T09:55:51.577Z"
+        "triedAt": "2026-12-21T11:31:25.369Z"
       }
     ],
-    "audit": [
-      {
-        "artist": "Syleena Johnson",
-        "website": "https://www.syleenamusic.com/",
-        "tourUrl": "https://www.syleenamusic.com/tour",
-        "pathPattern": "/tour",
-        "reason": "score=29 (years=8, numericDates=0, months=8, days=0, keywords=12, widget=0)",
-        "appliedAt": "2026-12-20T09:55:31.238Z",
-        "discoveryOperationId": "d3603772-d43e-4cd6-98a4-7bf76e3957c4:3"
-      },
-      {
-        "artist": "The Dreadnoughts",
-        "website": "https://thedreadnoughts.com/",
-        "tourUrl": "https://thedreadnoughts.com/tour/",
-        "pathPattern": "/tour",
-        "reason": "score=13 (years=0, numericDates=0, months=0, days=0, keywords=5, widget=1)",
-        "appliedAt": "2026-12-20T09:55:31.296Z",
-        "discoveryOperationId": "d3603772-d43e-4cd6-98a4-7bf76e3957c4:7"
-      },
-      {
-        "artist": "Véronique Sanson",
-        "website": "http://www.veronique-sanson.net",
-        "tourUrl": "https://www.veronique-sanson.net/portraits/tour-2011/",
-        "pathPattern": "/tour",
-        "reason": "score=66 (years=0, numericDates=0, months=61, days=0, keywords=6, widget=0)",
-        "appliedAt": "2026-12-20T09:55:51.577Z",
-        "discoveryOperationId": "d3603772-d43e-4cd6-98a4-7bf76e3957c4:13"
-      }
-    ]
+    "audit": []
   }
 }
