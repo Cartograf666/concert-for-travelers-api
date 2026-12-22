@@ -1,39 +1,39 @@
 {
-  "digest": "75cdd64f0826323fe9c09b67947026270f5e6f2308e47eb7031b7306de5c1107",
+  "digest": "f5b1a34e80067c5919257d3feb165e4bc7779d74cf7870ca8e7e1b80bc869854",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "cfdbb5020f7c67ddd529ea3598550b41dac9a93a06210c212e22a527c20872b4",
+      "digest": "c382bf0556d535c3ca481a5d9635601845667d18159d74210fafbb074417f87f",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "76b47d75-1e24-417e-b0c7-8f2f0c33efbf",
-        "inputHash": "c715d2a1cec3df302a3e94ce328132970c0b40aae67ff9ab8543d1c3a21b6ca2",
+        "id": "7a6992ba-68f7-46aa-ba0c-e9bd0b217b9e",
+        "inputHash": "583a0c55b53880ce50715843d970e21904b10b1fe5c28495ffd89f72b3d48e5f",
         "candidates": [
           {
-            "name": "Alexander Tamir",
-            "website": "https://www.alexandertamir.com/"
+            "name": "Kai Angel",
+            "website": "https://kaiangel.com/"
           },
           {
-            "name": "Rebeka",
-            "website": "https://rebekaband.com/"
+            "name": "Stefano Bollani",
+            "website": "http://www.stefanobollani.com"
           },
           {
-            "name": "The Equals",
-            "website": "http://www.theequals.net/"
+            "name": "The Mummies",
+            "website": "http://www.themummies.com"
           },
           {
-            "name": "Mark Clarke",
-            "website": "http://www.markclarke.com/"
+            "name": "Motifs",
+            "website": "https://motifs.bandcamp.com/"
           },
           {
-            "name": "Fair",
-            "website": "https://www.fairtheband.com/"
+            "name": "Gallows",
+            "website": "http://www.gallows.co.uk"
           },
           {
-            "name": "Four80East",
-            "website": "http://www.four80east.com/"
+            "name": "Weldon Irvine",
+            "website": "http://www.weldonirvine.com/"
           }
         ],
         "nameCounts": [
@@ -46,43 +46,43 @@
         ],
         "results": [
           {
-            "name": "Alexander Tamir",
-            "website": "https://www.alexandertamir.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Rebeka",
-            "website": "https://rebekaband.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "The Equals",
-            "website": "http://www.theequals.net/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Mark Clarke",
-            "website": "http://www.markclarke.com/",
+            "name": "Kai Angel",
+            "website": "https://kaiangel.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Fair",
-            "website": "https://www.fairtheband.com/",
+            "name": "Stefano Bollani",
+            "website": "http://www.stefanobollani.com",
+            "tourUrl": "https://stefanobollani.com/agenda/",
+            "pathPattern": "/agenda",
+            "reason": "score=37 (years=12, numericDates=0, months=8, days=0, keywords=10, widget=0)"
+          },
+          {
+            "name": "The Mummies",
+            "website": "http://www.themummies.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Motifs",
+            "website": "https://motifs.bandcamp.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Gallows",
+            "website": "http://www.gallows.co.uk",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Four80East",
-            "website": "http://www.four80east.com/",
+            "name": "Weldon Irvine",
+            "website": "http://www.weldonirvine.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
@@ -98,34 +98,44 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-12-21T11:31:25.307Z"
+        "triedAt": "2026-12-22T11:00:30.628Z"
       },
       {
         "index": 1,
-        "tourUrl": null,
-        "triedAt": "2026-12-21T11:31:25.320Z"
+        "tourUrl": "https://stefanobollani.com/agenda/",
+        "triedAt": "2026-12-22T11:00:30.642Z"
       },
       {
         "index": 2,
         "tourUrl": null,
-        "triedAt": "2026-12-21T11:31:25.332Z"
+        "triedAt": "2026-12-22T11:00:30.654Z"
       },
       {
         "index": 3,
         "tourUrl": null,
-        "triedAt": "2026-12-21T11:31:25.343Z"
+        "triedAt": "2026-12-22T11:00:30.666Z"
       },
       {
         "index": 4,
         "tourUrl": null,
-        "triedAt": "2026-12-21T11:31:25.358Z"
+        "triedAt": "2026-12-22T11:00:30.681Z"
       },
       {
         "index": 5,
         "tourUrl": null,
-        "triedAt": "2026-12-21T11:31:25.369Z"
+        "triedAt": "2026-12-22T11:00:30.692Z"
       }
     ],
-    "audit": []
+    "audit": [
+      {
+        "artist": "Stefano Bollani",
+        "website": "http://www.stefanobollani.com",
+        "tourUrl": "https://stefanobollani.com/agenda/",
+        "pathPattern": "/agenda",
+        "reason": "score=37 (years=12, numericDates=0, months=8, days=0, keywords=10, widget=0)",
+        "appliedAt": "2026-12-22T11:00:30.642Z",
+        "discoveryOperationId": "7a6992ba-68f7-46aa-ba0c-e9bd0b217b9e:1"
+      }
+    ]
   }
 }
