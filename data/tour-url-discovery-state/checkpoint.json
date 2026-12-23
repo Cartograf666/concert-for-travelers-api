@@ -1,42 +1,52 @@
 {
-  "digest": "f5b1a34e80067c5919257d3feb165e4bc7779d74cf7870ca8e7e1b80bc869854",
+  "digest": "966b6cf85d4e46f1332175b15ef2b9e4eea1faef4ebcc3c10684ea5da69a112a",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "c382bf0556d535c3ca481a5d9635601845667d18159d74210fafbb074417f87f",
+      "digest": "918144d7f1657b0a6b10452091c6e72630a81123ea2d2ed347eea36d72458251",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "7a6992ba-68f7-46aa-ba0c-e9bd0b217b9e",
-        "inputHash": "583a0c55b53880ce50715843d970e21904b10b1fe5c28495ffd89f72b3d48e5f",
+        "id": "24ce5781-23bf-40c8-b195-8bb890d2bf10",
+        "inputHash": "f524c3b01c133c86db06ab8b7b88c4121db1e02916ea4bda0da939cf17a7cabe",
         "candidates": [
           {
-            "name": "Kai Angel",
-            "website": "https://kaiangel.com/"
+            "name": "Bobaflex",
+            "website": "http://www.theofficialbobaflex.com"
           },
           {
-            "name": "Stefano Bollani",
-            "website": "http://www.stefanobollani.com"
+            "name": "Sandi Thom",
+            "website": "http://www.sandithom.com/"
           },
           {
-            "name": "The Mummies",
-            "website": "http://www.themummies.com"
+            "name": "Senser",
+            "website": "https://www.senser.co.uk/"
           },
           {
-            "name": "Motifs",
-            "website": "https://motifs.bandcamp.com/"
+            "name": "Danielle Peck",
+            "website": "http://www.daniellepeck.com/"
           },
           {
-            "name": "Gallows",
-            "website": "http://www.gallows.co.uk"
+            "name": "The Zeros",
+            "website": "http://www.thezeros.com/"
           },
           {
-            "name": "Weldon Irvine",
-            "website": "http://www.weldonirvine.com/"
+            "name": "Tony Campos",
+            "website": "http://www.static-x.com/"
+          },
+          {
+            "name": "Mary Oliver",
+            "website": "https://www.maryoliver.com/"
+          },
+          {
+            "name": "Fun Fun",
+            "website": "https://www.funfun.it/"
           }
         ],
         "nameCounts": [
+          1,
+          1,
           1,
           1,
           1,
@@ -46,50 +56,64 @@
         ],
         "results": [
           {
-            "name": "Kai Angel",
-            "website": "https://kaiangel.com/",
+            "name": "Bobaflex",
+            "website": "http://www.theofficialbobaflex.com",
+            "tourUrl": "https://www.theofficialbobaflex.com/tour-dates",
+            "pathPattern": "/tour-dates",
+            "reason": "score=12 (years=0, numericDates=0, months=0, days=0, keywords=4, widget=1)"
+          },
+          {
+            "name": "Sandi Thom",
+            "website": "http://www.sandithom.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Stefano Bollani",
-            "website": "http://www.stefanobollani.com",
-            "tourUrl": "https://stefanobollani.com/agenda/",
-            "pathPattern": "/agenda",
-            "reason": "score=37 (years=12, numericDates=0, months=8, days=0, keywords=10, widget=0)"
-          },
-          {
-            "name": "The Mummies",
-            "website": "http://www.themummies.com",
+            "name": "Senser",
+            "website": "https://www.senser.co.uk/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Motifs",
-            "website": "https://motifs.bandcamp.com/",
+            "name": "Danielle Peck",
+            "website": "http://www.daniellepeck.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Gallows",
-            "website": "http://www.gallows.co.uk",
+            "name": "The Zeros",
+            "website": "http://www.thezeros.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Tony Campos",
+            "website": "http://www.static-x.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Mary Oliver",
+            "website": "https://www.maryoliver.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Weldon Irvine",
-            "website": "http://www.weldonirvine.com/",
+            "name": "Fun Fun",
+            "website": "https://www.funfun.it/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           }
         ],
         "skipped": [],
-        "applied": 6,
+        "applied": 8,
         "pending": null,
         "complete": true
       }
@@ -97,44 +121,54 @@
     "rows": [
       {
         "index": 0,
-        "tourUrl": null,
-        "triedAt": "2026-12-22T11:00:30.628Z"
+        "tourUrl": "https://www.theofficialbobaflex.com/tour-dates",
+        "triedAt": "2026-12-23T11:10:35.094Z"
       },
       {
         "index": 1,
-        "tourUrl": "https://stefanobollani.com/agenda/",
-        "triedAt": "2026-12-22T11:00:30.642Z"
+        "tourUrl": null,
+        "triedAt": "2026-12-23T11:10:35.115Z"
       },
       {
         "index": 2,
         "tourUrl": null,
-        "triedAt": "2026-12-22T11:00:30.654Z"
+        "triedAt": "2026-12-23T11:10:35.130Z"
       },
       {
         "index": 3,
         "tourUrl": null,
-        "triedAt": "2026-12-22T11:00:30.666Z"
+        "triedAt": "2026-12-23T11:10:35.144Z"
       },
       {
         "index": 4,
         "tourUrl": null,
-        "triedAt": "2026-12-22T11:00:30.681Z"
+        "triedAt": "2026-12-23T11:10:35.162Z"
       },
       {
         "index": 5,
         "tourUrl": null,
-        "triedAt": "2026-12-22T11:00:30.692Z"
+        "triedAt": "2026-12-23T11:10:35.176Z"
+      },
+      {
+        "index": 6,
+        "tourUrl": null,
+        "triedAt": "2026-12-23T11:10:35.190Z"
+      },
+      {
+        "index": 7,
+        "tourUrl": null,
+        "triedAt": "2026-12-23T11:10:35.204Z"
       }
     ],
     "audit": [
       {
-        "artist": "Stefano Bollani",
-        "website": "http://www.stefanobollani.com",
-        "tourUrl": "https://stefanobollani.com/agenda/",
-        "pathPattern": "/agenda",
-        "reason": "score=37 (years=12, numericDates=0, months=8, days=0, keywords=10, widget=0)",
-        "appliedAt": "2026-12-22T11:00:30.642Z",
-        "discoveryOperationId": "7a6992ba-68f7-46aa-ba0c-e9bd0b217b9e:1"
+        "artist": "Bobaflex",
+        "website": "http://www.theofficialbobaflex.com",
+        "tourUrl": "https://www.theofficialbobaflex.com/tour-dates",
+        "pathPattern": "/tour-dates",
+        "reason": "score=12 (years=0, numericDates=0, months=0, days=0, keywords=4, widget=1)",
+        "appliedAt": "2026-12-23T11:10:35.094Z",
+        "discoveryOperationId": "24ce5781-23bf-40c8-b195-8bb890d2bf10:0"
       }
     ]
   }
