@@ -1,0 +1,16 @@
+{
+  "id": "artist-superblue",
+  "domain": "www.superblueband.com",
+  "url": "https://www.superblueband.com/tour",
+  "type": "static_selectors",
+  "selectors": {
+    "eventBlock": "div.tour-item",
+    "artistNameFallback": "Superblue",
+    "date": "div.date",
+    "ticketUrl": "a.ticket-link",
+    "city": "div.city",
+    "venueNameFallback": "",
+    "cityNameFallback": "",
+    "countryNameFallback": "US"
+  }
+}
