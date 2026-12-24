@@ -1,51 +1,46 @@
 {
-  "digest": "966b6cf85d4e46f1332175b15ef2b9e4eea1faef4ebcc3c10684ea5da69a112a",
+  "digest": "3254fe32c9e8c34bb0fcfd03d17c4527d846291f2a0f2ac2a231d416ed2192ee",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "918144d7f1657b0a6b10452091c6e72630a81123ea2d2ed347eea36d72458251",
+      "digest": "aa5ab8ed27e4f2f91e7865ea3e52912f4198770e264137977c510beeaf3d7cc8",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "24ce5781-23bf-40c8-b195-8bb890d2bf10",
-        "inputHash": "f524c3b01c133c86db06ab8b7b88c4121db1e02916ea4bda0da939cf17a7cabe",
+        "id": "9c3e62ac-78cd-4dfd-a7e1-0e8b457718ff",
+        "inputHash": "bc77fd17fda779f8aa43a83c09d61578763a87ea7ec6f76abfd1eccf54df9121",
         "candidates": [
           {
-            "name": "Bobaflex",
-            "website": "http://www.theofficialbobaflex.com"
+            "name": "I Mother Earth",
+            "website": "https://imotherearth.ca/"
           },
           {
-            "name": "Sandi Thom",
-            "website": "http://www.sandithom.com/"
+            "name": "Sensation",
+            "website": "https://www.sensation.com"
           },
           {
-            "name": "Senser",
-            "website": "https://www.senser.co.uk/"
+            "name": "Don Chezina",
+            "website": "http://www.donchezina.com/"
           },
           {
-            "name": "Danielle Peck",
-            "website": "http://www.daniellepeck.com/"
+            "name": "Lazza",
+            "website": "https://lazzaofficial.com"
           },
           {
-            "name": "The Zeros",
-            "website": "http://www.thezeros.com/"
+            "name": "MC Eiht",
+            "website": "http://www.mceiht.com/"
           },
           {
-            "name": "Tony Campos",
-            "website": "http://www.static-x.com/"
+            "name": "Omen",
+            "website": "https://www.omenusa.com"
           },
           {
-            "name": "Mary Oliver",
-            "website": "https://www.maryoliver.com/"
-          },
-          {
-            "name": "Fun Fun",
-            "website": "https://www.funfun.it/"
+            "name": "Sultan & Ned Shepard",
+            "website": "https://www.sultanshepard.com/"
           }
         ],
         "nameCounts": [
-          1,
           1,
           1,
           1,
@@ -56,64 +51,57 @@
         ],
         "results": [
           {
-            "name": "Bobaflex",
-            "website": "http://www.theofficialbobaflex.com",
-            "tourUrl": "https://www.theofficialbobaflex.com/tour-dates",
-            "pathPattern": "/tour-dates",
-            "reason": "score=12 (years=0, numericDates=0, months=0, days=0, keywords=4, widget=1)"
-          },
-          {
-            "name": "Sandi Thom",
-            "website": "http://www.sandithom.com/",
+            "name": "I Mother Earth",
+            "website": "https://imotherearth.ca/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Senser",
-            "website": "https://www.senser.co.uk/",
+            "name": "Sensation",
+            "website": "https://www.sensation.com",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Danielle Peck",
-            "website": "http://www.daniellepeck.com/",
+            "name": "Don Chezina",
+            "website": "http://www.donchezina.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "The Zeros",
-            "website": "http://www.thezeros.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Tony Campos",
-            "website": "http://www.static-x.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Mary Oliver",
-            "website": "https://www.maryoliver.com/",
+            "name": "Lazza",
+            "website": "https://lazzaofficial.com",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Fun Fun",
-            "website": "https://www.funfun.it/",
+            "name": "MC Eiht",
+            "website": "http://www.mceiht.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Omen",
+            "website": "https://www.omenusa.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Sultan & Ned Shepard",
+            "website": "https://www.sultanshepard.com/",
+            "tourUrl": "https://sultanshepard.com/tour",
+            "pathPattern": "/tour",
+            "reason": "score=28 (years=8, numericDates=0, months=7, days=0, keywords=16, widget=0)"
           }
         ],
         "skipped": [],
-        "applied": 8,
+        "applied": 7,
         "pending": null,
         "complete": true
       }
@@ -121,54 +109,49 @@
     "rows": [
       {
         "index": 0,
-        "tourUrl": "https://www.theofficialbobaflex.com/tour-dates",
-        "triedAt": "2026-12-23T11:10:35.094Z"
+        "tourUrl": null,
+        "triedAt": "2026-12-24T11:11:28.580Z"
       },
       {
         "index": 1,
         "tourUrl": null,
-        "triedAt": "2026-12-23T11:10:35.115Z"
+        "triedAt": "2026-12-24T11:11:28.594Z"
       },
       {
         "index": 2,
         "tourUrl": null,
-        "triedAt": "2026-12-23T11:10:35.130Z"
+        "triedAt": "2026-12-24T11:11:28.605Z"
       },
       {
         "index": 3,
         "tourUrl": null,
-        "triedAt": "2026-12-23T11:10:35.144Z"
+        "triedAt": "2026-12-24T11:11:28.612Z"
       },
       {
         "index": 4,
         "tourUrl": null,
-        "triedAt": "2026-12-23T11:10:35.162Z"
+        "triedAt": "2026-12-24T11:11:28.621Z"
       },
       {
         "index": 5,
         "tourUrl": null,
-        "triedAt": "2026-12-23T11:10:35.176Z"
+        "triedAt": "2026-12-24T11:11:28.627Z"
       },
       {
         "index": 6,
-        "tourUrl": null,
-        "triedAt": "2026-12-23T11:10:35.190Z"
-      },
-      {
-        "index": 7,
-        "tourUrl": null,
-        "triedAt": "2026-12-23T11:10:35.204Z"
+        "tourUrl": "https://sultanshepard.com/tour",
+        "triedAt": "2026-12-24T11:11:28.633Z"
       }
     ],
     "audit": [
       {
-        "artist": "Bobaflex",
-        "website": "http://www.theofficialbobaflex.com",
-        "tourUrl": "https://www.theofficialbobaflex.com/tour-dates",
-        "pathPattern": "/tour-dates",
-        "reason": "score=12 (years=0, numericDates=0, months=0, days=0, keywords=4, widget=1)",
-        "appliedAt": "2026-12-23T11:10:35.094Z",
-        "discoveryOperationId": "24ce5781-23bf-40c8-b195-8bb890d2bf10:0"
+        "artist": "Sultan & Ned Shepard",
+        "website": "https://www.sultanshepard.com/",
+        "tourUrl": "https://sultanshepard.com/tour",
+        "pathPattern": "/tour",
+        "reason": "score=28 (years=8, numericDates=0, months=7, days=0, keywords=16, widget=0)",
+        "appliedAt": "2026-12-24T11:11:28.633Z",
+        "discoveryOperationId": "9c3e62ac-78cd-4dfd-a7e1-0e8b457718ff:6"
       }
     ]
   }
