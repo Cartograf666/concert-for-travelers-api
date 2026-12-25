@@ -1,0 +1,15 @@
+{
+  "id": "artist-sydney-university-symphony-orchestra",
+  "domain": "www.suso.org.au",
+  "url": "https://www.suso.org.au/upcoming-concerts",
+  "type": "static_selectors",
+  "selectors": {
+    "eventBlock": ".season-item",
+    "artistNameFallback": "Sydney University Symphony Orchestra",
+    "date": "p.date",
+    "venue": "p.venue",
+    "venueNameFallback": "",
+    "cityNameFallback": "",
+    "countryNameFallback": "AU"
+  }
+}

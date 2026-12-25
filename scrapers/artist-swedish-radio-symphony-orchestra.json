@@ -1,0 +1,16 @@
+{
+  "id": "artist-swedish-radio-symphony-orchestra",
+  "domain": "www.srso.se",
+  "url": "https://www.srso.se/evenemang/",
+  "type": "static_selectors",
+  "selectors": {
+    "eventBlock": "div.event-card",
+    "artistNameFallback": "Swedish Radio Symphony Orchestra",
+    "date": "div.event-card__date",
+    "ticketUrl": "a.btn.btn-primary.event-card__button",
+    "venue": "div.event-card__venue",
+    "venueNameFallback": "",
+    "cityNameFallback": "Stockholm",
+    "countryNameFallback": "SE"
+  }
+}
