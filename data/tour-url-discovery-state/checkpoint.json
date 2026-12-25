@@ -1,107 +1,59 @@
 {
-  "digest": "3254fe32c9e8c34bb0fcfd03d17c4527d846291f2a0f2ac2a231d416ed2192ee",
+  "digest": "0367e13154797e2a5d56141d61359e155a0a973459b98997b89450be97e54b01",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "aa5ab8ed27e4f2f91e7865ea3e52912f4198770e264137977c510beeaf3d7cc8",
+      "digest": "40abcccc8636d6b6a0f1d638e26f2126561892d40208b3a10dafad58907523f3",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "9c3e62ac-78cd-4dfd-a7e1-0e8b457718ff",
-        "inputHash": "bc77fd17fda779f8aa43a83c09d61578763a87ea7ec6f76abfd1eccf54df9121",
+        "id": "39968439-95c2-44ca-b7cf-b490bfe3575c",
+        "inputHash": "5133704d80ca5c132168d8799223b107f10e07d159f31f083ee5ca76ad9d0448",
         "candidates": [
           {
-            "name": "I Mother Earth",
-            "website": "https://imotherearth.ca/"
+            "name": "K-OS",
+            "website": "http://www.k-osmusic.com/"
           },
           {
-            "name": "Sensation",
-            "website": "https://www.sensation.com"
+            "name": "Kamala Harris",
+            "website": "https://kamalaharris.com/"
           },
           {
-            "name": "Don Chezina",
-            "website": "http://www.donchezina.com/"
-          },
-          {
-            "name": "Lazza",
-            "website": "https://lazzaofficial.com"
-          },
-          {
-            "name": "MC Eiht",
-            "website": "http://www.mceiht.com/"
-          },
-          {
-            "name": "Omen",
-            "website": "https://www.omenusa.com"
-          },
-          {
-            "name": "Sultan & Ned Shepard",
-            "website": "https://www.sultanshepard.com/"
+            "name": "DJ Cocoa Chanelle",
+            "website": "http://www.iamcocoa.com/"
           }
         ],
         "nameCounts": [
-          1,
-          1,
-          1,
-          1,
           1,
           1,
           1
         ],
         "results": [
           {
-            "name": "I Mother Earth",
-            "website": "https://imotherearth.ca/",
+            "name": "K-OS",
+            "website": "http://www.k-osmusic.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Sensation",
-            "website": "https://www.sensation.com",
+            "name": "Kamala Harris",
+            "website": "https://kamalaharris.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Don Chezina",
-            "website": "http://www.donchezina.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Lazza",
-            "website": "https://lazzaofficial.com",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "MC Eiht",
-            "website": "http://www.mceiht.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Omen",
-            "website": "https://www.omenusa.com",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Sultan & Ned Shepard",
-            "website": "https://www.sultanshepard.com/",
-            "tourUrl": "https://sultanshepard.com/tour",
-            "pathPattern": "/tour",
-            "reason": "score=28 (years=8, numericDates=0, months=7, days=0, keywords=16, widget=0)"
+            "name": "DJ Cocoa Chanelle",
+            "website": "http://www.iamcocoa.com/",
+            "tourUrl": "https://www.iamcocoa.com/shows",
+            "pathPattern": "/shows",
+            "reason": "score=90.5 (years=0, numericDates=0, months=57, days=59, keywords=4, widget=0)"
           }
         ],
         "skipped": [],
-        "applied": 7,
+        "applied": 3,
         "pending": null,
         "complete": true
       }
@@ -110,48 +62,28 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-12-24T11:11:28.580Z"
+        "triedAt": "2026-12-25T11:19:42.873Z"
       },
       {
         "index": 1,
         "tourUrl": null,
-        "triedAt": "2026-12-24T11:11:28.594Z"
+        "triedAt": "2026-12-25T11:19:42.894Z"
       },
       {
         "index": 2,
-        "tourUrl": null,
-        "triedAt": "2026-12-24T11:11:28.605Z"
-      },
-      {
-        "index": 3,
-        "tourUrl": null,
-        "triedAt": "2026-12-24T11:11:28.612Z"
-      },
-      {
-        "index": 4,
-        "tourUrl": null,
-        "triedAt": "2026-12-24T11:11:28.621Z"
-      },
-      {
-        "index": 5,
-        "tourUrl": null,
-        "triedAt": "2026-12-24T11:11:28.627Z"
-      },
-      {
-        "index": 6,
-        "tourUrl": "https://sultanshepard.com/tour",
-        "triedAt": "2026-12-24T11:11:28.633Z"
+        "tourUrl": "https://www.iamcocoa.com/shows",
+        "triedAt": "2026-12-25T11:19:42.910Z"
       }
     ],
     "audit": [
       {
-        "artist": "Sultan & Ned Shepard",
-        "website": "https://www.sultanshepard.com/",
-        "tourUrl": "https://sultanshepard.com/tour",
-        "pathPattern": "/tour",
-        "reason": "score=28 (years=8, numericDates=0, months=7, days=0, keywords=16, widget=0)",
-        "appliedAt": "2026-12-24T11:11:28.633Z",
-        "discoveryOperationId": "9c3e62ac-78cd-4dfd-a7e1-0e8b457718ff:6"
+        "artist": "DJ Cocoa Chanelle",
+        "website": "http://www.iamcocoa.com/",
+        "tourUrl": "https://www.iamcocoa.com/shows",
+        "pathPattern": "/shows",
+        "reason": "score=90.5 (years=0, numericDates=0, months=57, days=59, keywords=4, widget=0)",
+        "appliedAt": "2026-12-25T11:19:42.910Z",
+        "discoveryOperationId": "39968439-95c2-44ca-b7cf-b490bfe3575c:2"
       }
     ]
   }
