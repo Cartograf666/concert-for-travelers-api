@@ -1,10 +1,10 @@
 {
-  "recordedAt": "2026-12-24T19:28:18.139Z",
-  "errors": 190,
+  "recordedAt": "2026-12-25T19:15:27.055Z",
+  "errors": 189,
   "byRule": {
     "name/contains-date": 77,
+    "spotify/not-an-artist-url": 140,
     "similar/self-reference": 34,
-    "spotify/not-an-artist-url": 141,
     "name/too-long": 128,
     "url/wrong-platform": 19,
     "website/aggregator": 24,
