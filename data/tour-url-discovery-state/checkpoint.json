@@ -1,59 +1,107 @@
 {
-  "digest": "0367e13154797e2a5d56141d61359e155a0a973459b98997b89450be97e54b01",
+  "digest": "4c40fc22218153b96fef32ef413e20d0cdaccdd70ebb89fe4074219443057422",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "40abcccc8636d6b6a0f1d638e26f2126561892d40208b3a10dafad58907523f3",
+      "digest": "2ae729c77523ca6bbd249614b0abd509d267ef1d3272174d0ea0624d49f6b576",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "39968439-95c2-44ca-b7cf-b490bfe3575c",
-        "inputHash": "5133704d80ca5c132168d8799223b107f10e07d159f31f083ee5ca76ad9d0448",
+        "id": "f638fc1f-14cb-4038-914d-8f9198b5c6f2",
+        "inputHash": "f61946fa39e294c3844c7853e0b4274d90c237935c389737b4a5b5df09f3bbfe",
         "candidates": [
           {
-            "name": "K-OS",
-            "website": "http://www.k-osmusic.com/"
+            "name": "Alon De Loco",
+            "website": "http://www.alondeloco.co.il/"
           },
           {
-            "name": "Kamala Harris",
-            "website": "https://kamalaharris.com/"
+            "name": "Barry Hay",
+            "website": "https://www.barryhay.com/"
           },
           {
-            "name": "DJ Cocoa Chanelle",
-            "website": "http://www.iamcocoa.com/"
+            "name": "Rudy Linka",
+            "website": "https://www.rudylinka.com/"
+          },
+          {
+            "name": "Zero 7",
+            "website": "http://www.zero7.co.uk/"
+          },
+          {
+            "name": "Todd Terje",
+            "website": "http://www.toddterje.com/"
+          },
+          {
+            "name": "Tom Freund",
+            "website": "http://www.tomfreund.com"
+          },
+          {
+            "name": "Faze",
+            "website": "http://www.faze-music.de/"
           }
         ],
         "nameCounts": [
+          1,
+          1,
+          1,
+          1,
           1,
           1,
           1
         ],
         "results": [
           {
-            "name": "K-OS",
-            "website": "http://www.k-osmusic.com/",
+            "name": "Alon De Loco",
+            "website": "http://www.alondeloco.co.il/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Barry Hay",
+            "website": "https://www.barryhay.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Rudy Linka",
+            "website": "https://www.rudylinka.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Kamala Harris",
-            "website": "https://kamalaharris.com/",
+            "name": "Zero 7",
+            "website": "http://www.zero7.co.uk/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "DJ Cocoa Chanelle",
-            "website": "http://www.iamcocoa.com/",
-            "tourUrl": "https://www.iamcocoa.com/shows",
-            "pathPattern": "/shows",
-            "reason": "score=90.5 (years=0, numericDates=0, months=57, days=59, keywords=4, widget=0)"
+            "name": "Todd Terje",
+            "website": "http://www.toddterje.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Tom Freund",
+            "website": "http://www.tomfreund.com",
+            "tourUrl": "https://tomfreund.com/show-on-the-road-single-and-life/?doing_wp_cron=1798281577.6803839206695556640625",
+            "pathPattern": "/show",
+            "reason": "score=11 (years=0, numericDates=0, months=6, days=0, keywords=12, widget=0)"
+          },
+          {
+            "name": "Faze",
+            "website": "http://www.faze-music.de/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
           }
         ],
         "skipped": [],
-        "applied": 3,
+        "applied": 7,
         "pending": null,
         "complete": true
       }
@@ -62,28 +110,48 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-12-25T11:19:42.873Z"
+        "triedAt": "2026-12-26T10:51:00.457Z"
       },
       {
         "index": 1,
         "tourUrl": null,
-        "triedAt": "2026-12-25T11:19:42.894Z"
+        "triedAt": "2026-12-26T10:51:00.469Z"
       },
       {
         "index": 2,
-        "tourUrl": "https://www.iamcocoa.com/shows",
-        "triedAt": "2026-12-25T11:19:42.910Z"
+        "tourUrl": null,
+        "triedAt": "2026-12-26T10:51:00.476Z"
+      },
+      {
+        "index": 3,
+        "tourUrl": null,
+        "triedAt": "2026-12-26T10:51:00.482Z"
+      },
+      {
+        "index": 4,
+        "tourUrl": null,
+        "triedAt": "2026-12-26T10:51:00.491Z"
+      },
+      {
+        "index": 5,
+        "tourUrl": "https://tomfreund.com/show-on-the-road-single-and-life/?doing_wp_cron=1798281577.6803839206695556640625",
+        "triedAt": "2026-12-26T10:51:00.497Z"
+      },
+      {
+        "index": 6,
+        "tourUrl": null,
+        "triedAt": "2026-12-26T10:51:00.503Z"
       }
     ],
     "audit": [
       {
-        "artist": "DJ Cocoa Chanelle",
-        "website": "http://www.iamcocoa.com/",
-        "tourUrl": "https://www.iamcocoa.com/shows",
-        "pathPattern": "/shows",
-        "reason": "score=90.5 (years=0, numericDates=0, months=57, days=59, keywords=4, widget=0)",
-        "appliedAt": "2026-12-25T11:19:42.910Z",
-        "discoveryOperationId": "39968439-95c2-44ca-b7cf-b490bfe3575c:2"
+        "artist": "Tom Freund",
+        "website": "http://www.tomfreund.com",
+        "tourUrl": "https://tomfreund.com/show-on-the-road-single-and-life/?doing_wp_cron=1798281577.6803839206695556640625",
+        "pathPattern": "/show",
+        "reason": "score=11 (years=0, numericDates=0, months=6, days=0, keywords=12, widget=0)",
+        "appliedAt": "2026-12-26T10:51:00.497Z",
+        "discoveryOperationId": "f638fc1f-14cb-4038-914d-8f9198b5c6f2:5"
       }
     ]
   }
