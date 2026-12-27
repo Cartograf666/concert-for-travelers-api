@@ -1,47 +1,42 @@
 {
-  "digest": "4c40fc22218153b96fef32ef413e20d0cdaccdd70ebb89fe4074219443057422",
+  "digest": "4cd6ca77b64cf5987b0d2b4beedde97ae6ddf99505b9af7ef04e3251666db06e",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "2ae729c77523ca6bbd249614b0abd509d267ef1d3272174d0ea0624d49f6b576",
+      "digest": "9c21c4c281d49f3c2431413df5b65ba1dbcb353efe3cf933886336e777dfe8c3",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "f638fc1f-14cb-4038-914d-8f9198b5c6f2",
-        "inputHash": "f61946fa39e294c3844c7853e0b4274d90c237935c389737b4a5b5df09f3bbfe",
+        "id": "315b2b0b-1b6d-4660-a010-3d87445f8cd4",
+        "inputHash": "21b9594a0b2042c4b2ec82f8ab03adeae012c477a298f4202fc29cf4f1f1c976",
         "candidates": [
           {
-            "name": "Alon De Loco",
-            "website": "http://www.alondeloco.co.il/"
+            "name": "Band",
+            "website": "https://theband.hiof.no/"
           },
           {
-            "name": "Barry Hay",
-            "website": "https://www.barryhay.com/"
+            "name": "Jason Wade",
+            "website": "http://lifehousemusic.com/"
           },
           {
-            "name": "Rudy Linka",
-            "website": "https://www.rudylinka.com/"
+            "name": "Josh Gad",
+            "website": "https://www.joshgad.com/"
           },
           {
-            "name": "Zero 7",
-            "website": "http://www.zero7.co.uk/"
+            "name": "Carpenters",
+            "website": "https://carpentersofficial.com"
           },
           {
-            "name": "Todd Terje",
-            "website": "http://www.toddterje.com/"
+            "name": "Daryl Hall & John Oates",
+            "website": "http://www.hallandoates.com/"
           },
           {
-            "name": "Tom Freund",
-            "website": "http://www.tomfreund.com"
-          },
-          {
-            "name": "Faze",
-            "website": "http://www.faze-music.de/"
+            "name": "The Glenn Miller Orchestra",
+            "website": "http://glennmillerorchestra.com/"
           }
         ],
         "nameCounts": [
-          1,
           1,
           1,
           1,
@@ -51,57 +46,50 @@
         ],
         "results": [
           {
-            "name": "Alon De Loco",
-            "website": "http://www.alondeloco.co.il/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Barry Hay",
-            "website": "https://www.barryhay.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Rudy Linka",
-            "website": "https://www.rudylinka.com/",
+            "name": "Band",
+            "website": "https://theband.hiof.no/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Zero 7",
-            "website": "http://www.zero7.co.uk/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
+            "name": "Jason Wade",
+            "website": "http://lifehousemusic.com/",
+            "tourUrl": "https://lifehousemusic.com/pages/tour",
+            "pathPattern": "/tour",
+            "reason": "score=13 (years=0, numericDates=0, months=0, days=0, keywords=6, widget=1)"
           },
           {
-            "name": "Todd Terje",
-            "website": "http://www.toddterje.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Tom Freund",
-            "website": "http://www.tomfreund.com",
-            "tourUrl": "https://tomfreund.com/show-on-the-road-single-and-life/?doing_wp_cron=1798281577.6803839206695556640625",
-            "pathPattern": "/show",
-            "reason": "score=11 (years=0, numericDates=0, months=6, days=0, keywords=12, widget=0)"
-          },
-          {
-            "name": "Faze",
-            "website": "http://www.faze-music.de/",
+            "name": "Josh Gad",
+            "website": "https://www.joshgad.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Carpenters",
+            "website": "https://carpentersofficial.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Daryl Hall & John Oates",
+            "website": "http://www.hallandoates.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "The Glenn Miller Orchestra",
+            "website": "http://glennmillerorchestra.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
           }
         ],
         "skipped": [],
-        "applied": 7,
+        "applied": 6,
         "pending": null,
         "complete": true
       }
@@ -110,48 +98,43 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-12-26T10:51:00.457Z"
+        "triedAt": "2026-12-27T10:58:23.579Z"
       },
       {
         "index": 1,
-        "tourUrl": null,
-        "triedAt": "2026-12-26T10:51:00.469Z"
+        "tourUrl": "https://lifehousemusic.com/pages/tour",
+        "triedAt": "2026-12-27T10:58:23.595Z"
       },
       {
         "index": 2,
         "tourUrl": null,
-        "triedAt": "2026-12-26T10:51:00.476Z"
+        "triedAt": "2026-12-27T10:58:23.602Z"
       },
       {
         "index": 3,
         "tourUrl": null,
-        "triedAt": "2026-12-26T10:51:00.482Z"
+        "triedAt": "2026-12-27T10:58:23.608Z"
       },
       {
         "index": 4,
         "tourUrl": null,
-        "triedAt": "2026-12-26T10:51:00.491Z"
+        "triedAt": "2026-12-27T10:58:23.616Z"
       },
       {
         "index": 5,
-        "tourUrl": "https://tomfreund.com/show-on-the-road-single-and-life/?doing_wp_cron=1798281577.6803839206695556640625",
-        "triedAt": "2026-12-26T10:51:00.497Z"
-      },
-      {
-        "index": 6,
         "tourUrl": null,
-        "triedAt": "2026-12-26T10:51:00.503Z"
+        "triedAt": "2026-12-27T10:58:23.623Z"
       }
     ],
     "audit": [
       {
-        "artist": "Tom Freund",
-        "website": "http://www.tomfreund.com",
-        "tourUrl": "https://tomfreund.com/show-on-the-road-single-and-life/?doing_wp_cron=1798281577.6803839206695556640625",
-        "pathPattern": "/show",
-        "reason": "score=11 (years=0, numericDates=0, months=6, days=0, keywords=12, widget=0)",
-        "appliedAt": "2026-12-26T10:51:00.497Z",
-        "discoveryOperationId": "f638fc1f-14cb-4038-914d-8f9198b5c6f2:5"
+        "artist": "Jason Wade",
+        "website": "http://lifehousemusic.com/",
+        "tourUrl": "https://lifehousemusic.com/pages/tour",
+        "pathPattern": "/tour",
+        "reason": "score=13 (years=0, numericDates=0, months=0, days=0, keywords=6, widget=1)",
+        "appliedAt": "2026-12-27T10:58:23.595Z",
+        "discoveryOperationId": "315b2b0b-1b6d-4660-a010-3d87445f8cd4:1"
       }
     ]
   }
