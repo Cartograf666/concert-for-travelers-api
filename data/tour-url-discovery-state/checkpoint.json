@@ -1,95 +1,47 @@
 {
-  "digest": "4cd6ca77b64cf5987b0d2b4beedde97ae6ddf99505b9af7ef04e3251666db06e",
+  "digest": "13c594df2063441d598886c0c6479b20de326719f3c65a996e43f716fa20732a",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "9c21c4c281d49f3c2431413df5b65ba1dbcb353efe3cf933886336e777dfe8c3",
+      "digest": "5fc9569d4a2e6805a04a995c78a4361b4bf6082e36a1e62cb7ddcfdbb52c17e8",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "315b2b0b-1b6d-4660-a010-3d87445f8cd4",
-        "inputHash": "21b9594a0b2042c4b2ec82f8ab03adeae012c477a298f4202fc29cf4f1f1c976",
+        "id": "ce7ee0a8-344a-4d3c-b153-9b232f89144a",
+        "inputHash": "9af18a9342caac654b82692a6deaf02835a7ed71a1b47119ce6a53c1bed853f4",
         "candidates": [
           {
-            "name": "Band",
-            "website": "https://theband.hiof.no/"
+            "name": "David Deejay",
+            "website": "http://www.daviddeejay.ro/"
           },
           {
-            "name": "Jason Wade",
-            "website": "http://lifehousemusic.com/"
-          },
-          {
-            "name": "Josh Gad",
-            "website": "https://www.joshgad.com/"
-          },
-          {
-            "name": "Carpenters",
-            "website": "https://carpentersofficial.com"
-          },
-          {
-            "name": "Daryl Hall & John Oates",
-            "website": "http://www.hallandoates.com/"
-          },
-          {
-            "name": "The Glenn Miller Orchestra",
-            "website": "http://glennmillerorchestra.com/"
+            "name": "Gwendolyn",
+            "website": "https://gwendolynmusic.com/"
           }
         ],
         "nameCounts": [
-          1,
-          1,
-          1,
-          1,
           1,
           1
         ],
         "results": [
           {
-            "name": "Band",
-            "website": "https://theband.hiof.no/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Jason Wade",
-            "website": "http://lifehousemusic.com/",
-            "tourUrl": "https://lifehousemusic.com/pages/tour",
-            "pathPattern": "/tour",
-            "reason": "score=13 (years=0, numericDates=0, months=0, days=0, keywords=6, widget=1)"
-          },
-          {
-            "name": "Josh Gad",
-            "website": "https://www.joshgad.com/",
+            "name": "David Deejay",
+            "website": "http://www.daviddeejay.ro/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
           },
           {
-            "name": "Carpenters",
-            "website": "https://carpentersofficial.com",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Daryl Hall & John Oates",
-            "website": "http://www.hallandoates.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "The Glenn Miller Orchestra",
-            "website": "http://glennmillerorchestra.com/",
+            "name": "Gwendolyn",
+            "website": "https://gwendolynmusic.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           }
         ],
         "skipped": [],
-        "applied": 6,
+        "applied": 2,
         "pending": null,
         "complete": true
       }
@@ -98,44 +50,14 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-12-27T10:58:23.579Z"
+        "triedAt": "2026-12-28T12:48:37.615Z"
       },
       {
         "index": 1,
-        "tourUrl": "https://lifehousemusic.com/pages/tour",
-        "triedAt": "2026-12-27T10:58:23.595Z"
-      },
-      {
-        "index": 2,
         "tourUrl": null,
-        "triedAt": "2026-12-27T10:58:23.602Z"
-      },
-      {
-        "index": 3,
-        "tourUrl": null,
-        "triedAt": "2026-12-27T10:58:23.608Z"
-      },
-      {
-        "index": 4,
-        "tourUrl": null,
-        "triedAt": "2026-12-27T10:58:23.616Z"
-      },
-      {
-        "index": 5,
-        "tourUrl": null,
-        "triedAt": "2026-12-27T10:58:23.623Z"
+        "triedAt": "2026-12-28T12:48:37.627Z"
       }
     ],
-    "audit": [
-      {
-        "artist": "Jason Wade",
-        "website": "http://lifehousemusic.com/",
-        "tourUrl": "https://lifehousemusic.com/pages/tour",
-        "pathPattern": "/tour",
-        "reason": "score=13 (years=0, numericDates=0, months=0, days=0, keywords=6, widget=1)",
-        "appliedAt": "2026-12-27T10:58:23.595Z",
-        "discoveryOperationId": "315b2b0b-1b6d-4660-a010-3d87445f8cd4:1"
-      }
-    ]
+    "audit": []
   }
 }
