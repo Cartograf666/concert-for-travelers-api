@@ -1,23 +1,23 @@
 {
-  "digest": "13c594df2063441d598886c0c6479b20de326719f3c65a996e43f716fa20732a",
+  "digest": "0eae05266d499803f52a0a66d83d83927c49368c0d0e87d1c313bf178f1e92db",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "5fc9569d4a2e6805a04a995c78a4361b4bf6082e36a1e62cb7ddcfdbb52c17e8",
+      "digest": "c4b5414f5ec09f755053fe6330289af9e51ba6064280216db1a720460d01f3e3",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "ce7ee0a8-344a-4d3c-b153-9b232f89144a",
-        "inputHash": "9af18a9342caac654b82692a6deaf02835a7ed71a1b47119ce6a53c1bed853f4",
+        "id": "5907d76c-a3ad-4d4a-9d01-abbd21a74f27",
+        "inputHash": "1f61d365ec39ef9cf8c9be637fd7174f996a98f4ff75c066bf8e6637dd4dca4d",
         "candidates": [
           {
-            "name": "David Deejay",
-            "website": "http://www.daviddeejay.ro/"
+            "name": "Ella Chen",
+            "website": "https://www.him.com.tw/"
           },
           {
-            "name": "Gwendolyn",
-            "website": "https://gwendolynmusic.com/"
+            "name": "Fats Waller",
+            "website": "http://www.fatswaller.org/"
           }
         ],
         "nameCounts": [
@@ -26,18 +26,18 @@
         ],
         "results": [
           {
-            "name": "David Deejay",
-            "website": "http://www.daviddeejay.ro/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Gwendolyn",
-            "website": "https://gwendolynmusic.com/",
+            "name": "Ella Chen",
+            "website": "https://www.him.com.tw/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Fats Waller",
+            "website": "http://www.fatswaller.org/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
           }
         ],
         "skipped": [],
@@ -50,12 +50,12 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-12-28T12:48:37.615Z"
+        "triedAt": "2026-12-29T12:00:50.176Z"
       },
       {
         "index": 1,
         "tourUrl": null,
-        "triedAt": "2026-12-28T12:48:37.627Z"
+        "triedAt": "2026-12-29T12:00:50.191Z"
       }
     ],
     "audit": []
