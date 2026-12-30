@@ -1,47 +1,83 @@
 {
-  "digest": "0eae05266d499803f52a0a66d83d83927c49368c0d0e87d1c313bf178f1e92db",
+  "digest": "bca33cc5c6d5c4aec760ba56a9f43fce85e3de37a5fba22f7accb661499c1ed6",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "c4b5414f5ec09f755053fe6330289af9e51ba6064280216db1a720460d01f3e3",
+      "digest": "7a2b48e23cb6410e384093452b4c931bc885ed063c0f74b4ce5b7922a5537289",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "5907d76c-a3ad-4d4a-9d01-abbd21a74f27",
-        "inputHash": "1f61d365ec39ef9cf8c9be637fd7174f996a98f4ff75c066bf8e6637dd4dca4d",
+        "id": "79d3884c-78d4-40fa-8c22-62e1cdf74639",
+        "inputHash": "7b9d03c7bee36174dbae86d0eed709b8179060df66ecc26388eb693b91b3c500",
         "candidates": [
           {
-            "name": "Ella Chen",
-            "website": "https://www.him.com.tw/"
+            "name": "Asrar",
+            "website": "https://asrar-music.com/"
           },
           {
-            "name": "Fats Waller",
-            "website": "http://www.fatswaller.org/"
+            "name": "Chris Potter",
+            "website": "http://www.chrispottermusic.com/"
+          },
+          {
+            "name": "Kids Alive",
+            "website": "http://www.avexnet.or.jp/kidsalive/"
+          },
+          {
+            "name": "Dave Lewis",
+            "website": "http://www.davelewismusic.com/"
+          },
+          {
+            "name": "Danilo Parra",
+            "website": "http://www.daniloparra.com/"
           }
         ],
         "nameCounts": [
+          1,
+          1,
+          1,
           1,
           1
         ],
         "results": [
           {
-            "name": "Ella Chen",
-            "website": "https://www.him.com.tw/",
+            "name": "Asrar",
+            "website": "https://asrar-music.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Chris Potter",
+            "website": "http://www.chrispottermusic.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Fats Waller",
-            "website": "http://www.fatswaller.org/",
+            "name": "Kids Alive",
+            "website": "http://www.avexnet.or.jp/kidsalive/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Dave Lewis",
+            "website": "http://www.davelewismusic.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Danilo Parra",
+            "website": "http://www.daniloparra.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
           }
         ],
         "skipped": [],
-        "applied": 2,
+        "applied": 5,
         "pending": null,
         "complete": true
       }
@@ -50,12 +86,27 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-12-29T12:00:50.176Z"
+        "triedAt": "2026-12-30T11:33:41.325Z"
       },
       {
         "index": 1,
         "tourUrl": null,
-        "triedAt": "2026-12-29T12:00:50.191Z"
+        "triedAt": "2026-12-30T11:33:41.346Z"
+      },
+      {
+        "index": 2,
+        "tourUrl": null,
+        "triedAt": "2026-12-30T11:33:41.358Z"
+      },
+      {
+        "index": 3,
+        "tourUrl": null,
+        "triedAt": "2026-12-30T11:33:41.371Z"
+      },
+      {
+        "index": 4,
+        "tourUrl": null,
+        "triedAt": "2026-12-30T11:33:41.387Z"
       }
     ],
     "audit": []
