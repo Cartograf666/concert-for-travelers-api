@@ -1,0 +1,17 @@
+{
+  "id": "artist-dark-tranquility",
+  "domain": "www.darktranquility.com",
+  "url": "https://www.darktranquility.com/tour",
+  "type": "static_selectors",
+  "selectors": {
+    "eventBlock": "div.event-row",
+    "artistNameFallback": "Dark Tranquility",
+    "date": "div.date",
+    "ticketUrl": "a.tickets",
+    "venue": "div.venue",
+    "city": "div.city",
+    "venueNameFallback": "",
+    "cityNameFallback": "",
+    "countryNameFallback": "SE"
+  }
+}
