@@ -1,83 +1,35 @@
 {
-  "digest": "bca33cc5c6d5c4aec760ba56a9f43fce85e3de37a5fba22f7accb661499c1ed6",
+  "digest": "dd0c83f411df92e4f583e7cbef392e81aa03c032d85c7b039cd3403014dbb66a",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "7a2b48e23cb6410e384093452b4c931bc885ed063c0f74b4ce5b7922a5537289",
+      "digest": "7e3d527eacb4986f66dd3308d73c04afc48f1b0b93ec1f8e976993d571bbb284",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "79d3884c-78d4-40fa-8c22-62e1cdf74639",
-        "inputHash": "7b9d03c7bee36174dbae86d0eed709b8179060df66ecc26388eb693b91b3c500",
+        "id": "714a4640-e42a-4dd6-b92b-9c48d3968ae7",
+        "inputHash": "477f2e2a015281bd29e43361a354d7162591f35d851b5074a94b873e5b21ad1f",
         "candidates": [
           {
-            "name": "Asrar",
-            "website": "https://asrar-music.com/"
-          },
-          {
-            "name": "Chris Potter",
-            "website": "http://www.chrispottermusic.com/"
-          },
-          {
-            "name": "Kids Alive",
-            "website": "http://www.avexnet.or.jp/kidsalive/"
-          },
-          {
-            "name": "Dave Lewis",
-            "website": "http://www.davelewismusic.com/"
-          },
-          {
-            "name": "Danilo Parra",
-            "website": "http://www.daniloparra.com/"
+            "name": "Brenda Holloway",
+            "website": "https://www.brendaholloway.com/"
           }
         ],
         "nameCounts": [
-          1,
-          1,
-          1,
-          1,
           1
         ],
         "results": [
           {
-            "name": "Asrar",
-            "website": "https://asrar-music.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Chris Potter",
-            "website": "http://www.chrispottermusic.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Kids Alive",
-            "website": "http://www.avexnet.or.jp/kidsalive/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
-          },
-          {
-            "name": "Dave Lewis",
-            "website": "http://www.davelewismusic.com/",
-            "tourUrl": null,
-            "pathPattern": null,
-            "reason": "No suffix matched content requirements"
-          },
-          {
-            "name": "Danilo Parra",
-            "website": "http://www.daniloparra.com/",
+            "name": "Brenda Holloway",
+            "website": "https://www.brendaholloway.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           }
         ],
         "skipped": [],
-        "applied": 5,
+        "applied": 1,
         "pending": null,
         "complete": true
       }
@@ -86,27 +38,7 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-12-30T11:33:41.325Z"
-      },
-      {
-        "index": 1,
-        "tourUrl": null,
-        "triedAt": "2026-12-30T11:33:41.346Z"
-      },
-      {
-        "index": 2,
-        "tourUrl": null,
-        "triedAt": "2026-12-30T11:33:41.358Z"
-      },
-      {
-        "index": 3,
-        "tourUrl": null,
-        "triedAt": "2026-12-30T11:33:41.371Z"
-      },
-      {
-        "index": 4,
-        "tourUrl": null,
-        "triedAt": "2026-12-30T11:33:41.387Z"
+        "triedAt": "2026-12-31T11:56:21.634Z"
       }
     ],
     "audit": []
