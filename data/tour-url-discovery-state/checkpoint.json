@@ -1,35 +1,71 @@
 {
-  "digest": "dd0c83f411df92e4f583e7cbef392e81aa03c032d85c7b039cd3403014dbb66a",
+  "digest": "4dde8a670aa1e454a5f23052fe102257c110a914f1eeaf7f068878b7592f19de",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "7e3d527eacb4986f66dd3308d73c04afc48f1b0b93ec1f8e976993d571bbb284",
+      "digest": "b9e1b396fc50337aacd7f5f8c75af795c844f687e05e9b04ab4fa946fbf3129f",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "714a4640-e42a-4dd6-b92b-9c48d3968ae7",
-        "inputHash": "477f2e2a015281bd29e43361a354d7162591f35d851b5074a94b873e5b21ad1f",
+        "id": "098c6765-1603-40a5-9ec3-373472b689ee",
+        "inputHash": "770fe3be68407afb95b125d06c92e169cf9b4af91efb737051f1644ff1e242b5",
         "candidates": [
           {
-            "name": "Brenda Holloway",
-            "website": "https://www.brendaholloway.com/"
+            "name": "Shabazz Palaces",
+            "website": "https://www.shabazzpalaces.com/"
+          },
+          {
+            "name": "SOAP",
+            "website": "https://soap.band/"
+          },
+          {
+            "name": "Spock's Beard",
+            "website": "https://www.spocksbeard.com/"
+          },
+          {
+            "name": "David Ellefson",
+            "website": "http://www.davidellefson.com"
           }
         ],
         "nameCounts": [
+          1,
+          1,
+          1,
           1
         ],
         "results": [
           {
-            "name": "Brenda Holloway",
-            "website": "https://www.brendaholloway.com/",
+            "name": "Shabazz Palaces",
+            "website": "https://www.shabazzpalaces.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "SOAP",
+            "website": "https://soap.band/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Spock's Beard",
+            "website": "https://www.spocksbeard.com/",
+            "tourUrl": "https://www.spocksbeard.com/tour/",
+            "pathPattern": "/tour",
+            "reason": "score=369 (years=6, numericDates=0, months=352, days=0, keywords=42, widget=0)"
+          },
+          {
+            "name": "David Ellefson",
+            "website": "http://www.davidellefson.com",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
           }
         ],
         "skipped": [],
-        "applied": 1,
+        "applied": 4,
         "pending": null,
         "complete": true
       }
@@ -38,9 +74,34 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2026-12-31T11:56:21.634Z"
+        "triedAt": "2027-01-01T12:11:10.310Z"
+      },
+      {
+        "index": 1,
+        "tourUrl": null,
+        "triedAt": "2027-01-01T12:11:10.322Z"
+      },
+      {
+        "index": 2,
+        "tourUrl": "https://www.spocksbeard.com/tour/",
+        "triedAt": "2027-01-01T12:11:10.332Z"
+      },
+      {
+        "index": 3,
+        "tourUrl": null,
+        "triedAt": "2027-01-01T12:11:10.340Z"
       }
     ],
-    "audit": []
+    "audit": [
+      {
+        "artist": "Spock's Beard",
+        "website": "https://www.spocksbeard.com/",
+        "tourUrl": "https://www.spocksbeard.com/tour/",
+        "pathPattern": "/tour",
+        "reason": "score=369 (years=6, numericDates=0, months=352, days=0, keywords=42, widget=0)",
+        "appliedAt": "2027-01-01T12:11:10.332Z",
+        "discoveryOperationId": "098c6765-1603-40a5-9ec3-373472b689ee:2"
+      }
+    ]
   }
 }
