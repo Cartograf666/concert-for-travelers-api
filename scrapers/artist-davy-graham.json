@@ -1,0 +1,16 @@
+{
+  "id": "artist-davy-graham",
+  "domain": "www.davygraham.com",
+  "url": "https://www.davygraham.com/tour",
+  "type": "static_selectors",
+  "selectors": {
+    "eventBlock": "div.tour-item",
+    "artistNameFallback": "Davy Graham",
+    "date": "span.date",
+    "ticketUrl": "a.tickets",
+    "city": "span.city",
+    "venueNameFallback": "",
+    "cityNameFallback": "",
+    "countryNameFallback": "GB"
+  }
+}
