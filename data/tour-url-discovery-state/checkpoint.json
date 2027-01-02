@@ -1,34 +1,44 @@
 {
-  "digest": "4dde8a670aa1e454a5f23052fe102257c110a914f1eeaf7f068878b7592f19de",
+  "digest": "17b99eeb9a7a95f3faca90af84c596331174bd91c9116be17da67b7e5d80909a",
   "payload": {
     "version": 1,
     "journal": {
-      "digest": "b9e1b396fc50337aacd7f5f8c75af795c844f687e05e9b04ab4fa946fbf3129f",
+      "digest": "ff5737e53d42022c209d93b6c849198f53093e8d7e9e0b484aea241414e23994",
       "state": {
         "version": 1,
         "mode": "run",
         "limit": 800,
-        "id": "098c6765-1603-40a5-9ec3-373472b689ee",
-        "inputHash": "770fe3be68407afb95b125d06c92e169cf9b4af91efb737051f1644ff1e242b5",
+        "id": "d3d6edb5-c03e-46c0-ad2e-e2f14b854c27",
+        "inputHash": "f3e0fba8dd61b28f48825fd833e19058d58001f5367bb9de8ede5e2755c23057",
         "candidates": [
           {
-            "name": "Shabazz Palaces",
-            "website": "https://www.shabazzpalaces.com/"
+            "name": "Pan Sonic",
+            "website": "http://www.pan-sonic.com/"
           },
           {
-            "name": "SOAP",
-            "website": "https://soap.band/"
+            "name": "Big Moe",
+            "website": "https://bigmoe.com/"
           },
           {
-            "name": "Spock's Beard",
-            "website": "https://www.spocksbeard.com/"
+            "name": "Juniel",
+            "website": "http://www.c9ent.co.kr/?c=artist&s=1&artist_id=60"
           },
           {
-            "name": "David Ellefson",
-            "website": "http://www.davidellefson.com"
+            "name": "Rune RK",
+            "website": "http://www.runerk.com"
+          },
+          {
+            "name": "Medeski Martin & Wood",
+            "website": "http://www.mmw.net/"
+          },
+          {
+            "name": "Dead",
+            "website": "https://www.deathfromdetroit.com/"
           }
         ],
         "nameCounts": [
+          1,
+          1,
           1,
           1,
           1,
@@ -36,36 +46,50 @@
         ],
         "results": [
           {
-            "name": "Shabazz Palaces",
-            "website": "https://www.shabazzpalaces.com/",
+            "name": "Pan Sonic",
+            "website": "http://www.pan-sonic.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "Base website offline or DNS resolution failed"
+          },
+          {
+            "name": "Big Moe",
+            "website": "https://bigmoe.com/",
             "tourUrl": null,
             "pathPattern": null,
             "reason": "No suffix matched content requirements"
           },
           {
-            "name": "SOAP",
-            "website": "https://soap.band/",
+            "name": "Juniel",
+            "website": "http://www.c9ent.co.kr/?c=artist&s=1&artist_id=60",
             "tourUrl": null,
             "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
+            "reason": "No suffix matched content requirements"
           },
           {
-            "name": "Spock's Beard",
-            "website": "https://www.spocksbeard.com/",
-            "tourUrl": "https://www.spocksbeard.com/tour/",
-            "pathPattern": "/tour",
-            "reason": "score=369 (years=6, numericDates=0, months=352, days=0, keywords=42, widget=0)"
-          },
-          {
-            "name": "David Ellefson",
-            "website": "http://www.davidellefson.com",
+            "name": "Rune RK",
+            "website": "http://www.runerk.com",
             "tourUrl": null,
             "pathPattern": null,
-            "reason": "Base website offline or DNS resolution failed"
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Medeski Martin & Wood",
+            "website": "http://www.mmw.net/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
+          },
+          {
+            "name": "Dead",
+            "website": "https://www.deathfromdetroit.com/",
+            "tourUrl": null,
+            "pathPattern": null,
+            "reason": "No suffix matched content requirements"
           }
         ],
         "skipped": [],
-        "applied": 4,
+        "applied": 6,
         "pending": null,
         "complete": true
       }
@@ -74,34 +98,34 @@
       {
         "index": 0,
         "tourUrl": null,
-        "triedAt": "2027-01-01T12:11:10.310Z"
+        "triedAt": "2027-01-02T11:05:55.442Z"
       },
       {
         "index": 1,
         "tourUrl": null,
-        "triedAt": "2027-01-01T12:11:10.322Z"
+        "triedAt": "2027-01-02T11:05:55.454Z"
       },
       {
         "index": 2,
-        "tourUrl": "https://www.spocksbeard.com/tour/",
-        "triedAt": "2027-01-01T12:11:10.332Z"
+        "tourUrl": null,
+        "triedAt": "2027-01-02T11:05:55.465Z"
       },
       {
         "index": 3,
         "tourUrl": null,
-        "triedAt": "2027-01-01T12:11:10.340Z"
+        "triedAt": "2027-01-02T11:05:55.473Z"
+      },
+      {
+        "index": 4,
+        "tourUrl": null,
+        "triedAt": "2027-01-02T11:05:55.484Z"
+      },
+      {
+        "index": 5,
+        "tourUrl": null,
+        "triedAt": "2027-01-02T11:05:55.491Z"
       }
     ],
-    "audit": [
-      {
-        "artist": "Spock's Beard",
-        "website": "https://www.spocksbeard.com/",
-        "tourUrl": "https://www.spocksbeard.com/tour/",
-        "pathPattern": "/tour",
-        "reason": "score=369 (years=6, numericDates=0, months=352, days=0, keywords=42, widget=0)",
-        "appliedAt": "2027-01-01T12:11:10.332Z",
-        "discoveryOperationId": "098c6765-1603-40a5-9ec3-373472b689ee:2"
-      }
-    ]
+    "audit": []
   }
 }
