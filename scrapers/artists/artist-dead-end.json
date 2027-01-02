@@ -1,0 +1,16 @@
+{
+  "id": "artist-dead-end",
+  "domain": "deadend.band",
+  "url": "https://deadend.band/",
+  "type": "static_selectors",
+  "selectors": {
+    "eventBlock": ".dd-live li",
+    "artistNameFallback": "Dead End",
+    "date": "time",
+    "ticketUrl": "a",
+    "city": "strong",
+    "venueNameFallback": "",
+    "cityNameFallback": "",
+    "countryNameFallback": "DE"
+  }
+}
